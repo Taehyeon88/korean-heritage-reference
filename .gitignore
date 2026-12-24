@@ -1,0 +1,7 @@
+# API 인증키
+.env
+.env.*
+
+node_modules/
+.DS_Store
+Thumbs.db

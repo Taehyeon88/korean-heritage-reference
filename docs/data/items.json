@@ -1,0 +1,514 @@
+{
+  "updated": "2026-12-25",
+  "items": [
+    {
+      "id": "oeri-landscape-demon-tile",
+      "title": "산수귀문전",
+      "subtitle": "부여 외리 문양전 가운데 하나",
+      "category": "folklore",
+      "era": [
+        "삼국"
+      ],
+      "tradition": "고증",
+      "use": [
+        "캐릭터",
+        "배경",
+        "소품"
+      ],
+      "color": [
+        "회색"
+      ],
+      "material": [
+        "흙·도자"
+      ],
+      "mood": [
+        "신비로움",
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%EC%82%B0%EC%88%98%EA%B7%80%EB%AC%B8%EC%A0%84.jpg/500px-%EC%82%B0%EC%88%98%EA%B7%80%EB%AC%B8%EC%A0%84.jpg",
+        "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%EC%82%B0%EC%88%98%EA%B7%80%EB%AC%B8%EC%A0%84.jpg/960px-%EC%82%B0%EC%88%98%EA%B7%80%EB%AC%B8%EC%A0%84.jpg",
+        "width": 960,
+        "height": 808,
+        "alt": "산과 구름을 배경으로 서 있는 귀신 모습을 새긴 네모난 백제 벽돌",
+        "focus": "50% 50%",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%82%B0%EC%88%98%EA%B7%80%EB%AC%B8%EC%A0%84.jpg"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "http://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "산수귀문전, 국립중앙박물관, 공공누리 제1유형"
+      },
+      "summary": "충남 부여군 규암면 외리의 옛 절터에서 나온 백제 벽돌이다. 산과 물이 있는 풍경 속에 귀신 형상이 서 있다.",
+      "facts": [
+        "같은 곳에서 나온 문양전은 연꽃, 구름, 봉황, 용, 귀신, 산 풍경 등 여덟 종류다.",
+        "한 변 약 29cm, 두께 약 4cm인 네모 벽돌이다.",
+        "모서리에 홈이 있어 벽돌끼리 이어 깔 수 있었던 것으로 본다.",
+        "1963년 보물로 지정되었다."
+      ],
+      "design": [
+        "정면을 보고 선 대칭 자세라 문지기나 보스 캐릭터의 첫 등장 포즈로 참고하기 좋다.",
+        "낮은 부조라 선이 단순하다. 벽면 타일이나 바닥 문양으로 반복하기 쉽다."
+      ],
+      "caution": [
+        "자료에 따라 '도깨비' 또는 '귀신(귀면)'으로 부른다. 옛이야기 속 도깨비의 모습이라고 단정하지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 부여 외리 문양전 일괄",
+          "url": "https://encykorea.aks.ac.kr/Article/E0019585"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "geunjeongjeon",
+      "title": "경복궁 근정전",
+      "subtitle": "조선 궁궐의 중심 건물",
+      "category": "architecture",
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "use": [
+        "배경"
+      ],
+      "color": [
+        "빨강",
+        "초록",
+        "갈색"
+      ],
+      "material": [
+        "목재"
+      ],
+      "mood": [
+        "위엄",
+        "화려함"
+      ],
+      "image": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg/500px-Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg",
+        "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg/960px-Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg",
+        "width": 960,
+        "height": 540,
+        "alt": "2층 월대 위에 선 경복궁 근정전의 정면",
+        "focus": "50% 40%",
+        "page": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg"
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ko",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": true,
+        "credit": "Basile Morin, CC BY-SA 4.0, Wikimedia Commons"
+      },
+      "summary": "경복궁의 중심 건물이다. 임진왜란 때 불탄 뒤 고종 때 다시 지은 건물이 남아 있다.",
+      "facts": [
+        "돌로 쌓은 2층 월대 위에 서 있고, 난간에는 사신과 십이지 동물이 조각되어 있다.",
+        "정면 5칸, 측면 5칸의 중층 건물이며 팔작지붕을 얹었다.",
+        "추녀마루에는 잡상이 놓여 있다.",
+        "앞마당 길 좌우에 품계석이 늘어서 있다."
+      ],
+      "design": [
+        "월대, 계단, 건물이 층층이 쌓여 정면에서 볼 때 위계가 분명하다.",
+        "품계석과 길이 만드는 중심축은 시선을 건물로 모으는 배경 구도로 쓸 수 있다."
+      ],
+      "caution": [
+        "지금 건물은 19세기 중건 모습이다. 조선 전기 배경에 그대로 쓰면 시대가 맞지 않을 수 있다.",
+        "중건 완료 연도는 자료에 따라 1867년과 1868년으로 다르게 적혀 있다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 경복궁",
+          "url": "https://encykorea.aks.ac.kr/Article/E0002434"
+        },
+        {
+          "label": "위키백과, 근정전",
+          "url": "https://ko.wikipedia.org/wiki/%EA%B7%BC%EC%A0%95%EC%A0%84"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "dano-pungjeong",
+      "title": "단오풍정",
+      "subtitle": "신윤복의 풍속화",
+      "category": "clothing",
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "use": [
+        "캐릭터",
+        "배경",
+        "스토리"
+      ],
+      "color": [
+        "빨강",
+        "노랑",
+        "파랑"
+      ],
+      "material": [
+        "종이",
+        "직물"
+      ],
+      "mood": [
+        "해학",
+        "화려함"
+      ],
+      "image": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Hyewon-Danopungjeong.jpg/500px-Hyewon-Danopungjeong.jpg",
+        "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Hyewon-Danopungjeong.jpg/960px-Hyewon-Danopungjeong.jpg",
+        "width": 960,
+        "height": 764,
+        "alt": "단옷날 냇가에서 그네를 타고 몸을 씻는 여인들을 그린 풍속화",
+        "focus": "50% 50%",
+        "page": "https://commons.wikimedia.org/wiki/File:Hyewon-Danopungjeong.jpg"
+      },
+      "license": {
+        "name": "퍼블릭 도메인",
+        "url": null,
+        "commercial": true,
+        "modify": true,
+        "attribution": false,
+        "shareAlike": false,
+        "credit": "신윤복, 단오풍정, 간송미술관 소장"
+      },
+      "summary": "단옷날 풍경을 그린 신윤복의 그림이다. 30폭으로 된 풍속도 화첩에 들어 있다.",
+      "facts": [
+        "화첩은 간송미술관에 있으며 1970년 국보로 지정되었다.",
+        "한지에 채색한 그림이다.",
+        "화첩은 18세기 말의 풍속과 복식을 살펴볼 수 있는 자료로 평가된다."
+      ],
+      "design": [
+        "차분한 배경 위에 붉은 치마와 노란 저고리만 강하게 써서 주인공이 바로 보인다.",
+        "짧은 저고리와 풍성한 치마의 대비가 분명해 캐릭터 실루엣을 잡을 때 참고하기 좋다."
+      ],
+      "caution": [
+        "단옷날의 특별한 장면이다. 평상복 전체의 기준으로 삼지 않는다.",
+        "몸을 씻는 인물의 노출이 있다. 그림을 그대로 쓸 때는 이용 등급을 확인한다."
+      ],
+      "sources": [
+        {
+          "label": "위키백과, 신윤복필 풍속도 화첩",
+          "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EC%9C%A4%EB%B3%B5%ED%95%84_%ED%92%8D%EC%86%8D%EB%8F%84_%ED%99%94%EC%B2%A9"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "royal-early-breakfast",
+      "title": "궁중 초조반상",
+      "subtitle": "아침 수라 전에 올린 죽 상차림",
+      "category": "food",
+      "era": [
+        "조선 전기",
+        "조선 후기"
+      ],
+      "tradition": "재현",
+      "use": [
+        "소품",
+        "스토리"
+      ],
+      "color": [
+        "흰색",
+        "갈색"
+      ],
+      "material": [
+        "음식"
+      ],
+      "mood": [
+        "단정함",
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%28%ED%95%9C%EA%B5%AD%EB%AF%BC%EC%A1%B1%EB%AC%B8%ED%99%94%EB%8C%80%EB%B0%B1%EA%B3%BC%EC%82%AC%EC%A0%84%29%EC%A1%B0%EC%84%A0%EC%99%95%EC%A1%B0_%EA%B6%81%EC%A4%91%EC%9D%8C%EC%8B%9D_%EC%B4%88%EC%A1%B0%EB%B0%98%EC%83%81.jpg/500px-%28%ED%95%9C%EA%B5%AD%EB%AF%BC%EC%A1%B1%EB%AC%B8%ED%99%94%EB%8C%80%EB%B0%B1%EA%B3%BC%EC%82%AC%EC%A0%84%29%EC%A1%B0%EC%84%A0%EC%99%95%EC%A1%B0_%EA%B6%81%EC%A4%91%EC%9D%8C%EC%8B%9D_%EC%B4%88%EC%A1%B0%EB%B0%98%EC%83%81.jpg",
+        "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%28%ED%95%9C%EA%B5%AD%EB%AF%BC%EC%A1%B1%EB%AC%B8%ED%99%94%EB%8C%80%EB%B0%B1%EA%B3%BC%EC%82%AC%EC%A0%84%29%EC%A1%B0%EC%84%A0%EC%99%95%EC%A1%B0_%EA%B6%81%EC%A4%91%EC%9D%8C%EC%8B%9D_%EC%B4%88%EC%A1%B0%EB%B0%98%EC%83%81.jpg/960px-%28%ED%95%9C%EA%B5%AD%EB%AF%BC%EC%A1%B1%EB%AC%B8%ED%99%94%EB%8C%80%EB%B0%B1%EA%B3%BC%EC%82%AC%EC%A0%84%29%EC%A1%B0%EC%84%A0%EC%99%95%EC%A1%B0_%EA%B6%81%EC%A4%91%EC%9D%8C%EC%8B%9D_%EC%B4%88%EC%A1%B0%EB%B0%98%EC%83%81.jpg",
+        "width": 960,
+        "height": 722,
+        "alt": "궁중 초조반상을 재현한 상차림",
+        "focus": "50% 50%",
+        "page": "https://commons.wikimedia.org/wiki/File:(%ED%95%9C%EA%B5%AD%EB%AF%BC%EC%A1%B1%EB%AC%B8%ED%99%94%EB%8C%80%EB%B0%B1%EA%B3%BC%EC%82%AC%EC%A0%84)%EC%A1%B0%EC%84%A0%EC%99%95%EC%A1%B0_%EA%B6%81%EC%A4%91%EC%9D%8C%EC%8B%9D_%EC%B4%88%EC%A1%B0%EB%B0%98%EC%83%81.jpg"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "http://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "조선왕조 궁중음식 초조반상, 한국학중앙연구원·경두석, 공공누리 제1유형"
+      },
+      "summary": "왕실에서 아침 수라에 앞서 올린, 죽을 중심으로 한 상차림이다.",
+      "facts": [
+        "죽과 함께 물김치류, 찌개, 마른찬, 간장 같은 조미료를 차렸다.",
+        "마른찬으로 포, 북어 보푸라기, 다시마와 미역 자반 등을 올렸다.",
+        "궁중 초조반상의 찬은 밥을 올리는 수라상과 거의 같은 구색이었다.",
+        "죽은 병을 다스리는 음식으로도 쓰였다."
+      ],
+      "design": [
+        "짙은 상 위에 흰 그릇만 올려 음식 색이 또렷하게 보인다. 아이템 화면의 바탕색을 정할 때 참고할 수 있다."
+      ],
+      "caution": [
+        "사진은 2007년에 촬영한 재현 상차림이다. 조선시대에 찍힌 기록이 아니다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 죽상",
+          "url": "https://encykorea.aks.ac.kr/Article/E0068452"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "gangnyeong-talchum",
+      "title": "강령탈춤",
+      "subtitle": "황해도에서 전해진 탈춤",
+      "category": "life",
+      "era": [
+        "조선 후기",
+        "현대"
+      ],
+      "tradition": "재현",
+      "use": [
+        "캐릭터",
+        "스토리"
+      ],
+      "color": [
+        "빨강",
+        "노랑",
+        "검정"
+      ],
+      "material": [
+        "직물"
+      ],
+      "mood": [
+        "해학"
+      ],
+      "image": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/15503_%EC%98%81%EA%B0%90%2C_%EB%8D%9C%EB%A8%B8%EB%A6%AC%EC%A7%91%EC%B6%A4_%EA%B5%AD%EA%B0%80%EB%AC%B4%ED%98%95_%EA%B0%95%EB%A0%B9%ED%83%88%EC%B6%A4_2002_%EC%84%9C%EC%9A%B8_%EA%B8%B0%EB%A1%9D%ED%99%94_%EA%B5%AD%EB%A6%BD%EB%AC%B4%ED%98%95%EC%9C%A0%EC%82%B0%EC%9B%90.jpg/500px-15503_%EC%98%81%EA%B0%90%2C_%EB%8D%9C%EB%A8%B8%EB%A6%AC%EC%A7%91%EC%B6%A4_%EA%B5%AD%EA%B0%80%EB%AC%B4%ED%98%95_%EA%B0%95%EB%A0%B9%ED%83%88%EC%B6%A4_2002_%EC%84%9C%EC%9A%B8_%EA%B8%B0%EB%A1%9D%ED%99%94_%EA%B5%AD%EB%A6%BD%EB%AC%B4%ED%98%95%EC%9C%A0%EC%82%B0%EC%9B%90.jpg",
+        "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/15503_%EC%98%81%EA%B0%90%2C_%EB%8D%9C%EB%A8%B8%EB%A6%AC%EC%A7%91%EC%B6%A4_%EA%B5%AD%EA%B0%80%EB%AC%B4%ED%98%95_%EA%B0%95%EB%A0%B9%ED%83%88%EC%B6%A4_2002_%EC%84%9C%EC%9A%B8_%EA%B8%B0%EB%A1%9D%ED%99%94_%EA%B5%AD%EB%A6%BD%EB%AC%B4%ED%98%95%EC%9C%A0%EC%82%B0%EC%9B%90.jpg/960px-15503_%EC%98%81%EA%B0%90%2C_%EB%8D%9C%EB%A8%B8%EB%A6%AC%EC%A7%91%EC%B6%A4_%EA%B5%AD%EA%B0%80%EB%AC%B4%ED%98%95_%EA%B0%95%EB%A0%B9%ED%83%88%EC%B6%A4_2002_%EC%84%9C%EC%9A%B8_%EA%B8%B0%EB%A1%9D%ED%99%94_%EA%B5%AD%EB%A6%BD%EB%AC%B4%ED%98%95%EC%9C%A0%EC%82%B0%EC%9B%90.jpg",
+        "width": 960,
+        "height": 635,
+        "alt": "강령탈춤에서 영감과 덜머리집이 탈을 쓰고 춤추는 장면",
+        "focus": "50% 30%",
+        "page": "https://commons.wikimedia.org/wiki/File:15503_%EC%98%81%EA%B0%90,_%EB%8D%9C%EB%A8%B8%EB%A6%AC%EC%A7%91%EC%B6%A4_%EA%B5%AD%EA%B0%80%EB%AC%B4%ED%98%95_%EA%B0%95%EB%A0%B9%ED%83%88%EC%B6%A4_2002_%EC%84%9C%EC%9A%B8_%EA%B8%B0%EB%A1%9D%ED%99%94_%EA%B5%AD%EB%A6%BD%EB%AC%B4%ED%98%95%EC%9C%A0%EC%82%B0%EC%9B%90.jpg"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "http://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "강령탈춤(2002), 국가유산청, 공공누리 제1유형"
+      },
+      "summary": "황해도 강령에서 단오에 놀던 탈춤이다. 파계승, 양반, 처첩 갈등을 풍자한다.",
+      "facts": [
+        "사자춤부터 영감과 할미광대춤까지 일곱 과장으로 이루어진다.",
+        "사람 얼굴을 사실적으로 나타낸 인물탈을 쓴다. 이 점이 봉산탈춤과 다르다.",
+        "느린 장단에 긴 장삼 소매를 고개 너머로 휘두르는 장삼춤이 중심이다.",
+        "공연 전에 탈과 의상을 갖추고 행렬하는 길놀이를 한다."
+      ],
+      "design": [
+        "긴 소매가 몸보다 늦게 따라오는 움직임은 천 애니메이션의 참고가 된다.",
+        "말뚝이, 취발이, 노승처럼 역할이 뚜렷해 캐릭터 묶음을 짤 때 쓸 수 있다."
+      ],
+      "caution": [
+        "지역마다 탈의 모양이 다르다. 봉산탈이나 하회탈과 섞지 않는다.",
+        "사진에 관객 얼굴이 보인다. 사진을 그대로 쓰려면 초상권을 따로 확인한다."
+      ],
+      "sources": [
+        {
+          "label": "국가유산포털, 강령탈춤",
+          "url": "https://www.heritage.go.kr/DATA1/heritage/hub_img/html/cul_1271100340000.html"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "crane-cloud-maebyeong",
+      "title": "청자 상감 구름 학 무늬 매병",
+      "subtitle": "고려 상감청자",
+      "category": "artifact",
+      "era": [
+        "고려"
+      ],
+      "tradition": "고증",
+      "use": [
+        "소품",
+        "UI"
+      ],
+      "color": [
+        "초록",
+        "흰색",
+        "검정"
+      ],
+      "material": [
+        "흙·도자"
+      ],
+      "mood": [
+        "단정함",
+        "신비로움"
+      ],
+      "image": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240199.jpg/500px-%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240199.jpg",
+        "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240199.jpg/960px-%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240199.jpg",
+        "width": 960,
+        "height": 1280,
+        "alt": "구름과 학 무늬를 새긴 고려 청자 매병",
+        "focus": "50% 35%",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240199.jpg"
+      },
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ko",
+        "commercial": true,
+        "modify": true,
+        "attribution": false,
+        "shareAlike": false,
+        "credit": "메트로폴리탄 미술관, CC0"
+      },
+      "summary": "어깨가 넓고 아래로 좁아지는 매병에 구름과 학을 상감으로 새긴 고려 청자다.",
+      "facts": [
+        "메트로폴리탄 미술관은 12세기 후반 작품으로 본다.",
+        "매병은 술이나 음료를 담는 데 쓴 병이다.",
+        "무늬를 상감으로 넣고 청자 유약을 씌웠다.",
+        "학과 구름은 오래 사는 것을 상징한다."
+      ],
+      "design": [
+        "넓은 여백에 작은 학을 흩어 놓은 배치는 UI 배경 무늬로 옮기기 좋다.",
+        "옥빛 바탕에 흰색과 검은색만 쓴 배색이라 글자를 올려도 방해가 적다."
+      ],
+      "caution": [
+        "중국에도 비슷한 모양의 매병이 있다. 고려 양식으로 쓰려면 모양뿐 아니라 상감 무늬와 유약 색을 함께 참고한다."
+      ],
+      "sources": [
+        {
+          "label": "메트로폴리탄 미술관, Maebyeong decorated with cranes and clouds",
+          "url": "https://www.metmuseum.org/art/collection/search/39590"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "silk-pojagi",
+      "title": "비단 조각 보자기",
+      "subtitle": "천 조각을 이어 만든 보자기",
+      "category": "pattern",
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "use": [
+        "UI",
+        "소품"
+      ],
+      "color": [
+        "빨강",
+        "노랑",
+        "초록",
+        "파랑"
+      ],
+      "material": [
+        "직물"
+      ],
+      "mood": [
+        "화려함"
+      ],
+      "image": {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/1996.372_-_Wrapping_Cloth%2C_Pojagi.jpg/500px-1996.372_-_Wrapping_Cloth%2C_Pojagi.jpg",
+        "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/1996.372_-_Wrapping_Cloth%2C_Pojagi.jpg/960px-1996.372_-_Wrapping_Cloth%2C_Pojagi.jpg",
+        "width": 960,
+        "height": 949,
+        "alt": "여러 색의 비단 조각을 이어 붙인 네모난 보자기",
+        "focus": "50% 50%",
+        "page": "https://commons.wikimedia.org/wiki/File:1996.372_-_Wrapping_Cloth,_Pojagi.jpg"
+      },
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ko",
+        "commercial": true,
+        "modify": true,
+        "attribution": false,
+        "shareAlike": false,
+        "credit": "시카고 미술관, CC0"
+      },
+      "summary": "비단 조각을 이어 만든 19세기 보자기다. 물건을 싸거나 덮는 데 쓰는 천이다.",
+      "facts": [
+        "시카고 미술관은 1801~1900년에 만든 것으로 적는다.",
+        "평직 비단 조각을 잇고 끈을 달았다.",
+        "크기는 약 116.2 × 115.7cm다."
+      ],
+      "design": [
+        "네모와 세모 조각이 가운데 네모를 겹겹이 둘러싼 구성이라, 메뉴 테두리나 화면 분할 무늬로 옮기기 좋다.",
+        "조각마다 색이 다르지만 크기와 방향에 규칙이 있어 복잡해도 한 덩어리로 보인다."
+      ],
+      "caution": [
+        "면 분할만 따오면 서양 추상화처럼 보일 수 있다. 바느질 선과 천의 질감을 함께 살린다."
+      ],
+      "sources": [
+        {
+          "label": "위키미디어 공용, 시카고 미술관 소장품 정보",
+          "url": "https://commons.wikimedia.org/wiki/File:1996.372_-_Wrapping_Cloth,_Pojagi.jpg"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hanbok-workwear",
+      "title": "한복근무복",
+      "subtitle": "일할 때 입도록 만든 현대 한복",
+      "category": "fusion",
+      "era": [
+        "현대"
+      ],
+      "tradition": "개량",
+      "use": [
+        "캐릭터"
+      ],
+      "color": [],
+      "material": [
+        "직물"
+      ],
+      "mood": [
+        "단정함"
+      ],
+      "image": null,
+      "license": {
+        "name": "이용 조건 확인 안 됨",
+        "url": null,
+        "commercial": null,
+        "modify": null,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "문화체육관광부, 한국공예·디자인문화진흥원"
+      },
+      "summary": "문화체육관광부와 한국공예·디자인문화진흥원이 개발한 근무용 한복이다.",
+      "facts": [
+        "2020년 문화예술업, 2021년 관광숙박업에 맞춘 디자인을 개발했다.",
+        "2023년 1월 전시에서 항공, 열차 등 운송 분야와 여가 서비스직 근무복 25벌을 처음 공개했다.",
+        "종사자와 한복·패션 전문가의 자문을 거쳐 일하기 편하게 만들었다."
+      ],
+      "design": [
+        "직업마다 요구가 다른 옷이라, 같은 세계관에서 역할별 의상을 나누는 방식으로 참고할 수 있다."
+      ],
+      "caution": [
+        "현대에 새로 만든 옷이다. 전통 복식의 근거로 쓰지 않는다.",
+        "디자이너의 저작물이므로 원문에서 보고 참고만 한다."
+      ],
+      "sources": [
+        {
+          "label": "대한민국 정책브리핑, 전통한복·한복근무복 전시 (2023-01-09)",
+          "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148910312"
+        }
+      ],
+      "reviewed": false
+    }
+  ]
+}
