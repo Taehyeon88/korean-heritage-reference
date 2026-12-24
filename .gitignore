@@ -5,3 +5,6 @@
 node_modules/
 .DS_Store
 Thumbs.db
+
+# 검증 전 후보와 검증 기록
+work/
