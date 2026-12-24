@@ -19,6 +19,7 @@ let tags;
 let items = [];
 let listScroll = 0;
 let openedFromList = false;
+let openedCard = null;
 let state;
 
 /* ---------- 자료 ---------- */
@@ -285,12 +286,22 @@ function render() {
   }
 }
 
+/** 화면이 바뀌면 초점이 사라지므로, 목록에서는 열었던 카드로, 나머지는 본문으로 옮긴다. */
+function moveFocus() {
+  const opened = !state.item && openedCard && $("grid").querySelector(`[data-item="${CSS.escape(openedCard)}"]`);
+  (opened || $("main")).focus({ preventScroll: true });
+  if (!opened) return;
+  // 새로 고침 등으로 스크롤 위치를 잃어 카드가 화면 밖에 있을 때만 스크롤한다.
+  const { top, bottom } = opened.getBoundingClientRect();
+  if (bottom <= 0 || top >= innerHeight) opened.scrollIntoView({ block: "nearest" });
+}
+
 function navigate(url) {
   if (!state.item) listScroll = scrollY;
-  history.pushState({ inApp: true }, "", url);
+  history.pushState({ inApp: true, openedCard }, "", url);
   state = readUrl();
   render();
-  $("main").focus({ preventScroll: true });
+  moveFocus();
 }
 
 function bindEvents() {
@@ -299,19 +310,31 @@ function bindEvents() {
     const link = event.target.closest("a[data-item], a[data-back], #home");
     if (!link) return;
     event.preventDefault();
-    if (link.id === "home") { navigate(location.pathname); listScroll = 0; scrollTo(0, 0); return; }
+    if (link.id === "home") { openedCard = null; navigate(location.pathname); listScroll = 0; scrollTo(0, 0); return; }
     if (link.dataset.item) openedFromList = !state.item;
+    if (link.dataset.item && !state.item) {
+      openedCard = link.dataset.item;
+      history.replaceState({ ...history.state, openedCard }, "");
+    }
     // 목록에서 바로 들어왔으면 뒤로 가기와 같게 움직여 방문 기록이 쌓이지 않게 한다.
     if ("back" in link.dataset && openedFromList && history.state?.inApp) history.back();
     else navigate(link.href);
   });
-  addEventListener("popstate", () => { state = readUrl(); openedFromList = Boolean(state.item && history.state?.inApp && openedFromList); render(); });
+  addEventListener("popstate", () => {
+    state = readUrl();
+    openedFromList = Boolean(state.item && history.state?.inApp && openedFromList);
+    // 상세에서 "본문으로 건너뛰기"를 누르면 기록에 카드가 없으므로 알던 값을 그대로 쓴다.
+    openedCard = history.state?.openedCard ?? (state.item ? openedCard : null);
+    render();
+    moveFocus();
+  });
 
   $("search-form").addEventListener("submit", (event) => event.preventDefault());
   $("search").addEventListener("input", (event) => {
     if (state.item) {
       const query = event.target.value;
       listScroll = 0;
+      openedCard = null;
       navigate(toUrl({ ...state, item: null, query }));
       event.target.value = query;
       event.target.focus();
@@ -348,6 +371,7 @@ async function start() {
   }
   history.scrollRestoration = "manual";
   state = readUrl();
+  openedCard = history.state?.openedCard ?? null;
   buildControls();
   bindEvents();
   render();
