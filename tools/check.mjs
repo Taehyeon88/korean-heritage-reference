@@ -1,0 +1,45 @@
+// 항목 하나를 검사해 오류 문장 목록을 돌려준다. validate.mjs와 publish.mjs가 함께 쓴다.
+import { readFile } from "node:fs/promises";
+
+export const dataUrl = (name) => new URL(`../docs/data/${name}`, import.meta.url);
+export const workUrl = (name) => new URL(`../work/${name}`, import.meta.url);
+export const readJson = async (url) => JSON.parse(await readFile(url, "utf8"));
+
+export function checkItem(item, tags) {
+  const errors = [];
+  const fail = (message) => errors.push(message);
+  if (!/^[a-z0-9-]+$/.test(item.id ?? "")) fail("id는 영문 소문자, 숫자, 하이픈만 씁니다");
+  if (!tags.categories.some((c) => c.id === item.category)) fail(`없는 카테고리: ${item.category}`);
+  for (const key of ["title", "summary", "tradition"]) if (!item[key]) fail(`${key}가 비어 있습니다`);
+  // 화면이 배열로 읽는 값. 빠지면 사이트 전체가 열리지 않는다.
+  for (const key of ["era", "facts", "design", "caution"]) if (!Array.isArray(item[key])) fail(`${key}는 배열이어야 합니다`);
+  for (const facet of tags.facets) {
+    if (facet.id === "license") continue; // 이용 조건은 화면에서 계산한다
+    for (const value of [item[facet.id] ?? []].flat())
+      if (!facet.values.includes(value)) fail(`${facet.label}에 없는 태그: ${value}`);
+  }
+  if (!item.sources?.length) fail("출처가 없습니다");
+  for (const source of item.sources ?? []) if (!/^https?:\/\//.test(source.url)) fail(`잘못된 출처 주소: ${source.url}`);
+  for (const key of ["commercial", "modify"])
+    if (![true, false, null].includes(item.license?.[key])) fail(`license.${key}는 true, false, null 중 하나여야 합니다`);
+  if (item.license?.attribution && !item.license.credit) fail("출처 표시 문구가 없습니다");
+  if (item.image) {
+    if (!item.image.alt) fail("이미지 설명(alt)이 없습니다");
+    if (item.license?.commercial == null || item.license?.modify == null)
+      fail("이용 조건을 모르는 이미지는 싣지 않고 원문 링크만 둡니다");
+  }
+  return errors;
+}
+
+/** 후보 파일은 항목 형식에 근거(evidence)를 더한 것이다. */
+export function checkCandidate(candidate, tags, publishedIds) {
+  const errors = checkItem(candidate, tags);
+  if (publishedIds.has(candidate.id)) errors.push("이미 게시된 id입니다");
+  if (candidate.reviewed !== false) errors.push("후보의 reviewed는 false여야 합니다");
+  const sources = new Set((candidate.sources ?? []).map((s) => s.url));
+  const evidence = Array.isArray(candidate.evidence) ? candidate.evidence : [];
+  const fields = ["summary", ...[candidate.facts ?? []].flat().map((_, index) => `facts[${index}]`)];
+  for (const field of fields) if (!evidence.some((e) => e.field === field && e.where)) errors.push(`${field}의 근거가 없습니다`);
+  for (const { field, url } of evidence) if (!sources.has(url)) errors.push(`${field}의 근거 주소가 sources에 없습니다: ${url}`);
+  return errors;
+}

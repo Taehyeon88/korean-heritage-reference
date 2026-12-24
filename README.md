@@ -12,6 +12,8 @@ python -m http.server 8765 --bind 127.0.0.1 -d docs
 
 ## 자료 추가
 
+Claude Code에서는 `/add-refs 식문화 5`처럼 요청하면 조사, 검증, 승인, 게시 순서로 진행합니다. 화면을 바꿀 때는 `/web-task 비교 화면 만들기`처럼 요청합니다. 직접 추가하려면 아래 순서를 따릅니다.
+
 1. `docs/data/items.json`에 항목을 추가합니다. 기존 항목을 복사해 고치면 편합니다.
 2. 태그는 `docs/data/tags.json`에 있는 값만 씁니다.
 3. `node tools/validate.mjs`로 빠진 값과 잘못된 태그를 검사합니다.
@@ -29,8 +31,10 @@ python -m http.server 8765 --bind 127.0.0.1 -d docs
 | 위치 | 내용 |
 |---|---|
 | `docs/` | 사이트로 게시되는 파일 |
-| `tools/` | 자료 검사 스크립트 |
+| `tools/` | 자료 검사, 승인된 자료 게시 스크립트 |
+| `.claude/` | AI 에이전트와 명령 |
 | `기획안.md` | 목적, 분류 기준, 진행 순서 |
+| `AI_워크플로우_설계.md` | AI 역할과 작업 흐름 |
 
 ## 권리
 
