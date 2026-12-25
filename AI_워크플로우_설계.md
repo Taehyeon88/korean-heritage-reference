@@ -90,6 +90,7 @@ AI 역할을 **4개**로 나누고, 일은 **자료 추가**와 **웹 개발** �
     web-tester.md
   skills/
     add-refs/SKILL.md     /add-refs 식문화 5
+    find-images/SKILL.md  /find-images 보자기
     web-task/SKILL.md     /web-task 비교 화면 만들기
     task-commit/SKILL.md  작업을 끝내면 검사하고 커밋·푸시
     next-task/            남은 일에서 다음 할 일 하나를 추천
