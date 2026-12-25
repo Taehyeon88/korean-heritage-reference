@@ -19,7 +19,7 @@ for (const file of files) {
   try {
     const { evidence, tagSuggestions, notes, update, ...candidate } = await readJson(workUrl(`candidates/${file}`));
     const published = items.find((item) => item.id === candidate.id);
-    if (published && JSON.stringify({ ...candidate, reviewed: true }) === JSON.stringify(published)) continue; // 이미 게시됨
+    if (published && JSON.stringify({ ...candidate, reviewed: published.reviewed }) === JSON.stringify(published)) continue; // 이미 게시됨
     const fresh = existsSync(review) && statSync(review).mtimeMs >= statSync(workUrl(`candidates/${file}`)).mtimeMs;
     const errors = checkCandidate({ evidence, update, ...candidate }, tags, ids);
     const state = errors.length ? `형식 오류 ${errors.length}개` : fresh ? `검증 판정 "${(await readJson(review)).verdict}"` : "검증 필요";

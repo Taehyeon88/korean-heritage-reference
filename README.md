@@ -12,7 +12,7 @@ python -m http.server 8765 --bind 127.0.0.1 -d docs
 
 ## 자료 추가
 
-Claude Code에서는 `/add-refs 식문화 5`처럼 요청하면 조사, 검증, 승인, 게시 순서로 진행합니다. 화면을 바꿀 때는 `/web-task 비교 화면 만들기`처럼 요청합니다. 직접 추가하려면 아래 순서를 따릅니다.
+Claude Code에서는 `/add-refs 식문화 5`처럼 요청하면 조사, 검증, 승인, 게시, 공개 확인까지 AI가 진행합니다. 화면을 바꿀 때는 `/web-task 비교 화면 만들기`처럼 요청합니다. 직접 추가하려면 아래 순서를 따릅니다.
 
 1. `docs/data/items.json`에 항목을 추가합니다. 기존 항목을 복사해 고치면 편합니다.
 2. 태그는 `docs/data/tags.json`에 있는 값만 씁니다.
@@ -27,7 +27,7 @@ Claude Code에서는 `/add-refs 식문화 5`처럼 요청하면 조사, 검증, 
 | `image` | 이용 조건을 모르면 `null`. 화면에는 원문 링크만 나옴 |
 | `image.caption` | 이미지에서 무엇을 봐야 하는지 한 줄. 없어도 됨 |
 | `gallery` | 추가 이미지 목록. 없어도 됨. 이미지마다 `caption`, `page`와 이용 조건(`license`)을 적고, 조건을 모르면 `caption`과 `page`만 적어 링크로 둠 |
-| `reviewed` | 사람이 확인한 뒤 `true` |
+| `reviewed` | 사람이 확인한 뒤 `true`. AI가 승인해 게시한 자료는 `false` |
 
 ## 폴더
 

@@ -16,7 +16,7 @@ description: 자료, 화면, 스크립트, 문서, AI 규칙 작업을 끝내고
 1. **검사 확인** (해당하는 것만)
    | 바꾼 것 | 필요한 확인 |
    |---|---|
-   | `docs/data/` | `node tools/validate.mjs`. 내용을 바꿨으면 `verifier` 통과와 사람 승인 |
+   | `docs/data/` | `node tools/validate.mjs`. 내용을 바꿨으면 `verifier` 통과와 `add-refs`의 승인 기준, 로컬 화면 확인 |
    | 화면, 동작 | `node --check docs/js/app.js`와 `web-tester` 통과. 생략 기준은 `web-task` |
    | `tools/` | `node tools/validate.mjs`와, 바꾼 동작의 정상·오류 입력을 복사본에서 실행 |
    | `.claude/hooks/` | `node --test .claude/hooks/guard-git.test.mjs` |
