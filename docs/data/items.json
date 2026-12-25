@@ -6263,6 +6263,189 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "seongdeok-bell",
+      "title": "성덕대왕신종",
+      "subtitle": "비천이 옷자락을 날리며 공양하는 신라의 큰 종",
+      "category": [
+        "effect",
+        "pattern"
+      ],
+      "topic": [
+        "설화·신앙",
+        "공예·예술"
+      ],
+      "era": [],
+      "tradition": "고증",
+      "color": [
+        "초록",
+        "회색"
+      ],
+      "material": [
+        "금속"
+      ],
+      "mood": [
+        "신비로움",
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/ee17afb2-e428-4311-a918-11e87686b93c?preset=page",
+        "large": "https://devin.aks.ac.kr/image/ee17afb2-e428-4311-a918-11e87686b93c?preset=orig",
+        "width": 1198,
+        "height": 1200,
+        "alt": "푸른빛 도는 종의 표면에, 연꽃 자리에 무릎을 대고 앉아 손잡이 달린 물건을 든 작은 인물과 위로 길게 솟는 옷자락, 둘레의 구름 같은 꽃 덩굴이 돋아 있다",
+        "focus": "50% 50%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0029268",
+        "caption": "비천: 작은 몸 뒤로 옷자락과 띠가 불꽃처럼 솟고, 아래와 옆을 구름 같은 꽃 덩굴이 감싼다"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[성덕대왕 신종 비천] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "반대 방향을 향한 비천: 옷자락의 가는 선과 물방울 모양으로 모이는 바깥 윤곽",
+          "thumb": "https://devin.aks.ac.kr/image/92f0e01b-56b0-4a85-b28b-3bc36f79db13?preset=page",
+          "large": "https://devin.aks.ac.kr/image/92f0e01b-56b0-4a85-b28b-3bc36f79db13?preset=orig",
+          "width": 800,
+          "height": 1200,
+          "alt": "어두운 금속 표면에 왼쪽을 향해 무릎 꿇은 비천과 위로 흐르는 옷자락, 둘레의 덩굴무늬 부조",
+          "focus": "50% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0029268",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[성덕대왕 신종 비천] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "종 전체: 위의 네모 칸(유곽), 비천과 둥근 연꽃 당좌, 물결처럼 굽은 아래 가장자리",
+          "thumb": "https://devin.aks.ac.kr/image/1a8353e8-0390-449f-9bc1-8b8c155e0be5?preset=page",
+          "large": "https://devin.aks.ac.kr/image/1a8353e8-0390-449f-9bc1-8b8c155e0be5?preset=orig",
+          "width": 958,
+          "height": 1200,
+          "alt": "격자 천장 아래 매달린 청록빛 큰 종을 정면에서 본 모습, 뒤로 단풍 든 나무가 보인다",
+          "focus": "50% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0029268",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[성덕대왕 신종] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "아래 띠: 여덟 굽이의 종 입을 따라 덩굴무늬를 두르고 굽이에 연꽃을 놓았다",
+          "thumb": "https://devin.aks.ac.kr/image/9fc0e9fe-993c-4974-989e-833d4011d11a?preset=page",
+          "large": "https://devin.aks.ac.kr/image/9fc0e9fe-993c-4974-989e-833d4011d11a?preset=orig",
+          "width": 1200,
+          "height": 800,
+          "alt": "종 아랫부분의 물결 모양 가장자리를 따라 덩굴무늬와 둥근 꽃무늬가 돋은 넓은 띠",
+          "focus": "50% 60%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0029268",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[성덕대왕 신종 하대] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "치는 자리(당좌): 가운데 둥근 면을 겹겹의 연꽃잎이 두른다",
+          "thumb": "https://devin.aks.ac.kr/image/1634dfd1-573b-4b42-abae-06663ee78ba9?preset=page",
+          "large": "https://devin.aks.ac.kr/image/1634dfd1-573b-4b42-abae-06663ee78ba9?preset=orig",
+          "width": 1200,
+          "height": 800,
+          "alt": "어두운 종 표면에 돋은 둥근 연꽃무늬",
+          "focus": "50% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0029268",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[성덕대왕 신종 당좌] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "꼭대기: 용 모양 고리(용뉴)와 원통 모양 음통, 어깨의 덩굴무늬 띠",
+          "thumb": "https://devin.aks.ac.kr/image/67d89456-9bd2-4f08-a2e2-1c337b7c8d4f?preset=page",
+          "large": "https://devin.aks.ac.kr/image/67d89456-9bd2-4f08-a2e2-1c337b7c8d4f?preset=orig",
+          "width": 1200,
+          "height": 787,
+          "alt": "종 꼭대기의 용머리 고리와 원통, 검은 쇠 걸이, 뒤의 격자 천장",
+          "focus": "50% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0029268",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[성덕대왕 신종 용뉴] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "신라 경덕왕은 아버지 성덕왕의 공덕을 알리려 큰 종을 만들기 시작했지만 끝을 보지 못했고, 종은 771년 혜공왕 때에야 완성되었다. 몸통에 새긴 글은 종소리를 타고 그 공덕이 널리 퍼져 나라가 평안하기를 빈다. 한편 종을 만들려고 어린아이를 바쳤다는 이야기가 전해지며, 종은 '에밀레종'으로도 불린다. 그 곁에서 비천은 연꽃 자리에 앉아 하늘로 치솟는 옷자락에 싸인 채 공양한다.",
+      "facts": [
+        "771년(혜공왕 7)에 완성한 통일신라(남북국시대)의 범종이다. 국보이며 국립경주박물관에 있다.",
+        "크기는 출처마다 다르다. 백과사전 사진 설명은 높이 333cm, 입지름 227cm다. 경주시 소식지의 이채경 학예연구관 글은 높이 3.66m, 입지름 2.27m, 두께 11~25cm이며, 1997년 국립경주박물관 앞마당에서 잰 무게가 18.9톤이라고 적는다.",
+        "명문은 서문 630자와 명 200자다. 상원사 동종처럼 천판이 아니라 종 몸통에 돋을새김했다.",
+        "명문을 지은 사람은 김필계라고도 김필오라고도 하나, 백과사전은 글자가 닳아 분명하지 않다고 적는다.",
+        "처음에는 봉덕사에 달았고, 절이 수해로 없어진 뒤 영묘사로, 다시 봉황대의 종각으로 옮겼다. 1915년 8월 종각과 함께 박물관으로 옮겼다.",
+        "비천상은 4구로 2구씩 마주 보며, 연꽃 자리에서 공양한다. 둘레에 보상화가 구름처럼 피어오르고 천의와 영락이 휘날린다. 자세를 백과사전 본문은 무릎을 '세우고', 사진 설명은 '꿇고'라고 적는다.",
+        "위아래 띠는 보상당초문이 주된 무늬다. 위쪽 띠 아래 네 곳에 유곽이 있고, 유곽 안에는 연꽃 모양 유두 9개가 있다.",
+        "당좌는 8판 연꽃 모양 2개가 서로 어긋나게 놓였다. 종 입은 여덟 모로 굽은 팔능형이며, 모마다 큰 연꽃을 놓았다.",
+        "소리통(음통)은 여러 단에 위아래로 향한 연꽃잎을 둘렀고, 고리(용뉴)는 용의 머리와 몸을 생동감 있게 새겼다.",
+        "이채경 학예연구관은 일제강점기 전의 문헌에는 '에밀레종'이라는 이름이 없으며, 아이를 바친 전설이 이 종의 이야기로 굳은 데에는 1943년 함세덕의 희곡이 있었다고 주장한다."
+      ],
+      "design": [
+        "작고 도톰한 몸 뒤로 옷자락과 구슬 띠를 몸보다 훨씬 길게, 끝이 가늘어지는 불꽃 모양으로 올려 떠 있는 느낌을 낸다.",
+        "연꽃 자리 아래에서 구름 같은 꽃 덩굴이 양옆으로 말려 올라가, 비천 전체를 물방울꼴 윤곽 안에 담는다."
+      ],
+      "caution": [
+        "비천에 날개를 달지 않는다. 이 부조에서 날리는 것은 천의와 영락이다.",
+        "아이를 넣어 종을 만들었다는 것은 전해지는 이야기다. 실제 사건처럼 쓰지 않는다.",
+        "종 입은 매끈한 원이 아니라 여덟 굽이다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 성덕대왕신종",
+          "url": "https://encykorea.aks.ac.kr/Article/E0029268"
+        },
+        {
+          "label": "한국민족문화대백과사전, 인주설화",
+          "url": "https://encykorea.aks.ac.kr/Article/E0047038"
+        },
+        {
+          "label": "경주시 웹진, 성덕대왕신종의 무게는 왜 18.9톤일까?(이채경)",
+          "url": "https://www.gyeongju.go.kr/webzine/GJstory/vol165/html/post/4795.html"
+        },
+        {
+          "label": "경주시 웹진, 성덕대왕신종을 더 이상 에밀레종으로 부르지 말자(이채경)",
+          "url": "https://www.gyeongju.go.kr/webzine/GJstory/vol162/html/post/4008.html"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
