@@ -388,6 +388,7 @@
       "category": "life",
       "era": [
         "조선 후기",
+        "근대",
         "현대"
       ],
       "tradition": "재현",
@@ -398,50 +399,168 @@
       "color": [
         "빨강",
         "노랑",
-        "검정"
+        "검정",
+        "흰색"
       ],
       "material": [
-        "직물"
+        "직물",
+        "종이"
       ],
       "mood": [
         "해학"
       ],
-      "image": null,
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/8abdccc2-cd09-4962-9446-0f98d327d329?preset=orig",
+        "large": "https://devin.aks.ac.kr/image/8abdccc2-cd09-4962-9446-0f98d327d329?preset=orig",
+        "width": 1200,
+        "height": 789,
+        "alt": "마른 풀밭에서 긴 흰 천을 뿌리며 춤추는 탈춤꾼들과 뒤에 선 '강령탈' 글자의 긴 깃발",
+        "focus": "50% 60%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0001066",
+        "caption": "제8과장(노승춤) 장면: 여럿이 흰 천을 뿌려 올리는 군무와 세로로 긴 깃발"
+      },
       "license": {
-        "name": "공공누리 제1유형으로 알려졌으나 원출처에서 확인 안 됨",
-        "url": null,
-        "commercial": null,
-        "modify": null,
+        "name": "공공누리 제1유형",
+        "url": "http://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
         "attribution": true,
         "shareAlike": false,
-        "credit": "강령탈춤(2002), 국가유산청"
+        "credit": "[강령탈춤 / 제8과장] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
       },
-      "summary": "황해도 강령에서 단오에 놀던 탈춤이다. 파계승, 양반, 처첩 갈등을 풍자한다.",
+      "gallery": [
+        {
+          "caption": "말뚝이탈: 검붉은 얼굴, 흰 테를 두른 눈, 코·볼·턱의 금빛 혹, 종이꽃을 얹은 챙모자",
+          "thumb": "https://devin.aks.ac.kr/image/02353fe9-3010-4e3a-9a92-79f34c44afcc?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/02353fe9-3010-4e3a-9a92-79f34c44afcc?preset=orig",
+          "width": 778,
+          "height": 1200,
+          "alt": "검붉은 탈에 분홍·노랑·흰 꽃을 단 모자를 쓰고 붉은 윗옷을 입은 연희자의 상반신",
+          "focus": "50% 35%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0001066",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[강령탈춤 / 말뚝이탈] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "제2과장(말뚝이춤): 긴 흰 천을 어깨 위로 넘기는 동작, 붉은 윗옷과 노란 띠, 흰 바지",
+          "thumb": "https://devin.aks.ac.kr/image/a31600da-bd18-433d-ab0b-6fab51019580?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/a31600da-bd18-433d-ab0b-6fab51019580?preset=orig",
+          "width": 1175,
+          "height": 899,
+          "alt": "붉은 윗옷을 입고 탈을 쓴 두 사람이 흰 천을 휘두르며 마주 춤추는 모습",
+          "focus": "50% 60%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0001066",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[강령탈춤 / 제2과장] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "제3과장(목중춤): 머리 위로 날개처럼 치솟는 검고 긴 소매, 흰 털모자, 붉은 꽃무늬 허리띠",
+          "thumb": "https://devin.aks.ac.kr/image/6520b35a-d909-4313-9c21-4b094789116c?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/6520b35a-d909-4313-9c21-4b094789116c?preset=orig",
+          "width": 1200,
+          "height": 903,
+          "alt": "검은 긴소매 옷을 입은 두 탈춤꾼 중 뒤의 사람이 두 소매를 높이 뿌려 올린 모습",
+          "focus": "50% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0001066",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[강령탈춤 / 제3과장] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "제4과장(상좌춤): 흰 옷과 흰 고깔, 가슴을 가로지른 붉은 띠, 옅은 살색 탈",
+          "thumb": "https://devin.aks.ac.kr/image/2855d2f9-baac-48a4-b926-8f67bd090b67?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/2855d2f9-baac-48a4-b926-8f67bd090b67?preset=orig",
+          "width": 1200,
+          "height": 773,
+          "alt": "흰 옷에 붉은 띠를 두르고 흰 고깔과 탈을 쓴 두 사람이 소매를 펼친 모습",
+          "focus": "50% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0001066",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[강령탈춤 / 제4과장] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "제1과장(사자춤): 흰 털의 큰 사자 몸, 붉은 수염, 이빨을 드러낸 얼굴, 붉은 옷의 원숭이",
+          "thumb": "https://devin.aks.ac.kr/image/6d34d25d-1d35-4b56-ab1d-0754c6a6b72f?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/6d34d25d-1d35-4b56-ab1d-0754c6a6b72f?preset=orig",
+          "width": 1200,
+          "height": 796,
+          "alt": "풀밭에서 흰 털의 사자 양옆에 검은 옷의 탈춤꾼과, 붉은 두건과 옷에 파란 소매를 단 연희자가 선 모습",
+          "focus": "55% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0001066",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[강령탈춤 / 제1과장] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "황해도 강령 지방에 전해 온 탈춤으로, 해마다 5월 단오에 놀았다. 파계승과 양반을 풍자하고 처첩의 갈등과 서민의 삶을 그린다. 20세기 초에 성행했고 6·25전쟁 뒤에는 월남한 연희자들이 서울에서 이어 오고 있으며, 1970년 국가무형유산으로 지정되었다.",
       "facts": [
-        "사자춤부터 영감과 할미광대춤까지 일곱 과장으로 이루어진다.",
+        "국가유산포털은 사자춤부터 영감과 할미광대춤까지 일곱 과장으로 적는다. 한국민족문화대백과사전은 채록본마다 조금 다르나 대체로 노승춤으로 끝나는 여덟 과장으로 본다.",
         "사람 얼굴을 사실적으로 나타낸 인물탈을 쓴다. 이 점이 봉산탈춤과 다르다.",
-        "느린 춤사위로 긴 장삼 소매를 고개 너머로 휘두르는 장삼춤이 중심이다. 장단은 도드리, 타령, 자진굿거리를 주로 쓴다.",
+        "느린 춤사위로 긴 장삼 소매를 고개 너머로 휘두르는 장삼춤이 중심이다. 장단은 도드리, 타령, 굿거리 계열을 쓴다.",
+        "탈은 주로 종이로 만들고 대나무와 개털·토끼털 등도 쓴다.",
+        "반주는 피리, 해금, 대금, 장구, 북으로 이루어진 삼현육각이다.",
         "공연 전에 탈과 의상을 갖추고 행렬하는 길놀이를 한다."
       ],
       "design": [
-        "긴 소매가 몸보다 늦게 따라오는 움직임은 천 애니메이션의 참고가 된다.",
-        "말뚝이, 취발이, 노승처럼 역할이 뚜렷해 캐릭터 묶음을 짤 때 쓸 수 있다."
+        "말뚝이탈은 검붉은 바탕에 눈과 입을 굵은 흰 테로 두르고, 콧등·볼·턱에 금빛 둥근 혹을 박았다. 분홍·노랑·흰 꽃을 얹은 챙모자까지가 한 덩어리의 머리 모양이다.",
+        "긴 검은 소매나 손에 쥔 긴 흰 천이 팔보다 훨씬 멀리 뻗는다. 몸은 한 발을 들거나 낮게 웅크리고 소매는 늦게 따라와, 큰 곡선 두 개가 실루엣을 만든다.",
+        "배역 옷이 색으로 갈린다. 말뚝이춤은 붉은 윗옷에 노란 띠, 목중춤은 검은 옷에 붉은 띠, 상좌춤은 흰 옷에 붉은 띠다. 흰 바지와 버선은 공통으로 보인다.",
+        "사자는 길게 늘어진 흰 털이 몸을 덮고, 갈색에 흰 점을 찍은 넓적한 머리 아래로 붉은 털이 가슴까지 내려온다."
       ],
       "caution": [
-        "지역마다 탈의 모양이 다르다. 봉산탈이나 하회탈과 섞지 않는다.",
-        "위키미디어 공용의 사진에는 관객 얼굴이 보인다. 사진을 그대로 쓰려면 초상권을 따로 확인한다."
+        "지역마다 탈과 춤이 다르다. 봉산·은율 등 다른 황해도 탈춤이나 하회탈의 사진을 섞어 그리지 않는다.",
+        "'사실적인 인물탈'이라고 모두 사람 얼굴 그대로인 것은 아니다. 말뚝이탈은 색과 혹이 크게 과장되어 있고 상좌탈은 옅고 매끈해, 배역별 사진을 보고 그린다.",
+        "과장의 수와 순서는 자료마다 다르다. 게임의 단계나 순서로 쓸 때 어느 자료를 따랐는지 밝힌다.",
+        "사진은 촬영 연도가 적혀 있지 않은 현대의 컬러 사진이다. 옛 강령 지방의 옷과 탈이 이 모습 그대로였다고 단정하지 않는다."
       ],
       "sources": [
         {
-          "label": "국가유산포털, 강령탈춤",
-          "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1271100340000&pageNo=1_1_1_1"
+          "label": "한국민족문화대백과사전, 강령탈춤",
+          "url": "https://encykorea.aks.ac.kr/Article/E0001066"
         },
         {
-          "label": "위키미디어 공용, 사진",
-          "url": "https://commons.wikimedia.org/wiki/File:15503_%EC%98%81%EA%B0%90,_%EB%8D%9C%EB%A8%B8%EB%A6%AC%EC%A7%91%EC%B6%A4_%EA%B5%AD%EA%B0%80%EB%AC%B4%ED%98%95_%EA%B0%95%EB%A0%B9%ED%83%88%EC%B6%A4_2002_%EC%84%9C%EC%9A%B8_%EA%B8%B0%EB%A1%9D%ED%99%94_%EA%B5%AD%EB%A6%BD%EB%AC%B4%ED%98%95%EC%9C%A0%EC%82%B0%EC%9B%90.jpg"
+          "label": "국가유산포털, 강령탈춤",
+          "url": "https://www.heritage.go.kr/DATA1/heritage/hub_img/html/cul_1271100340000.html"
+        },
+        {
+          "label": "한국민족문화대백과사전, 은율탈춤",
+          "url": "https://encykorea.aks.ac.kr/Article/E0042860"
         }
       ],
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "crane-cloud-maebyeong",
@@ -601,7 +720,7 @@
       ],
       "image": null,
       "license": {
-        "name": "기사 글은 공공누리 제1유형, 사진은 저작권자 허락 필요, 디자인은 확인 안 됨",
+        "name": "정책브리핑 기사 글은 공공누리 제1유형, 사진은 저작권자 허락 필요, 디자인은 확인 안 됨",
         "url": null,
         "commercial": null,
         "modify": null,
@@ -609,26 +728,67 @@
         "shareAlike": false,
         "credit": "문화체육관광부, 한국공예·디자인문화진흥원"
       },
-      "summary": "문화체육관광부와 한국공예·디자인문화진흥원이 개발한 근무용 한복이다.",
+      "gallery": [
+        {
+          "caption": "2023년 공개한 운송·여가 서비스직 옷: 계단에 선 정장형 상하의와 긴 누빔 겉옷, 야외의 긴 조끼와 치마",
+          "page": "https://www.korean-culture.org/koreanet/view.do?seq=1043719"
+        },
+        {
+          "caption": "창구에서 일하는 모습: 회색 덧옷, 보라 조끼, 흰 재킷과 목수건, 크림색 깃을 단 파란 겉옷",
+          "page": "https://m.korea.kr/news/policyNewsView.do?newsId=148910312"
+        },
+        {
+          "caption": "2022년 전시: 판매원·해설사용 남색 긴 상의와 무늬 허리띠, 조리직의 흰 상의와 앞치마",
+          "page": "https://www.korea.kr/news/reporterView.do?newsId=148898929"
+        },
+        {
+          "caption": "2021년 전시: 마네킹에 입힌 남색 재킷, 조끼와 치마의 앞모습, 깃과 단추 세부",
+          "page": "https://www.korean-culture.org/koreanet/view.do?seq=1038328"
+        }
+      ],
+      "summary": "한복근무복은 문화체육관광부와 한국공예·디자인문화진흥원이 실용적인 근무용 한복으로 한복 문화를 일상에 넓히려고 개발해 온 옷이다. 2020년 문화예술업을 시작으로 관광숙박, 운송, 여가 서비스처럼 직무에 맞춘 디자인을 만들었고, 도입을 원하는 기관이 근무복으로 쓴다.",
       "facts": [
         "2020년 문화예술업, 2021년 관광숙박업에 맞춘 디자인을 개발했다.",
         "2023년 1월 전시에서 항공, 열차 등 운송 분야와 여가 서비스직 근무복 25벌을 처음 공개했다.",
-        "이 25벌은 운송·여가 서비스직 종사자와 한복·패션 전문가의 자문을 거쳐 일하기 편하게 만들었다."
+        "이 25벌은 운송·여가 서비스직 종사자와 한복·패션 전문가의 자문을 거쳐 일하기 편하게 만들었다.",
+        "2021년 전시 작품에는 당의와 버선코를 모티브로 한 디자인이 있었다. 참여 디자이너 유현화는 깃과 고름처럼 불편할 수 있는 요소에서 벗어나려고 원단에 한국적인 이미지를 넣는 소재 개발에 힘썼다고 설명했다.",
+        "진흥원 사업 안내에 따르면 2024년 돌봄·보건 및 개인 생활 서비스직 83종, 2025년 국외 소재 사무·서비스직 57종을 개발했다."
       ],
       "design": [
-        "직업마다 요구가 다른 옷이라, 같은 세계관에서 역할별 의상을 나누는 방식으로 참고할 수 있다."
+        "재킷, 바지, 무릎길이 치마 같은 현대 정장 틀에 비스듬히 겹치는 V자 깃과 밝은 깃 테두리를 더해 한복 인상을 낸다.",
+        "남색, 먹회색, 갈색처럼 가라앉은 바탕색에 무늬 있는 허리띠, 소매 끝, 옷깃만 색을 달리해 단정하면서도 한 곳이 눈에 띈다.",
+        "허리에 가는 끈이나 띠를 매어 옆이나 앞으로 늘어뜨린다. 긴 조끼는 넓은 자주색 테두리로 세로선을 강조한다.",
+        "직무마다 구성이 다르다. 조리직 차림은 흰 상의에 짙은 깃선, 앞치마, 높은 모자를 더해 역할이 바로 읽힌다."
       ],
       "caution": [
         "현대에 새로 만든 옷이다. 전통 복식의 근거로 쓰지 않는다.",
-        "디자인의 권리자와 이용 조건을 확인하지 못했다. 사진도 저작권자의 허락이 필요하므로 원문에서 보고 참고만 한다."
+        "디자인의 권리자와 이용 조건을 확인하지 못했다. 사진도 저작권자의 허락이 필요하므로 원문에서 보고 참고만 한다.",
+        "넓게 퍼지는 치마와 헐렁한 바지저고리로만 그리지 않는다. 사진 속 옷은 일하기 좋게 좁은 바지, 곧은 치마, 재킷 형태가 많다.",
+        "연도와 직무마다 디자인이 다르다. 한두 벌을 한복근무복 전체의 표준 모습처럼 쓰지 않는다."
       ],
       "sources": [
         {
+          "label": "코리아넷뉴스, 전통한복·한복근무복 전시 (2023-01-10)",
+          "url": "https://www.korean-culture.org/koreanet/view.do?seq=1043719"
+        },
+        {
           "label": "대한민국 정책브리핑, 전통한복·한복근무복 전시 (2023-01-09)",
           "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148910312"
+        },
+        {
+          "label": "한국공예·디자인문화진흥원, 한복디자인 프로젝트",
+          "url": "https://kcdf.or.kr/cms/content/view/243"
+        },
+        {
+          "label": "코리아넷뉴스, 한복근무복 전시회 (2021-06-07)",
+          "url": "https://www.korean-culture.org/koreanet/view.do?seq=1038328"
+        },
+        {
+          "label": "대한민국 정책브리핑 정책기자단, 한복 근무복·교복 전시 (2022-02-15)",
+          "url": "https://www.korea.kr/news/reporterView.do?newsId=148898929"
         }
       ],
-      "reviewed": false
+      "reviewed": true
     }
   ]
 }
