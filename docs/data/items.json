@@ -3568,6 +3568,164 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "siwangdo-yeomra",
+      "title": "시왕도 속 염라왕",
+      "subtitle": "업경이 죄를 비추는 다섯 번째 왕의 심판",
+      "category": [
+        "character"
+      ],
+      "topic": [
+        "설화·신앙"
+      ],
+      "era": [],
+      "tradition": "고증",
+      "color": [
+        "갈색",
+        "빨강"
+      ],
+      "material": [],
+      "mood": [
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image//PS01001001/koo000/2021/0208153200832/700/koo007479-000-80000.jpg",
+        "large": "https://www.museum.go.kr/relic_image//PS01001001/koo000/2021/0208153200832/700/koo007479-000-80000.jpg",
+        "width": 513,
+        "height": 700,
+        "alt": "붉은 탁자 뒤 의자에 관을 쓴 왕이 앉아 있고 양옆에 두 사람이 서 있다. 탁자 앞에 소, 흰 새, 검은 짐승이 있고, 아래에는 둥근 거울과 머리채를 잡힌 사람, 나무칼을 쓴 사람 등이 그려져 있다",
+        "focus": "50% 30%",
+        "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8094",
+        "caption": "그림 전체: 위에는 심판하는 염라왕, 아래에는 형벌 장면과 왼쪽 끝의 업경"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "시왕도(제5염라왕)(구7479), 국립중앙박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "같은 그림의 족자 전체: 위에서 늘어진 두 줄의 띠, 겹겹의 무늬 천 테두리, 아래 축까지의 긴 비례",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/koo007/2016/1114173344302/700/koo007479-00-00.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/koo007/2016/1114173344302/700/koo007479-00-00.jpg",
+          "width": 466,
+          "height": 700,
+          "alt": "누런 무늬 천으로 꾸민 긴 족자 가운데에 염라왕 그림이 있고, 위에 두 줄의 띠, 아래에 가로 축이 있다. 오른쪽 아래에 번호표 '구7479'가 놓여 있다",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8094",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "시왕도(제5염라왕)(구7479), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "염라왕이 아닌 다른 그림(제8 평등왕, 구7480): 아래의 큰 업칭(저울)으로 죄의 무게를 단다",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/koo000/2021/0208153204509/700/koo007480-000-80000.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/koo000/2021/0208153204509/700/koo007480-000-80000.jpg",
+          "width": 498,
+          "height": 700,
+          "alt": "분홍 옷을 입은 왕이 그림 병풍 앞 긴 의자에 앉아 있고, 아래에 X자 모양 꾸러미가 매달린 붉은 틀과 무릎 꿇은 사람들이 있다",
+          "focus": "50% 40%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8097",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "시왕도(제8평등왕)(구7480), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "염라왕이 아닌 다른 그림(제10 오도전륜왕, 구7481): 오른쪽에 위로 뻗는 육도윤회의 길",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/koo000/2021/0208153207994/700/koo007481-000-80000.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/koo000/2021/0208153207994/700/koo007481-000-80000.jpg",
+          "width": 516,
+          "height": 700,
+          "alt": "의자에 앉은 왕의 오른쪽에 여러 갈래 물결 모양의 밝은 띠가 위로 이어지고, 그 위에 작은 사람과 짐승이 있다",
+          "focus": "60% 40%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8098",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "시왕도(제10오도전륜왕)(구7481), 국립중앙박물관, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "제주의 무가 「차사본풀이」에는 원님이 강림에게 염라왕을 잡아 오게 하자 염라왕이 약속한 날 내려와 사건을 처결했다는 이야기가 전해진다. 이 족자 속 염라왕은 탁자를 앞에 두고 심판한다. 아래에서는 옥졸이 죄인의 머리채를 잡고, 업경이라는 거울로 생전에 소를 죽인 죄를 보여 준다. 국립중앙박물관은 국적과 시대를 알 수 없는 그림으로 분류하면서도, 설명글에서는 고려 후기에 만든 것으로 추정한다.",
+      "facts": [
+        "국립중앙박물관 시왕도(제5염라왕)의 소장품번호는 구7479다. 박물관이 적은 크기는 세로 134.2cm, 가로 59.4cm인데, 족자 사진의 비례로 보면 그림 부분이 아니라 테두리까지 포함한 족자 전체 크기로 보인다.",
+        "박물관의 국적/시대 칸은 '국적미상 - 시대미상'이다. 설명글은 금니 사용, 문양, 채색 등이 고려 불화와 비슷해 고려 후기 제작으로 추정한다.",
+        "박물관은 한 폭에 한 왕을 그리는 족자 형식의 시왕도가 남송 때 닝보 지역에서 많이 제작되었다고 설명한다.",
+        "박물관에 따르면 이 그림은 10폭 시왕도 중 한 점이다. 나머지는 국립중앙박물관, 미국의 하버드 아서 M. 새클러 박물관·클리블랜드·호놀룰루·덴버 미술관, 일본 군마현립근대미술관에 나뉘어 있다.",
+        "시왕 신앙 일반: 한국민족문화대백과사전은 죽은 사람이 7일마다 49일까지, 다시 백일·소상·대상 때까지 모두 열 번 심판받는다고 설명하며, 염라왕 차례를 다섯 번째 이레(오칠일)로 적는다.",
+        "업경은 저승에서 죄인의 업을 비추어 보여 준다고 여겨진 거울이다.",
+        "백과사전은 제5 염라왕 그림에 죄인을 방아(쇠절구)에 찧는 장면과 업경에 죄를 비춰 보는 장면이 그려진다고 설명한다.",
+        "백과사전 '시왕탱화' 항목은 현존하는 시왕탱화 중에는 고려 작품이 전하지 않는다고 적으면서, 고려 때도 제작되었을 가능성은 크다고 본다.",
+        "국립중앙박물관은 이 그림의 재질을 '지'(종이)로 적는다. 한편 클리블랜드 미술관이 같은 한 벌로 소개한 제1왕 그림은 하버드 미술관이 비단에 그린 것으로 적는다."
+      ],
+      "design": [
+        "붉은 의자 등받이, 구름 모양 장식, 흰 꽃무늬 붉은 탁자보가 갈색 바탕에서 왕을 세로축으로 세운다.",
+        "위의 정적인 법정과 아래의 뒤엉킨 형벌을 나눴다. 거울 속에 사람과 소를 작게 넣어 지난 죄를 화면 속 화면으로 보여 준다."
+      ],
+      "caution": [
+        "고려 작품이라고 단정하지 않는다. 박물관 분류는 국적·시대 미상이고 고려 후기는 설명글의 추정이다.",
+        "백과사전이 말하는 쇠절구 형벌은 일반 설명이다. 이 그림 사진에서는 절구를 찾지 못했다."
+      ],
+      "sources": [
+        {
+          "label": "국립중앙박물관, 시왕도(제5염라왕)(구7479)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8094"
+        },
+        {
+          "label": "국립중앙박물관, 시왕도(제8평등왕)(구7480)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8097"
+        },
+        {
+          "label": "국립중앙박물관, 시왕도(제10오도전륜왕)(구7481)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8098"
+        },
+        {
+          "label": "한국민족문화대백과사전, 시왕탱화",
+          "url": "https://encykorea.aks.ac.kr/Article/E0032419"
+        },
+        {
+          "label": "한국민족문화대백과사전, 시왕도",
+          "url": "https://encykorea.aks.ac.kr/Article/E0069571"
+        },
+        {
+          "label": "한국민족문화대백과사전, 업경대",
+          "url": "https://encykorea.aks.ac.kr/Article/E0036246"
+        },
+        {
+          "label": "한국민족문화대백과사전, 차사본풀이",
+          "url": "https://encykorea.aks.ac.kr/Article/E0055151"
+        },
+        {
+          "label": "Harvard Art Museums, 시왕도 제1왕(진광왕)",
+          "url": "https://harvardartmuseums.org/art/202112"
+        },
+        {
+          "label": "Cleveland Museum of Art, 10 Kings of Hell",
+          "url": "https://www.clevelandart.org/articles/10-kings-hell"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
