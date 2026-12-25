@@ -2091,6 +2091,216 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "singijeon-hwacha",
+      "title": "신기전과 화차",
+      "subtitle": "세종 때의 로켓 화살과 문종 때의 수레 (사진의 수레는 복원품)",
+      "category": [
+        "weapon",
+        "effect"
+      ],
+      "topic": [
+        "군사"
+      ],
+      "era": [
+        "조선 전기"
+      ],
+      "tradition": "재현",
+      "color": [
+        "검정",
+        "갈색"
+      ],
+      "material": [
+        "목재",
+        "금속",
+        "종이"
+      ],
+      "mood": [
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/5aac28e3-e603-4913-9281-c4799d688a8d?preset=orig",
+        "large": "https://devin.aks.ac.kr/image/5aac28e3-e603-4913-9281-c4799d688a8d?preset=orig",
+        "width": 1200,
+        "height": 844,
+        "alt": "구멍 뚫린 상자를 얹은 갈색 나무 수레 두 대. 앞 수레의 상자 뒤로 가는 화살대가 여러 개 뻗어 있다",
+        "focus": "55% 45%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0064882",
+        "caption": "복원품 두 대를 나란히 놓은 모습: 큰 바퀴, 긴 손잡이, 구멍 격자 발사 상자와 뒤로 삐져나온 화살대"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "http://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[신기전기] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "복원품(행주산성기념관 소장): 큰 바퀴 두 개, 긴 손잡이, 구멍이 격자로 뚫린 발사 상자",
+          "thumb": "https://devin.aks.ac.kr/image/66f4ae11-d7ce-4d1b-930c-efd88755f9cc?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/66f4ae11-d7ce-4d1b-930c-efd88755f9cc?preset=orig",
+          "width": 791,
+          "height": 1200,
+          "alt": "붉은 받침 위에 놓인 검은 나무 두 바퀴 수레. 위에 둥근 구멍이 격자로 뚫린 발사 상자가 얹혀 있고 뒤에는 전투 그림이 걸려 있다",
+          "focus": "45% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0064882",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[신기전기] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "복원 전시품의 발사 상자 앞면: 칸마다 뚫린 구멍, 꽂힌 화살의 쇠촉과 흰 통",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Hwacha.jpg/500px-Hwacha.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Hwacha.jpg/960px-Hwacha.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "비스듬히 세운 나무 상자의 둥근 구멍들에 흰 통을 단 화살과 작은 화살들이 꽂혀 있다",
+          "focus": "50% 40%",
+          "page": "https://www.flickr.com/photos/hendry/189880462/",
+          "license": {
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "Kai Hendry, CC BY 2.0, Flickr"
+          }
+        },
+        {
+          "caption": "복원 전시품을 뒤에서 본 모습: 아래로 길게 늘어진 화살대와 끝의 깃",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hwacha2.jpg/500px-Hwacha2.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hwacha2.jpg/960px-Hwacha2.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "전시실의 검은 나무 수레. 발사 상자 뒤로 깃을 단 긴 화살대 수십 개가 비스듬히 내려와 있다",
+          "focus": "40% 50%",
+          "page": "https://www.flickr.com/photos/hendry/189880458/",
+          "license": {
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "Kai Hendry, CC BY 2.0, Flickr"
+          }
+        },
+        {
+          "caption": "신기전 전시품의 크기 비교: 큰 통을 긴 대나무에 묶은 두 점과 작은 통을 단 화살 세 점",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Korean_rocket_arrows.jpg/500px-Korean_rocket_arrows.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Korean_rocket_arrows.jpg/960px-Korean_rocket_arrows.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "흰 진열벽에 걸린 다섯 점의 로켓 화살. 위 두 점은 굵은 통과 아주 긴 대, 아래 세 점은 작은 통과 촉, 깃이 있다",
+          "focus": "40% 50%",
+          "page": "https://www.flickr.com/photos/hendry/189880488/",
+          "license": {
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "Kai Hendry, CC BY 2.0, Flickr"
+          }
+        },
+        {
+          "caption": "야외에 놓인 복원품에 화살을 가득 실은 모습: 화살 다발이 만드는 실루엣과 받침대",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Hwacha-Shinkigeon_Style2.jpg/500px-Hwacha-Shinkigeon_Style2.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Hwacha-Shinkigeon_Style2.jpg/960px-Hwacha-Shinkigeon_Style2.jpg",
+          "width": 960,
+          "height": 644,
+          "alt": "돌벽 앞의 나무 두 바퀴 수레. 발사 상자에 꽂은 긴 대나무 화살 다발이 뒤쪽 아래로 뻗어 있다",
+          "focus": "45% 45%",
+          "page": "https://commons.wikimedia.org/wiki/File:Hwacha-Shinkigeon_Style2.jpg",
+          "license": {
+            "name": "CC BY 3.0",
+            "url": "https://creativecommons.org/licenses/by/3.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "Kang Byeong Kee, CC BY 3.0, Wikimedia Commons"
+          }
+        }
+      ],
+      "summary": "1451년 문종 때의 실록은, 앞서 임금이 임영대군에게 화차를 만들게 했다고 적는다. 수레에는 로켓 화살인 신기전 백 개를 꽂아 잇따라 쏠 수 있었다. 광화문에서 서강까지 끌어 보니 평평한 길은 두 사람이면 되었고, 높고 험한 곳은 둘이 끌고 둘이 밀어야 했다. 임금은 적을 막는 기구라도 평소에 쓰지 않으면 쓸모없이 허물어질 것이라 했다. 그때의 화차는 남아 있지 않아, 화면의 수레는 뒤에 만든 복원품이다.",
+      "facts": [
+        "신기전은 로켓형 병기다. 백과사전 '신기전' 항목은 1448년(세종 30) 고려 말의 주화를 개량한 것이라 적고, '주화' 항목은 그해에 이름이 신기전으로 바뀌었다고 적는다.",
+        "백과사전에 따르면 대신기전은 대나무 길이가 17척(약 5.2m)이고 앞쪽의 발화통이 목표 지점에서 터지게 설계되었다. 산화신기전은 같은 크기로, 발화통 대신 지화와 발화를 넣어 적을 혼란시켰다.",
+        "중신기전은 대나무 길이가 약 1.4m, 소신기전은 약 1m이며 소신기전에는 폭발물이 없다. 백과사전은 대·산화신기전의 사거리를 1,000m 이상이라고 적고, 중신기전은 150m, 소신기전은 100m가량으로 추정한다.",
+        "백과사전은 문종화차를 1451년 문종이 손수 창안한 것으로 적는다. 지름 87cm 바퀴 두 개 위에 길이 2.3m, 너비 74cm의 차체를 얹었고 두 사람이 끌게 설계했다. 발사각은 43° 가까이 올릴 수 있었다.",
+        "수레에는 총통기나 신기전기 가운데 하나를 얹었다. 신기전기는 나무통 100개를 7층으로 쌓은 것으로 길이 약 1.15m, 높이 약 40cm이며 중·소신기전을 꽂는다.",
+        "점화선을 모아 불을 붙이면 15발씩 위층에서 아래층으로 차례로 나갔다. 맨 아래층은 10발이다.",
+        "백과사전은 1451년에만 문종화차를 700대 넘게 만들어 전국의 해안과 성문 앞에 두었다고 적는다.",
+        "1451년 3월, 화차 좌우에 방패를 잇대어 붙이면 가볍고 편리하지 못할 듯하다는 건의를 임금이 받아들였다.",
+        "백과사전에 따르면 현존하는 화차는 없고, 채연석의 연구를 바탕으로 1980년에 복원한 문종화차가 행주산성기념관에 전시되어 있다.",
+        "백과사전은 행주산성 전투에서 권율이 쓴 것은 1592년 변이중이 문종화차를 고쳐 승자총 40개를 설치한 다른 화차라고 적는다."
+      ],
+      "design": [
+        "큰 바퀴 두 개 위에 상자를 비스듬히 얹는다. 둥근 구멍 격자가 정면의 인상이 된다.",
+        "화살을 꽂으면 가는 대가 상자 뒤로 다발을 이뤄 실루엣이 크게 늘어난다.",
+        "발사 효과는 위층부터 15발씩 끊어 나가는 연속 물결로 짤 수 있다."
+      ],
+      "caution": [
+        "사진의 수레는 모두 복원품이다. 색과 마감을 당시 모습으로 단정하지 않는다.",
+        "행주대첩의 총통 화차, 19세기 방패 화차와 섞지 않는다.",
+        "신기전기에는 중·소신기전을 꽂는다. 5m급 대신기전을 꽂아 그리지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 화차",
+          "url": "https://encykorea.aks.ac.kr/Article/E0064882"
+        },
+        {
+          "label": "한국민족문화대백과사전, 신기전",
+          "url": "https://encykorea.aks.ac.kr/Article/E0032719"
+        },
+        {
+          "label": "한국민족문화대백과사전, 신기전기",
+          "url": "https://encykorea.aks.ac.kr/Article/E0032720"
+        },
+        {
+          "label": "한국민족문화대백과사전, 주화",
+          "url": "https://encykorea.aks.ac.kr/Article/E0053467"
+        },
+        {
+          "label": "조선왕조실록, 문종 1년 2월 13일 '화차를 만들어 서울 및 평양·안주 등에서 쓰게 하다'",
+          "url": "https://sillok.history.go.kr/id/kea_10102013_002"
+        },
+        {
+          "label": "조선왕조실록, 문종 1년 3월 7일 '화차에 방패를 연하여 붙이지 말게 하다'",
+          "url": "https://sillok.history.go.kr/id/kea_10103007_004"
+        },
+        {
+          "label": "Flickr, Kai Hendry, Front of Arrow rocket battery",
+          "url": "https://www.flickr.com/photos/hendry/189880462/"
+        },
+        {
+          "label": "Flickr, Kai Hendry, Back of Arrow rocket battery",
+          "url": "https://www.flickr.com/photos/hendry/189880458/"
+        },
+        {
+          "label": "Flickr, Kai Hendry, Rocket arrows",
+          "url": "https://www.flickr.com/photos/hendry/189880488/"
+        },
+        {
+          "label": "위키미디어 공용, Hwacha-Shinkigeon Style2 (Kang Byeong Kee)",
+          "url": "https://commons.wikimedia.org/wiki/File:Hwacha-Shinkigeon_Style2.jpg"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
