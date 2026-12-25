@@ -184,7 +184,11 @@ dt { color: var(--muted); }
 @media (min-width: 1024px) {
   :root { --gutter: 24px; }
   .browse { display: grid; grid-template-columns: 232px minmax(0, 1fr); gap: 40px; }
-  .sidebar { display: block; }
+  /* 필터가 창보다 길 수 있어 안에서 따로 스크롤한다. 좌우 여백은 초점 테두리가 잘리지 않을 자리다. */
+  .sidebar {
+    display: block; position: sticky; top: 0; align-self: start; max-height: 100vh; overflow-y: auto; scrollbar-width: thin;
+    margin: -8px -16px 0 -8px; padding: 8px 16px 24px 8px; scroll-padding-block: 8px;
+  }
   .filter-open { display: none; }
   .detail h1 { font-size: 40px; }
   .detail-top, .detail-info { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px; }
