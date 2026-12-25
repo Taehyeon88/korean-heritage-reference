@@ -18,11 +18,21 @@ function checkPicture(entry, fail) {
   if (entry.license?.attribution && !entry.license.credit) fail("출처 표시 문구가 없습니다");
 }
 
+/** 1개부터 max개까지 겹치지 않게 담는 배열. */
+function checkList(value, key, max, fail) {
+  if (!Array.isArray(value) || value.length < 1 || value.length > max) fail(`${key}: 1~${max}개를 담은 배열이어야 합니다`);
+  else if (new Set(value).size !== value.length) fail(`${key}: 같은 값이 있습니다`);
+}
+
 export function checkItem(item, tags) {
   const errors = [];
   const fail = (message) => errors.push(message);
   if (!/^[a-z0-9-]+$/.test(item.id ?? "")) fail("id는 영문 소문자, 숫자, 하이픈만 씁니다");
-  if (!tags.categories.some((c) => c.id === item.category)) fail(`없는 카테고리: ${item.category}`);
+  checkList(item.category, "category", 3, fail);
+  for (const id of Array.isArray(item.category) ? item.category : [])
+    if (!tags.categories.some((c) => c.id === id)) fail(`없는 카테고리: ${id}`);
+  checkList(item.topic, "topic", 2, fail); // 값은 아래 태그 검사에서 본다
+  if (item.use !== undefined) fail("use는 없어진 항목입니다. 주제(topic)를 쓰세요");
   for (const key of ["title", "summary", "tradition"]) if (!item[key]) fail(`${key}가 비어 있습니다`);
   if ([...String(item.summary ?? "")].length > 300) fail("summary는 300자를 넘을 수 없습니다");
   // 화면이 배열로 읽는 값. 빠지면 사이트 전체가 열리지 않는다.

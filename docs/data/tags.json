@@ -1,18 +1,18 @@
 {
   "categories": [
-    { "id": "folklore", "label": "설화·신앙" },
-    { "id": "architecture", "label": "건축·공간" },
-    { "id": "clothing", "label": "의복·장신구" },
-    { "id": "food", "label": "식문화" },
-    { "id": "life", "label": "생활·의례" },
-    { "id": "artifact", "label": "유물·무기" },
-    { "id": "pattern", "label": "문양·색" },
-    { "id": "fusion", "label": "현대 퓨전" }
+    { "id": "background", "label": "배경" },
+    { "id": "character", "label": "인물·요괴" },
+    { "id": "clothing", "label": "의복" },
+    { "id": "weapon", "label": "무기" },
+    { "id": "prop", "label": "소품" },
+    { "id": "event", "label": "행사·공연" },
+    { "id": "effect", "label": "효과" },
+    { "id": "pattern", "label": "문양·UI" }
   ],
   "facets": [
+    { "id": "topic", "label": "주제", "open": true, "values": ["설화·신앙", "궁중·의례", "일상·생업", "식문화", "놀이·공연", "군사", "공예·예술"] },
     { "id": "era", "label": "시대", "open": true, "values": ["삼국", "고려", "조선 전기", "조선 후기", "근대", "현대"] },
     { "id": "tradition", "label": "전통성", "open": true, "values": ["고증", "재현", "개량", "퓨전"] },
-    { "id": "use", "label": "용도", "open": true, "values": ["캐릭터", "배경", "소품", "UI", "이펙트", "스토리"] },
     { "id": "license", "label": "이용 조건", "open": true, "values": ["사용 가능", "조건부", "참고만"] },
     { "id": "color", "label": "색", "open": false, "values": ["빨강", "파랑", "노랑", "초록", "흰색", "회색", "검정", "갈색"] },
     { "id": "material", "label": "소재", "open": false, "values": ["직물", "목재", "흙·도자", "금속", "종이", "음식"] },

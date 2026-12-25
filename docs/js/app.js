@@ -20,6 +20,7 @@ let items = [];
 let listScroll = 0;
 let openedFromList = false;
 let openedCard = null;
+let revealedCategory;
 let state;
 
 /* ---------- 자료 ---------- */
@@ -31,10 +32,10 @@ function licenseGrade({ commercial, modify, shareAlike }) {
 }
 
 function prepare(item) {
-  const category = tags.categories.find((c) => c.id === item.category);
-  const prepared = { ...item, license: licenseGrade(item.license), rights: item.license, categoryLabel: category.label };
+  const categories = item.category.map((id) => tags.categories.find((c) => c.id === id).label);
+  const prepared = { ...item, license: licenseGrade(item.license), rights: item.license, categoryLabel: categories.join(", ") };
   prepared.text = [
-    item.title, item.subtitle, item.summary, category.label, ...item.facts, ...item.design,
+    item.title, item.subtitle, item.summary, ...categories, ...item.facts, ...item.design,
     ...tags.facets.flatMap((facet) => prepared[facet.id] ?? []),
   ].join(" ").toLowerCase();
   return prepared;
@@ -74,7 +75,7 @@ function toUrl({ item, query, category, filters }) {
 /* ---------- 거르기: 같은 그룹은 OR, 그룹끼리는 AND ---------- */
 
 function matches(item, skip) {
-  if (skip !== "category" && state.category && item.category !== state.category) return false;
+  if (skip !== "category" && state.category && !item.category.includes(state.category)) return false;
   const words = state.query.toLowerCase().split(/\s+/).filter(Boolean);
   if (!words.every((word) => item.text.includes(word))) return false;
   return tags.facets.every(({ id }) => {
@@ -149,10 +150,25 @@ function card(item) {
 const gradeBadge = (grade) =>
   h("span", { class: `badge grade-${["사용 가능", "조건부", "참고만"].indexOf(grade)}` }, grade);
 
+/** 고른 카테고리 버튼이 잘려 있으면 카테고리 줄만 가로로 민다. 세로 스크롤과 초점은 그대로다. */
+function revealCategory() {
+  const row = $("categories");
+  const view = row.getBoundingClientRect();
+  const { left, right } = categoryNodes.find(({ id }) => id === state.category).button.getBoundingClientRect();
+  if (left >= view.left && right <= view.right) return;
+  const space = parseFloat(getComputedStyle(row).paddingLeft);
+  row.scrollLeft += left < view.left ? left - view.left - space : right - view.right + space;
+}
+
 function syncList() {
   const found = items.filter((item) => matches(item));
 
   for (const { id, button } of categoryNodes) button.setAttribute("aria-pressed", String(state.category === id));
+  // 검색이나 필터를 바꿀 때는 밀어 둔 줄을 되돌리지 않는다.
+  if (revealedCategory !== state.category) {
+    revealedCategory = state.category;
+    revealCategory();
+  }
   for (const { facet, value, input, count, label } of optionNodes) {
     const total = items.filter((item) => matches(item, facet) && [item[facet] ?? []].flat().includes(value)).length;
     input.checked = state.filters[facet].has(value);
@@ -177,7 +193,15 @@ function syncList() {
 
   $("grid").replaceChildren(...found.map(card));
   $("empty").hidden = found.length > 0;
-  if (!found.length) {
+  // 검색어와 필터 없이 비어 있으면 그 카테고리에 아직 자료가 없는 것이다.
+  if (!found.length && state.category && !state.query.trim() && !hasFilters()) {
+    $("empty").replaceChildren(
+      h("p", {}, "아직 등록된 자료가 없습니다."),
+      h("button", {
+        type: "button", class: "button",
+        onclick: () => { state.category = null; changed(); $("main").focus(); },
+      }, "전체 보기"));
+  } else if (!found.length) {
     $("empty").replaceChildren(
       h("p", {}, "조건에 맞는 자료가 없습니다. 검색어나 필터를 줄여 보세요."),
       h("button", {
@@ -194,9 +218,9 @@ const section = (title, ...children) => h("section", {}, h("h2", {}, title), ...
 const list = (lines) => h("ul", { class: "lines" }, lines.map((line) => h("li", {}, line)));
 
 function related(item) {
-  const keys = ["era", "use", "material", "mood"];
+  const keys = ["era", "topic", "material", "mood"];
   const score = (other) =>
-    (other.category === item.category ? 2 : 0) +
+    (other.category.some((id) => item.category.includes(id)) ? 2 : 0) +
     keys.reduce((sum, key) => sum + (other[key] ?? []).filter((value) => item[key]?.includes(value)).length, 0);
   return items.filter((other) => other !== item).map((other) => [score(other), other])
     .filter(([points]) => points > 0).sort((a, b) => b[0] - a[0]).slice(0, 4).map(([, other]) => other);
@@ -360,6 +384,7 @@ function render() {
   } else {
     document.title = "한국 전통 레퍼런스";
     $("search").value = state.query;
+    revealedCategory = undefined; // 목록이 다시 나타나면 선택된 버튼 위치를 새로 맞춘다.
     syncList();
     scrollTo(0, listScroll);
   }

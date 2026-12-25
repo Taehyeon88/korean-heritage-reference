@@ -5,16 +5,17 @@
       "id": "oeri-landscape-demon-tile",
       "title": "산수귀문전",
       "subtitle": "부여 외리 문양전 가운데 하나",
-      "category": "folklore",
+      "category": [
+        "character",
+        "prop"
+      ],
+      "topic": [
+        "설화·신앙"
+      ],
       "era": [
         "삼국"
       ],
       "tradition": "고증",
-      "use": [
-        "캐릭터",
-        "배경",
-        "소품"
-      ],
       "color": [
         "갈색",
         "회색"
@@ -162,14 +163,16 @@
       "id": "geunjeongjeon",
       "title": "경복궁 근정전",
       "subtitle": "조선 궁궐의 중심 건물",
-      "category": "architecture",
+      "category": [
+        "background"
+      ],
+      "topic": [
+        "궁중·의례"
+      ],
       "era": [
         "조선 후기"
       ],
       "tradition": "고증",
-      "use": [
-        "배경"
-      ],
       "color": [
         "빨강",
         "초록",
@@ -352,16 +355,18 @@
       "id": "dano-pungjeong",
       "title": "단오풍정",
       "subtitle": "신윤복의 풍속화",
-      "category": "clothing",
+      "category": [
+        "clothing",
+        "character",
+        "event"
+      ],
+      "topic": [
+        "놀이·공연"
+      ],
       "era": [
         "조선 후기"
       ],
       "tradition": "고증",
-      "use": [
-        "캐릭터",
-        "배경",
-        "스토리"
-      ],
       "color": [
         "흰색",
         "회색",
@@ -559,16 +564,18 @@
       "id": "royal-early-breakfast",
       "title": "궁중 초조반상",
       "subtitle": "아침 수라 전에 올린 죽 상차림",
-      "category": "food",
+      "category": [
+        "prop"
+      ],
+      "topic": [
+        "식문화",
+        "궁중·의례"
+      ],
       "era": [
         "조선 전기",
         "조선 후기"
       ],
       "tradition": "재현",
-      "use": [
-        "소품",
-        "스토리"
-      ],
       "color": [
         "흰색",
         "갈색"
@@ -706,17 +713,20 @@
       "id": "gangnyeong-talchum",
       "title": "강령탈춤",
       "subtitle": "황해도에서 전해진 탈춤",
-      "category": "life",
+      "category": [
+        "event",
+        "character",
+        "clothing"
+      ],
+      "topic": [
+        "놀이·공연"
+      ],
       "era": [
         "조선 후기",
         "근대",
         "현대"
       ],
       "tradition": "재현",
-      "use": [
-        "캐릭터",
-        "스토리"
-      ],
       "color": [
         "빨강",
         "노랑",
@@ -887,15 +897,17 @@
       "id": "crane-cloud-maebyeong",
       "title": "청자 상감 구름 학 무늬 매병",
       "subtitle": "고려 상감청자",
-      "category": "artifact",
+      "category": [
+        "prop",
+        "pattern"
+      ],
+      "topic": [
+        "공예·예술"
+      ],
       "era": [
         "고려"
       ],
       "tradition": "고증",
-      "use": [
-        "소품",
-        "UI"
-      ],
       "color": [
         "초록",
         "흰색",
@@ -1062,17 +1074,19 @@
       "id": "silk-pojagi",
       "title": "보자기",
       "subtitle": "물건을 싸고 덮는 네모난 천",
-      "category": "pattern",
+      "category": [
+        "prop",
+        "pattern"
+      ],
+      "topic": [
+        "일상·생업"
+      ],
       "era": [
         "조선 전기",
         "조선 후기",
         "근대"
       ],
       "tradition": "고증",
-      "use": [
-        "UI",
-        "소품"
-      ],
       "color": [
         "빨강",
         "파랑",
@@ -1273,14 +1287,16 @@
       "id": "hanbok-workwear",
       "title": "한복근무복",
       "subtitle": "일할 때 입도록 만든 현대 한복",
-      "category": "fusion",
+      "category": [
+        "clothing"
+      ],
+      "topic": [
+        "일상·생업"
+      ],
       "era": [
         "현대"
       ],
       "tradition": "개량",
-      "use": [
-        "캐릭터"
-      ],
       "color": [
         "파랑",
         "빨강",
@@ -1394,15 +1410,17 @@
       "id": "porcelain-tteoksal",
       "title": "백자 떡살",
       "subtitle": "떡에 무늬를 찍는 도장",
-      "category": "food",
+      "category": [
+        "prop",
+        "pattern"
+      ],
+      "topic": [
+        "식문화"
+      ],
       "era": [
         "조선 후기"
       ],
       "tradition": "고증",
-      "use": [
-        "소품",
-        "UI"
-      ],
       "color": [
         "흰색",
         "갈색",
@@ -1582,17 +1600,17 @@
       "id": "yi-sunsin-long-swords",
       "title": "이순신 장검",
       "subtitle": "1594년에 만든 한 쌍의 긴 칼",
-      "category": "artifact",
+      "category": [
+        "weapon"
+      ],
+      "topic": [
+        "군사"
+      ],
       "era": [
         "조선 전기",
         "조선 후기"
       ],
       "tradition": "고증",
-      "use": [
-        "캐릭터",
-        "소품",
-        "스토리"
-      ],
       "color": [
         "검정",
         "갈색",
