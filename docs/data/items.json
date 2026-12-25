@@ -8486,6 +8486,185 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "munjado",
+      "title": "문자도",
+      "subtitle": "고사 속 사물을 담은 조선의 글자 그림",
+      "category": [
+        "pattern"
+      ],
+      "topic": [
+        "공예·예술",
+        "설화·신앙"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "검정",
+        "갈색",
+        "빨강"
+      ],
+      "material": [
+        "종이"
+      ],
+      "mood": [
+        "화려함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/92ca3f6a-e414-4c85-959d-5ee3ec151f2a?preset=orig",
+        "large": "https://devin.aks.ac.kr/image/92ca3f6a-e414-4c85-959d-5ee3ec151f2a?preset=orig",
+        "width": 720,
+        "height": 1200,
+        "alt": "누런 바탕의 큰 검은 효(孝) 자 획 안에 구름, 지붕 있는 건물, 산과 바위, 사람, 흰 짐승, 배가 그려져 있고 곳곳에 붉은 원에 쓴 글씨가 이어진다",
+        "focus": "50% 35%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0019638",
+        "caption": "효(孝) 자: 획의 윤곽 안을 화면 삼아 건물과 산, 인물 장면을 채웠다(호암미술관 소장)"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[문자도 / 효] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "여덟 글자가 한 벌인 8폭 병풍의 전체 모습(국립중앙박물관, 신수13617)",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/ssu07/ssu13617.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/ssu07/ssu13617.jpg",
+          "width": 669,
+          "height": 515,
+          "alt": "지그재그로 펼친 여덟 폭 병풍. 폭마다 위쪽 누런 종이에 큰 검은 글자가 있고 새, 물고기, 용 같은 그림이 곁들여져 있다",
+          "focus": "50% 40%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=6306",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "문자도 8폭 병풍(신수13617), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "같은 병풍의 오른쪽 네 폭(오른쪽부터 효·제·충·신): 효 폭의 잉어, 대나무, 부채",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/ssu013/2018/0806140056167/700/ssu013617-00-00.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/ssu013/2018/0806140056167/700/ssu013617-00-00.jpg",
+          "width": 700,
+          "height": 466,
+          "alt": "검은 글자 네 폭. 오른쪽부터 잉어와 대나무와 둥근 부채, 연꽃과 새 두 마리, 용과 물고기, 사람 얼굴의 새와 네모난 것을 문 새",
+          "focus": "85% 50%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=6306",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "문자도 8폭 병풍(신수13617), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "같은 병풍의 왼쪽 네 폭(오른쪽부터 예·의·염·치): 거북 모양 짐승, 새, 게, 달 속 토끼",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/ssu013/2018/0806140056167/700/ssu013617-00-01.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/ssu013/2018/0806140056167/700/ssu013617-00-01.jpg",
+          "width": 700,
+          "height": 466,
+          "alt": "검은 글자 네 폭. 오른쪽부터 네모난 것을 등에 진 거북 모양 짐승, 마주 선 새 두 마리, 붉은 점이 있는 게, 토끼가 든 둥근 달과 비석이 선 작은 집",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=6306",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "문자도 8폭 병풍(신수13617), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "치(恥) 자(1989년 5월 촬영): 획 안의 새, 붉은 꽃가지, 구름, 건물",
+          "thumb": "https://devin.aks.ac.kr/image/8450ea90-319e-4a0e-87ee-92d4d1292e48?preset=page",
+          "large": "https://devin.aks.ac.kr/image/8450ea90-319e-4a0e-87ee-92d4d1292e48?preset=orig",
+          "width": 757,
+          "height": 1200,
+          "alt": "누런 바탕의 짙은 글자 획 안에 마주 앉은 사람들, 새 두 마리, 분홍 구름, 나무, 붉은 꽃가지, 파란 지붕 건물이 그려져 있다",
+          "focus": "50% 30%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0019638",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[문자도 중 치] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "염(廉) 자(1989년 5월 촬영): 산수, 학처럼 보이는 새, 꽃을 획마다 나눠 채웠다",
+          "thumb": "https://devin.aks.ac.kr/image/274ebd3b-03dd-489d-93fa-3d186960690a?preset=page",
+          "large": "https://devin.aks.ac.kr/image/274ebd3b-03dd-489d-93fa-3d186960690a?preset=orig",
+          "width": 680,
+          "height": 1200,
+          "alt": "누런 바탕의 짙은 글자 획 안에 산과 물, 학처럼 보이는 새 두 마리, 붉은 꽃, 벌레, 분홍 벽 건물, 사람들이 그려져 있다",
+          "focus": "50% 35%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0019638",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[문자도 중 염] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "진나라의 왕상은 계모의 병을 낫게 하려고 한겨울에 얼음을 깨고 잉어를 잡아 드렸다고 전해진다. 오나라의 맹종은 늙은 어머니를 위해 눈물로 죽순을 돋게 했다고 한다. 조선의 문자도는 이런 이야기를 글자에 담은 그림이다. 효(孝) 자에는 잉어와 죽순 같은 것이 상징물로 그려진다. 효·제·충·신·예·의·염·치 여덟 글자는 보통 병풍으로 꾸며, 집 안을 장식하면서 덕목을 되새겼다.",
+      "facts": [
+        "문자도는 글자의 뜻과 관계있는 고사 등의 내용을 한자 획 속에 그려 넣어 서체를 구성한 민화다. 그림글씨, 꽃글씨, 서화도라고도 한다.",
+        "대개 문자도라고 하면 '효제충신 예의염치' 여덟 덕목의 고사나 설화를 글자 뜻과 이어 도안한 효제문자도를 가리킨다.",
+        "백과사전은 중국 문자도의 수용과 국내 수공예품 도안에 나타난 글자의 영향을 받아 민화의 한 유형으로 발전했다고 적는다.",
+        "국립중앙박물관은 문자도가 18세기 후반부터 19세기까지 널리 유행했다고 설명한다.",
+        "효 자에는 왕상이 계모를 위해 얼음을 깨고 잉어를 잡아 드린 고사, 맹종이 눈물로 죽순을 돋게 한 고사 등에 나오는 잉어, 죽순, 부채, 귤, 거문고 등이 상징물로 그려진다.",
+        "백과사전 효자도 항목은 조선 후기 민화의 유행과 더불어 민간에서도 효자도가 제작되었고, 대표적인 것이 효제문자도의 '효' 자 그림이라고 적는다.",
+        "국립중앙박물관의 문자도 8폭 병풍(신수13617)은 조선 시대 것으로, 효·제·충·신·예·의·염·치 여덟 글자를 그렸다.",
+        "관동 지역 문자도는 2단 구조로, 글자 위나 아래에 대개 문자와 함께 산수, 화조, 책거리 등이 나타난다.",
+        "안동 지역 문자도는 고급 감상용 문인화풍 그림의 뒷면에 그려지는 것이 특징이다.",
+        "제주 문자도는 주로 3단 구조이며 위아래 단에 제사와 관계된 주제가 나타난다. 글자 뜻에 따른 상징물 대신 획 안에 꽃·구름·파도 무늬를 옅은 먹으로 그려 넣고 획 끝을 새의 부리로 표현했다."
+      ],
+      "design": [
+        "굵은 획 윤곽을 창처럼 써서 건물, 산수, 인물을 채우면 글자와 장면이 함께 읽힌다.",
+        "검은 먹 글자에 잉어, 용, 연꽃, 게를 얹거나 획 일부처럼 잇는다. 누런 바탕과 검은 획 위에서 초록·빨강·파랑 사물이 또렷하다."
+      ],
+      "caution": [
+        "효·치·염 사진이 한 병풍에서 나온 것인지, 언제 그렸는지는 원문에 없다. 신수13617 병풍과는 다른 그림이다.",
+        "병풍의 효 폭에서는 잉어, 대나무, 부채와 거문고처럼 보이는 물건이 보이고, 귤은 보이지 않는다. 원문의 고사 사물이 모든 그림에 다 보인다고 여기지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 문자도",
+          "url": "https://encykorea.aks.ac.kr/Article/E0019638"
+        },
+        {
+          "label": "국립중앙박물관, 문자도 8폭 병풍(신수13617)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=6306"
+        },
+        {
+          "label": "한국민족문화대백과사전, 효자도",
+          "url": "https://encykorea.aks.ac.kr/Article/E0065693"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
