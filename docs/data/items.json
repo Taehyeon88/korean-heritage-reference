@@ -1171,7 +1171,11 @@
       "use": [
         "캐릭터"
       ],
-      "color": [],
+      "color": [
+        "파랑",
+        "빨강",
+        "회색"
+      ],
       "material": [
         "직물"
       ],
@@ -1180,7 +1184,7 @@
       ],
       "image": null,
       "license": {
-        "name": "정책브리핑 기사 글은 공공누리 제1유형, 사진은 저작권자 허락 필요, 디자인은 확인 안 됨",
+        "name": "사진마다 다름: 보도자료 화보는 공공누리 제1유형, 정책브리핑 기사 사진은 저작권자 허락 필요, 옷 디자인과 인물 초상의 권리는 확인 안 됨",
         "url": null,
         "commercial": null,
         "modify": null,
@@ -1189,6 +1193,29 @@
         "credit": "문화체육관광부, 한국공예·디자인문화진흥원"
       },
       "gallery": [
+        {
+          "caption": "2021년 보도자료에 실린 문화예술 분야 화보: 자주색 재킷과 치마, 남색 재킷과 회색 조끼, 허리끈을 묶은 긴 겉옷의 실루엣",
+          "thumb": "https://www.mcst.go.kr/attachFiles/viewer/result/press/20211005084551224217584739_PRESS20211005084551447879.pdf.files/5.png",
+          "large": "https://www.mcst.go.kr/attachFiles/viewer/result/press/20211005084551224217584739_PRESS20211005084551447879.pdf.files/5.png",
+          "width": 793,
+          "height": 1121,
+          "focus": "50% 47%",
+          "alt": "문화예술 분야 한복근무복 화보 네 컷. 남녀 모델이 자주색 재킷과 치마, 남색 재킷과 바지, 허리끈을 묶은 회색 긴 겉옷, 짙은 긴 코트를 입었다.",
+          "page": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=19109",
+          "license": {
+            "name": "사진은 공공누리 제1유형 (문체부 보도자료 표시). 옷 디자인과 인물 초상의 권리는 확인 안 됨",
+            "url": "https://www.kogl.or.kr/info/license.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "문화체육관광부, 「한글주간 기념, 국립한글박물관 한복근무복 입고 관람객맞이」(2021-10-05), https://www.mcst.go.kr"
+          }
+        },
+        {
+          "caption": "2021년 국립한글박물관 착용 사진(보도자료 첨부): 직원 네 사람의 재킷·치마·긴 조끼, 긴 조끼 차림의 전시 안내",
+          "page": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=19109"
+        },
         {
           "caption": "2023년 공개한 운송·여가 서비스직 옷: 계단에 선 정장형 상하의와 긴 누빔 겉옷, 야외의 긴 조끼와 치마",
           "page": "https://www.korean-culture.org/koreanet/view.do?seq=1043719"
@@ -1217,12 +1244,12 @@
       ],
       "design": [
         "현대 정장 틀에 비스듬히 겹치는 V자 깃과 밝은 깃 테두리를 더해 한복 인상을 낸다.",
-        "남색, 먹회색, 갈색 바탕에 허리띠, 소매 끝, 옷깃만 색을 달리해 눈길을 모은다.",
+        "남색, 먹회색, 갈색 바탕에 허리띠, 소매 끝, 옷깃 같은 작은 부분의 색을 달리해 눈길을 모은다. 자주색 코트는 빨간 안감과 가장자리 선이 돋보인다.",
         "조리직 차림은 앞치마와 높은 모자로 역할이 바로 읽힌다."
       ],
       "caution": [
         "현대에 새로 만든 옷이라 전통 복식의 근거로 쓰지 않는다.",
-        "디자인 이용 조건은 확인하지 못했고 사진은 저작권자 허락이 필요하니 참고만 한다.",
+        "옷 디자인과 인물 초상의 권리는 확인하지 못해 참고만 한다. 링크로 둔 사진은 저작권자 허락 없이 쓰지 않는다.",
         "연도와 직무마다 달라, 한두 벌을 표준 모습처럼 쓰지 않는다."
       ],
       "sources": [
@@ -1245,9 +1272,13 @@
         {
           "label": "대한민국 정책브리핑 정책기자단, 한복 근무복·교복 전시 (2022-02-15)",
           "url": "https://www.korea.kr/news/reporterView.do?newsId=148898929"
+        },
+        {
+          "label": "문화체육관광부 보도자료, 국립한글박물관 한복근무복 (2021-10-05)",
+          "url": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=19109"
         }
       ],
-      "reviewed": true
+      "reviewed": false
     },
     {
       "id": "porcelain-tteoksal",
