@@ -11,7 +11,7 @@
   ],
   "facets": [
     { "id": "topic", "label": "주제", "open": true, "values": ["설화·신앙", "궁중·의례", "일상·생업", "식문화", "놀이·공연", "군사", "공예·예술"] },
-    { "id": "era", "label": "시대", "open": true, "values": ["삼국", "고려", "조선 전기", "조선 후기", "근대", "현대"] },
+    { "id": "era", "label": "시대", "open": true, "values": ["삼국", "통일신라", "고려", "조선 전기", "조선 후기", "근대", "현대"] },
     { "id": "tradition", "label": "전통성", "open": true, "values": ["고증", "재현", "개량", "퓨전"] },
     { "id": "license", "label": "이용 조건", "open": true, "values": ["사용 가능", "조건부", "참고만"] },
     { "id": "color", "label": "색", "open": false, "values": ["빨강", "파랑", "노랑", "초록", "흰색", "회색", "검정", "갈색"] },
