@@ -362,7 +362,11 @@
         "배경",
         "스토리"
       ],
-      "color": [],
+      "color": [
+        "흰색",
+        "회색",
+        "검정"
+      ],
       "material": [
         "종이",
         "직물"
@@ -371,19 +375,104 @@
         "해학",
         "화려함"
       ],
-      "image": null,
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image/PS01001001/pan000/2019/0909144920615/700/pan010770-000-01.jpg",
+        "large": "https://www.museum.go.kr/relic_image/PS01001001/pan000/2019/0909144920615/700/pan010770-000-01.jpg",
+        "width": 700,
+        "height": 529,
+        "alt": "단오풍정을 찍은 흑백 유리건판 사진. 왼쪽 아래 냇가의 여인들, 오른쪽 위 그네 타는 여인, 왼쪽 위 바위 뒤 두 사람이 보이고 아래에 번호표 320345가 있다",
+        "focus": "50% 45%",
+        "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=45827",
+        "caption": "이 그림을 찍은 흑백 유리건판(색은 알 수 없다): 왼쪽 아래 냇가, 오른쪽 위 그네, 왼쪽 위 바위 뒤 두 사람으로 나뉜 구도"
+      },
       "license": {
-        "name": "원출처에서 확인하지 못함",
-        "url": null,
-        "commercial": null,
-        "modify": null,
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
         "attribution": true,
         "shareAlike": false,
-        "credit": "신윤복, 단오풍정, 간송미술관 소장"
+        "credit": "조선회화 신윤복필 풍속도첩 단오풍정(건판10770), 국립중앙박물관, 공공누리 제1유형"
       },
       "gallery": [
         {
-          "caption": "왼쪽 아래 냇가, 오른쪽 위 그네, 왼쪽 위 바위 뒤 두 사람으로 나뉜 전체 구도",
+          "caption": "다른 그림 「그네 타는 여인들」(국립중앙박물관, 신윤복 직접 그림으로 보기는 어려움): 큰 나무, 긴 그넷줄, 담장",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/nam001/2017/0508114633136/700/nam001435-00-00.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/nam001/2017/0508114633136/700/nam001435-00-00.jpg",
+          "width": 466,
+          "height": 700,
+          "alt": "구부러진 큰 나무에 맨 그네를 한 여인이 타고, 나무 밑에 두 여인이 있는 채색화. 위쪽에 색 보정표가 함께 찍혀 있다",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=887",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "그네 타는 여인들(남산1435), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "다른 그림 「그네 타는 여인들」 세부: 앉은 여인의 얹은머리와 자주색 깃, 푸른 치마, 선 사람의 분홍 저고리",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/nam001/2017/0508114633136/700/nam001435-00-01.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/nam001/2017/0508114633136/700/nam001435-00-01.jpg",
+          "width": 466,
+          "height": 700,
+          "alt": "나무 밑에 앉아 긴 담뱃대를 문 여인과 그 뒤에 팔짱을 끼고 선 사람, 뒤로 기와 담장",
+          "focus": "50% 55%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=887",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "그네 타는 여인들(남산1435), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "다른 그림, 신윤복 《여속도첩》: 뒷모습에 드러난 짧은 저고리와 풍성한 치마, 크게 얹은 검은 머리",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk000/2019/0925162322130/700/duk001103-000-80004.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk000/2019/0925162322130/700/duk001103-000-80004.jpg",
+          "width": 550,
+          "height": 700,
+          "alt": "현악기를 사이에 두고 앉은 세 사람. 가운데 등을 보인 여인은 짧은 저고리에 청록색 치마를 입었다",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=109850",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "신윤복필 여속도첩(덕수1103), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "다른 그림, 신윤복 《여속도첩》: 짐을 머리에 인 여인의 짧은 저고리, 걷어 올린 치마와 속바지",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk000/2019/0925162326122/700/duk001103-000-80005.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk000/2019/0925162326122/700/duk001103-000-80005.jpg",
+          "width": 473,
+          "height": 700,
+          "alt": "붉은 함지에 생선을 담아 머리에 이고 채소 망태를 낀 여인이 다른 사람과 마주 선 채색화",
+          "focus": "50% 45%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=109850",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "신윤복필 여속도첩(덕수1103), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "색이 있는 단오풍정 전체 그림(위키미디어 공용, 이용 조건 확인 못 함)",
           "page": "https://commons.wikimedia.org/wiki/File:Hyewon-Danopungjeong.jpg"
         },
         {
@@ -450,9 +539,21 @@
         {
           "label": "한국민족문화대백과사전, 춘향전",
           "url": "https://encykorea.aks.ac.kr/Article/E0058064"
+        },
+        {
+          "label": "국립중앙박물관, 조선회화 신윤복필 풍속도첩 단오풍정(유리건판)",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=45827"
+        },
+        {
+          "label": "국립중앙박물관, 그네 타는 여인들",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=887"
+        },
+        {
+          "label": "국립중앙박물관, 신윤복필 여속도첩",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=109850"
         }
       ],
-      "reviewed": true
+      "reviewed": false
     },
     {
       "id": "royal-early-breakfast",
