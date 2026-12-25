@@ -90,9 +90,10 @@
         "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg/960px-Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg",
         "width": 960,
         "height": 540,
-        "alt": "2층 월대 위에 선 경복궁 근정전의 정면",
+        "alt": "품계석이 늘어선 마당 뒤, 2단 월대 위에 선 경복궁 근정전의 정면",
         "focus": "50% 40%",
-        "page": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg",
+        "caption": "가운데 길, 양옆 품계석, 2단 월대, 두 겹 지붕이 한 축에 놓인 전체 구도"
       },
       "license": {
         "name": "CC BY-SA 4.0",
@@ -103,22 +104,129 @@
         "shareAlike": true,
         "credit": "Basile Morin, CC BY-SA 4.0, Wikimedia Commons"
       },
-      "summary": "경복궁의 중심 건물이다. 임진왜란 때 불탄 뒤 고종 때 다시 지은 건물이 남아 있다.",
+      "gallery": [
+        {
+          "caption": "동쪽 옆모습: 삼각형 합각이 있는 팔작지붕, 처마 밑 공포, 지붕마루의 잡상",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Front_view_of_the_Eastern_side_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_in_Seoul.jpg/500px-Front_view_of_the_Eastern_side_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Front_view_of_the_Eastern_side_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_in_Seoul.jpg/960px-Front_view_of_the_Eastern_side_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+          "width": 960,
+          "height": 615,
+          "alt": "2단 월대 위 근정전의 동쪽 옆면, 위층 지붕에 붉은 삼각형 면이 보인다",
+          "focus": "50% 40%",
+          "page": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Eastern_side_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": true,
+            "credit": "Basile Morin, CC BY-SA 4.0, Wikimedia Commons"
+          }
+        },
+        {
+          "caption": "월대 기둥 위에 웅크린 동물 조각. 둥글고 두툼한 몸, 뒤쪽 지붕마루의 잡상",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sculptural_Detail_around_Geunjeongjeon_%28VI%29.jpg/500px-Sculptural_Detail_around_Geunjeongjeon_%28VI%29.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sculptural_Detail_around_Geunjeongjeon_%28VI%29.jpg/960px-Sculptural_Detail_around_Geunjeongjeon_%28VI%29.jpg",
+          "width": 960,
+          "height": 1440,
+          "alt": "근정전 월대의 돌기둥 위에 다리를 접고 웅크린 동물 조각",
+          "focus": "50% 45%",
+          "page": "https://commons.wikimedia.org/wiki/File:Sculptural_Detail_around_Geunjeongjeon_(VI).jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": true,
+            "credit": "Ethan Doyle White, CC BY-SA 4.0, Wikimedia Commons"
+          }
+        },
+        {
+          "caption": "마당의 품계석: 윗모서리가 둥근 돌기둥, 네모 받침, 세로로 새긴 글자",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%EA%B7%BC%EC%A0%95%EC%A0%84_%ED%92%88%EA%B3%84%EC%84%9D_by_Tptwwo.jpg/500px-%EA%B7%BC%EC%A0%95%EC%A0%84_%ED%92%88%EA%B3%84%EC%84%9D_by_Tptwwo.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%EA%B7%BC%EC%A0%95%EC%A0%84_%ED%92%88%EA%B3%84%EC%84%9D_by_Tptwwo.jpg/960px-%EA%B7%BC%EC%A0%95%EC%A0%84_%ED%92%88%EA%B3%84%EC%84%9D_by_Tptwwo.jpg",
+          "width": 960,
+          "height": 678,
+          "alt": "근정전 앞마당에 한 줄로 선 품계석과 뒤의 월대 난간",
+          "focus": "45% 55%",
+          "page": "https://commons.wikimedia.org/wiki/File:%EA%B7%BC%EC%A0%95%EC%A0%84_%ED%92%88%EA%B3%84%EC%84%9D_by_Tptwwo.jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": true,
+            "credit": "Tptwwo, CC BY-SA 4.0, Wikimedia Commons"
+          }
+        },
+        {
+          "caption": "내부: 붉은 기둥 사이 정면의 어좌, 해·달·산 병풍, 위를 덮은 단청",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg/500px-Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg/960px-Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+          "width": 960,
+          "height": 640,
+          "alt": "근정전 내부의 붉은 기둥, 오색 단청, 가운데 안쪽의 주홍색 어좌",
+          "focus": "50% 65%",
+          "page": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": true,
+            "credit": "Basile Morin, CC BY-SA 4.0, Wikimedia Commons"
+          }
+        },
+        {
+          "caption": "1906년 사진: 풀이 자란 마당과 품계석, 뒤의 월대와 두 겹 지붕",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Gyeongbokgung_1906_1.jpg/500px-Gyeongbokgung_1906_1.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Gyeongbokgung_1906_1.jpg/960px-Gyeongbokgung_1906_1.jpg",
+          "width": 960,
+          "height": 721,
+          "alt": "1906년에 찍은 흑백 사진 속 근정전과 풀이 무성한 앞마당",
+          "focus": "55% 55%",
+          "page": "https://commons.wikimedia.org/wiki/File:Gyeongbokgung_1906_1.jpg",
+          "license": {
+            "name": "퍼블릭 도메인",
+            "url": "https://creativecommons.org/publicdomain/mark/1.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": false,
+            "shareAlike": false,
+            "credit": "아사히신문 사진반, ろせった丸満韓巡遊紀念写真帖(1906), 일본 국립국회도서관"
+          }
+        }
+      ],
+      "summary": "조선 건국에 따라 지은 경복궁의 정전으로 1395년에 처음 세웠다. 임진왜란 때 불탄 뒤, 대왕대비의 강한 뜻으로 경복궁을 크게 다시 세우면서 1867년에 중건했다. 나라의 큰 의식을 치른 곳으로, 신하들의 하례를 받고 왕의 명령을 알렸으며 때로는 사신도 맞았다.",
       "facts": [
-        "돌로 쌓은 2층 월대 위에 서 있고, 난간에는 사신과 십이지 동물이 조각되어 있다.",
-        "정면 5칸, 측면 5칸의 중층 건물이며 팔작지붕을 얹었다.",
-        "추녀마루에는 잡상이 놓여 있다.",
-        "앞마당 길 좌우에 품계석이 늘어서 있다."
+        "정면 5칸, 측면 5칸의 팔작지붕 중층 건물이며 공포는 다포계다.",
+        "이중 월대의 난간 기둥에는 사신(청룡·백호·주작·현무)과 십이지 동물 등을 방위에 맞춰 새겼다. 2020년 논문은 십이지 가운데 쥐·말·토끼·닭만 있고 나머지 여러 조각은 별자리 28수의 동물이라고 본다.",
+        "앞쪽 가운데 계단의 답도에는 구름 속을 노니는 봉황을 새겼다.",
+        "품계석에는 정1품부터 정9품까지의 품계를 새겨 늘어놓았다.",
+        "내부 바닥에는 전돌을 깔았고, 어좌 뒤에는 일월오악병풍과 용머리 네 개를 새긴 삼절병을 두었다.",
+        "추녀마루에는 용두와 잡상을 놓았다. 잡상은 위아래 지붕 모두 7개씩이다."
       ],
       "design": [
-        "월대, 계단, 건물이 층층이 쌓여 정면에서 볼 때 위계가 분명하다.",
-        "품계석과 길이 만드는 중심축은 시선을 건물로 모으는 배경 구도로 쓸 수 있다."
+        "위아래 두 겹 지붕은 끝이 양옆으로 들리고 위층이 더 좁다. 그 밑의 2단 월대가 건물보다 훨씬 넓게 퍼져, 아래가 넓은 안정된 실루엣이 된다.",
+        "색이 높이에 따라 나뉜다. 밝은 돌 월대, 검붉은 기둥과 연녹색 창살, 초록·파랑에 주황이 박힌 촘촘한 공포, 짙은 회색 기와, 밝은 지붕마루 순이다.",
+        "내부는 검은 네모 바닥, 굵고 붉은 둥근 기둥, 초록이 많은 오색 단청의 대비가 크다. 주홍색 단과 그 위의 닫집을 화면 가운데 소실점에 두면 시선이 어좌로 모인다.",
+        "돌 조각은 덩어리가 둥글고 표면이 거칠다. 난간은 가운데가 잘록한 받침을 일정하게 띄워 놓아, 사이로 뒤가 보이는 가로 리듬을 만든다."
       ],
       "caution": [
-        "지금 건물은 19세기 중건 모습이다. 조선 전기 배경에 그대로 쓰면 시대가 맞지 않을 수 있다.",
-        "중건 완료 연도는 자료에 따라 1867년과 1868년으로 다르게 적혀 있다."
+        "지금 건물은 1867년에 중건한 것이다. 이때 회랑을 두 줄로 바꾸고 월대도 새로 만들었으므로 조선 전기 모습으로 그대로 쓰지 않는다.",
+        "밖에서는 지붕이 두 겹이지만 안을 1층과 2층 방으로 나누지 않는다. 칸막이 없이 천장이 높은 공간이다.",
+        "난간에 십이지 열두 동물을 차례로 둘러 세우지 말고, 실제 조각 사진을 보고 골라 그린다. 2020년 논문은 십이지 가운데 쥐·말·토끼·닭만 있다고 보며, 조각의 해석은 자료마다 다르다.",
+        "천장 가운데의 용은 두 마리이며 발톱이 일곱 개인 칠조룡이다. 용 한 마리로 그리지 않는다."
       ],
       "sources": [
+        {
+          "label": "한국민족문화대백과사전, 경복궁 근정전",
+          "url": "https://encykorea.aks.ac.kr/Article/E0002442"
+        },
         {
           "label": "한국민족문화대백과사전, 경복궁",
           "url": "https://encykorea.aks.ac.kr/Article/E0002434"
@@ -126,9 +234,17 @@
         {
           "label": "위키백과, 근정전",
           "url": "https://ko.wikipedia.org/wiki/%EA%B7%BC%EC%A0%95%EC%A0%84"
+        },
+        {
+          "label": "대한민국 정책브리핑, 근정전 내부 관람 기사 (2019-08-27)",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148864004"
+        },
+        {
+          "label": "이호선·한동수, 근정전 월대 석난간 서수 조각 연구 (건축역사연구, 2020)",
+          "url": "https://koreascience.kr/article/JAKO202013965595135.pdf"
         }
       ],
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "dano-pungjeong",
