@@ -2939,6 +2939,185 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "dancheong",
+      "title": "단청",
+      "subtitle": "나무 건축에 칠하는 채색과 무늬",
+      "category": [
+        "pattern",
+        "background"
+      ],
+      "topic": [
+        "공예·예술"
+      ],
+      "era": [
+        "삼국",
+        "고려",
+        "조선 전기",
+        "조선 후기",
+        "현대"
+      ],
+      "tradition": "고증",
+      "color": [
+        "초록",
+        "빨강",
+        "파랑",
+        "노랑",
+        "흰색"
+      ],
+      "material": [
+        "목재"
+      ],
+      "mood": [
+        "화려함",
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/7731ac46-1c60-482d-aca8-2e2953dbbe18?preset=orig",
+        "large": "https://devin.aks.ac.kr/image/7731ac46-1c60-482d-aca8-2e2953dbbe18?preset=orig",
+        "width": 1200,
+        "height": 803,
+        "alt": "처마 밑을 올려다본 모습. 기둥 위 공포 끝에 흰색과 살구색 연꽃 봉오리 모양이 뻗고, 서까래와 보가 초록 바탕의 여러 색 무늬로 덮여 있다",
+        "focus": "50% 40%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0013680",
+        "caption": "공포와 서까래를 올려다본 모습(건물 이름과 칠한 시기는 원문에 없음): 초록 바탕에 여러 색 띠, 꽃, 감긴 선"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "http://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[단청] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "창덕궁 돈화문(2019년 촬영): 가로 부재 끝에만 꽃과 겹친 색띠를 넣고, 가운데는 옅은 녹색 바탕에 가장자리 선만 그었다. 앞에 철망이 있다",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Dancheong_Detail_on_the_Donhwamun_at_Changdeokgung_Palace.jpg/500px-Dancheong_Detail_on_the_Donhwamun_at_Changdeokgung_Palace.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Dancheong_Detail_on_the_Donhwamun_at_Changdeokgung_Palace.jpg/960px-Dancheong_Detail_on_the_Donhwamun_at_Changdeokgung_Palace.jpg",
+          "width": 960,
+          "height": 656,
+          "alt": "붉은 둥근 기둥 위의 가로 부재 두 줄 끝에 연꽃과 무지개 같은 색띠가 그려져 있고, 위에는 녹색 공포가 빽빽하다",
+          "focus": "45% 55%",
+          "page": "https://commons.wikimedia.org/wiki/File:Dancheong_Detail_on_the_Donhwamun_at_Changdeokgung_Palace.jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": true,
+            "credit": "Ethan Doyle White, CC BY-SA 4.0, Wikimedia Commons"
+          }
+        },
+        {
+          "caption": "경복궁 태원전(2005년 복원, 2019년 촬영): 구름처럼 감긴 녹색·주홍 조각, 꽃을 중심으로 겹친 색띠, 무늬 없는 녹색 서까래",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Dancheong_Decoration_in_the_Taewonjeon_Hall%2C_Gyeongbokgung.jpg/500px-Dancheong_Decoration_in_the_Taewonjeon_Hall%2C_Gyeongbokgung.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Dancheong_Decoration_in_the_Taewonjeon_Hall%2C_Gyeongbokgung.jpg/960px-Dancheong_Decoration_in_the_Taewonjeon_Hall%2C_Gyeongbokgung.jpg",
+          "width": 960,
+          "height": 640,
+          "alt": "붉은 기둥 위에서 여러 색을 칠한 보가 만나고, 주홍 바탕에 녹색 소용돌이를 그린 조각이 처마 밑으로 뻗어 있다",
+          "focus": "45% 45%",
+          "page": "https://commons.wikimedia.org/wiki/File:Dancheong_Decoration_in_the_Taewonjeon_Hall,_Gyeongbokgung.jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": true,
+            "credit": "Ethan Doyle White, CC BY-SA 4.0, Wikimedia Commons"
+          }
+        },
+        {
+          "caption": "경복궁의 서까래 끝 세부(2023년 촬영, 건물 이름 없음): 둥근 단면의 꽃과 옆면의 연꽃·소용돌이 무늬가 줄지어 반복된다",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gyeongbokgung_Close_up_details_2023-09-24.jpg/500px-Gyeongbokgung_Close_up_details_2023-09-24.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gyeongbokgung_Close_up_details_2023-09-24.jpg/960px-Gyeongbokgung_Close_up_details_2023-09-24.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "둥근 나무 서까래 끝마다 분홍 꽃이 그려지고 옆면에는 분홍과 파랑 꽃잎, 녹색 소용돌이가 검은 윤곽선으로 그려져 있다",
+          "focus": "55% 45%",
+          "page": "https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Close_up_details_2023-09-24.jpg",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "Huntsmanleader, CC BY 4.0, Wikimedia Commons"
+          }
+        },
+        {
+          "caption": "비교: 종묘 정전(2008년 촬영). 꽃이나 색띠 없이 붉은 기둥과 벽, 몇 가지 색만 쓴 처마",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Jeongjeon%2C_Jongmyo_Shrine_%28close_up%29_-_Seoul%2C_Korea.jpg/500px-Jeongjeon%2C_Jongmyo_Shrine_%28close_up%29_-_Seoul%2C_Korea.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Jeongjeon%2C_Jongmyo_Shrine_%28close_up%29_-_Seoul%2C_Korea.jpg/960px-Jeongjeon%2C_Jongmyo_Shrine_%28close_up%29_-_Seoul%2C_Korea.jpg",
+          "width": 960,
+          "height": 658,
+          "alt": "붉은 기둥과 붉은 문이 길게 늘어선 종묘 정전. 공포와 서까래 끝, 가로 부재 아랫면, 천장, 문 옆 세로 부재에 옅은 녹색이 보인다",
+          "focus": "60% 45%",
+          "page": "https://commons.wikimedia.org/wiki/File:Jeongjeon,_Jongmyo_Shrine_(close_up)_-_Seoul,_Korea.jpg",
+          "license": {
+            "name": "퍼블릭 도메인",
+            "url": "https://creativecommons.org/publicdomain/mark/1.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": false,
+            "shareAlike": false,
+            "credit": "Daderot, 퍼블릭 도메인, Wikimedia Commons"
+          }
+        }
+      ],
+      "summary": "신라의 화가 솔거가 황룡사 벽에 늙은 소나무를 그리자, 새들이 날아들다가 벽에 부딪혀 떨어지곤 했다고 전해진다. 세월이 흘러 색이 바래자 절의 스님이 단청으로 덧칠했는데, 그 뒤로는 새가 다시 날아들지 않았다고 한다. 단청은 건축의 나무 부재와 벽에 색과 무늬를 올리는 일이다. 목재를 오래 가게 하는 것이 첫째 목적이고, 권위와 종교의 장엄함도 드러냈다. 가장 화려한 등급은 불상을 모신 큰 법당에 썼고, 종묘 정전에는 문양 없는 단청을 했다.",
+      "facts": [
+        "단청은 채색 재료로 건축의 부재와 벽에 문양을 그리는 미술이다. 한국민족문화대백과사전은 첫째 목적을 목재의 내구성 강화로 적고, 권위 표현, 종교적 장엄, 흠집 감추기 등도 든다.",
+        "국가유산포털은 오행에 따른 청(동)·적(남)·황(중앙)·백(서)·흑(북)의 오방색을 기본색으로 설명한다.",
+        "백과사전은 17세기 이후 현대까지의 단청 양식을 5등급 8종으로 나눌 수 있다고 적는다. 가칠단청이 가장 낮고 금단청이 가장 높다.",
+        "가칠단청은 선이나 문양 없이 바탕색만 칠한다. 백과사전에 따르면 종묘 정전과 문묘 대성전은 품계가 높지만 엄숙과 검약을 상징해 가칠단청을 했다.",
+        "모로단청은 가로 부재 양 끝에 머리초(끝부분 무늬)를 넣는다. 가운데를 백과사전은 가칠만 한다고 하고, 국가유산포털은 긋기로 마감한다고 설명한다.",
+        "백과사전은 모로단청을 사찰의 부속 건물과 조선 궁궐 거의 모든 건축의 외부에 쓴 양식으로 설명한다.",
+        "금단청은 최고 등급이다. 머리초, 별화(빈 곳에 그린 그림), 금무늬를 비단에 수놓듯 빼곡히 채워 '비단 금(錦)' 자를 쓰며, 불상을 모신 사찰의 큰 법당에 적용했다고 한다.",
+        "백과사전은 녹색 안료 뇌록이 우리나라에서만 산출된 광물 안료이며 대표 산지가 경상도 장기현 뇌성산이라고 적는다.",
+        "19세기부터 화학 합성 무기 안료가 들어왔고, 백과사전은 색조가 지나치게 강렬해 전통 채색의 정체성을 훼손했다고 평가한다.",
+        "조선시대 궁궐 건축의 영선(짓고 고치는 일)과 단청을 주관한 관청은 선공감이다.",
+        "솔거의 시기는 백과사전 항목끼리 다르다. '단청장' 항목은 신라 진흥왕 때 화가로, '솔거' 항목은 통일신라 화가로 적으면서 활약 시기에 논란이 있다고 한다.",
+        "백과사전은 가장 오래된 단청이 고구려 고분벽화에서도 나타난다고 하고, 『고려도경』에 고려 궁궐의 단청에 대한 내용이 기록되어 있다고 소개한다."
+      ],
+      "design": [
+        "가로 부재는 양 끝에 꽃과 겹색띠를 몰고, 가운데는 옅은 바탕에 선만 두어 리듬을 만든다.",
+        "초록 바탕에 주홍·분홍·파랑·노랑을 검은 선과 흰 선으로 갈라 겹친다.",
+        "서까래 끝 둥근 면에는 꽃 한 송이씩 넣고, 처마 밑에서 올려다보면 부챗살처럼 퍼지게 한다."
+      ],
+      "caution": [
+        "사진의 색은 다시 칠한 것일 수 있다. 옛 색으로 단정하지 않는다.",
+        "모든 건물을 화려하게 칠하지 않는다. 종묘 정전 같은 가칠단청은 무늬가 없다.",
+        "중국이나 일본의 채색 무늬를 섞지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 단청",
+          "url": "https://encykorea.aks.ac.kr/Article/E0013680"
+        },
+        {
+          "label": "한국민족문화대백과사전, 단청장",
+          "url": "https://encykorea.aks.ac.kr/Article/E0013682"
+        },
+        {
+          "label": "한국민족문화대백과사전, 솔거",
+          "url": "https://encykorea.aks.ac.kr/Article/E0030594"
+        },
+        {
+          "label": "국가유산포털, 단청 설명",
+          "url": "https://www.heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fcul%2FcultureEasySub01_13.jsp&pageNo=1_4_1_0"
+        },
+        {
+          "label": "한국민족문화대백과사전, 경복궁 태원전",
+          "url": "https://encykorea.aks.ac.kr/Article/E0076893"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
