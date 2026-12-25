@@ -1060,85 +1060,203 @@
     },
     {
       "id": "silk-pojagi",
-      "title": "비단 조각 보자기",
-      "subtitle": "천 조각을 이어 만든 보자기",
+      "title": "보자기",
+      "subtitle": "물건을 싸고 덮는 네모난 천",
       "category": "pattern",
       "era": [
-        "조선 후기"
+        "조선 전기",
+        "조선 후기",
+        "근대"
       ],
       "tradition": "고증",
       "use": [
         "UI",
         "소품"
       ],
-      "color": [],
+      "color": [
+        "빨강",
+        "파랑",
+        "노랑",
+        "초록",
+        "흰색"
+      ],
       "material": [
         "직물"
       ],
       "mood": [
-        "화려함"
+        "화려함",
+        "단정함"
       ],
-      "image": null,
+      "image": {
+        "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00017319ZE&fileSn=9913&thumb=Y",
+        "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00017319ZE&fileSn=9913",
+        "width": 2094,
+        "height": 1828,
+        "alt": "무늬를 짠 붉은 보자기를 펼치고 가운데에 접은 붉은 종이 싸개를 비스듬히 올려놓았으며, 한 모서리에 파란 끈이 달려 있다",
+        "focus": "45% 50%",
+        "page": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=366150",
+        "caption": "영친왕비 패물보의 안감 쪽: 암팔선문을 짠 주홍 천, 물건을 감싸던 붉은 장지, 모서리의 파란 끈"
+      },
       "license": {
-        "name": "CC0로 알려졌으나 원출처에서 확인 안 됨",
-        "url": null,
-        "commercial": null,
-        "modify": null,
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
         "attribution": true,
         "shareAlike": false,
-        "credit": "시카고 미술관"
+        "credit": "영친왕비 패물보(궁중332), 국립고궁박물관 소장, 공공누리 제1유형"
       },
       "gallery": [
         {
-          "caption": "이 자료의 보자기(시카고 미술관 1996.372): 세로줄 조각, 바깥의 넓은 띠, 가운데 작은 리본",
+          "caption": "패물보의 겉면: 무늬 없는 송화색 겉감과 파란 끈. 안팎의 색이 다른 겹보자기다",
+          "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00017319ZE&fileSn=9912&thumb=Y",
+          "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00017319ZE&fileSn=9912",
+          "width": 2200,
+          "height": 1872,
+          "alt": "옅은 황갈색 네모 보자기의 왼쪽 위 모서리에서 파란 끈 두 가닥이 아래로 늘어져 있다",
+          "focus": "45% 50%",
+          "page": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=366150",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "영친왕비 패물보(궁중332), 국립고궁박물관 소장, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "홑보(국립고궁박물관, 마직물, 연대 표기 없음): 두 폭을 이은 가운데 솔기, 먹글씨, 대각선 모서리의 끈",
+          "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00017379GC&fileSn=10134&thumb=Y",
+          "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00017379GC&fileSn=10134",
+          "width": 1884,
+          "height": 2295,
+          "alt": "가운데를 세로로 이은 붉은 홑겹 보자기에 먹글씨가 있고, 마주 보는 두 모서리에 덧댄 천과 넓은 끈이 달려 있다",
+          "focus": "50% 50%",
+          "page": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=8000653&psgudSn=365966",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "홑보(창덕8087), 국립고궁박물관 소장, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "조각보(샌프란시스코 아시아 미술관에서 촬영, 1950~60년대로 설명됨): 띠를 여러 겹 두르고 안쪽일수록 조각이 잘다",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Korea-Joseon-Bojagi-01.jpg/500px-Korea-Joseon-Bojagi-01.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Korea-Joseon-Bojagi-01.jpg/960px-Korea-Joseon-Bojagi-01.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "분홍, 초록, 노랑, 남색, 흰색 조각을 겹겹의 띠로 이어 붙이고 가운데에 남색 리본을 단 조각보",
+          "focus": "50% 45%",
+          "page": "https://www.flickr.com/photos/aon/2208568160/",
+          "license": {
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "angela n., CC BY 2.0, Flickr"
+          }
+        },
+        {
+          "caption": "조각보(호놀룰루 미술관, 20세기, 삼베): 흰 바탕에 진분홍 긴 네모, 비치는 이음선, 모서리의 끈",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Wrapping_cloth_from_Korea%2C_Honolulu_Museum_of_Art%2C_13784.1.JPG/500px-Wrapping_cloth_from_Korea%2C_Honolulu_Museum_of_Art%2C_13784.1.JPG",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Wrapping_cloth_from_Korea%2C_Honolulu_Museum_of_Art%2C_13784.1.JPG/960px-Wrapping_cloth_from_Korea%2C_Honolulu_Museum_of_Art%2C_13784.1.JPG",
+          "width": 960,
+          "height": 998,
+          "alt": "흰색과 베이지색 직사각형 조각 사이에 진분홍과 자주색 조각이 띄엄띄엄 놓인 반투명한 조각보",
+          "focus": "50% 50%",
+          "page": "https://commons.wikimedia.org/wiki/File:Wrapping_cloth_from_Korea,_Honolulu_Museum_of_Art,_13784.1.JPG",
+          "license": {
+            "name": "CC0 1.0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": false,
+            "shareAlike": false,
+            "credit": "Hiart, CC0, Wikimedia Commons"
+          }
+        },
+        {
+          "caption": "쓰임 장면: 혼례용 나무 오리 한 쌍을 붉은 천으로 감싼 모습",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Korean_wedding_ducks.JPG/500px-Korean_wedding_ducks.JPG",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Korean_wedding_ducks.JPG/960px-Korean_wedding_ducks.JPG",
+          "width": 960,
+          "height": 640,
+          "alt": "붉은 상 위에서 붉은 천에 몸이 싸인 채 머리를 내민 색칠한 나무 오리 두 마리",
+          "focus": "55% 55%",
+          "page": "https://commons.wikimedia.org/wiki/File:Korean_wedding_ducks.JPG",
+          "license": {
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": true,
+            "credit": "Rystheguy, CC BY-SA 3.0, Wikimedia Commons"
+          }
+        },
+        {
+          "caption": "19세기로 적힌 비단 조각보(시카고 미술관 1996.372): 세로줄 조각, 바깥의 넓은 띠, 가운데 작은 리본",
           "page": "https://commons.wikimedia.org/wiki/File:1996.372_-_Wrapping_Cloth,_Pojagi.jpg"
-        },
-        {
-          "caption": "다른 조각보(1950~60년대로 설명됨, 샌프란시스코 아시아 미술관에서 촬영): 띠를 여러 겹 두르고 안쪽일수록 조각이 잘다",
-          "page": "https://www.flickr.com/photos/aon/2208568160/"
-        },
-        {
-          "caption": "다른 조각보(호놀룰루 미술관, 20세기): 흰 바탕에 진분홍 긴 네모, 비치는 이음선, 모서리의 끈",
-          "page": "https://commons.wikimedia.org/wiki/File:Wrapping_cloth_from_Korea,_Honolulu_Museum_of_Art,_13784.1.JPG"
-        },
-        {
-          "caption": "쓰임 장면: 혼례용 나무 오리 한 쌍을 붉은 천으로 감싼 모습(조각보가 아닌 천)",
-          "page": "https://commons.wikimedia.org/wiki/File:Korean_wedding_ducks.JPG"
-        },
-        {
-          "caption": "다른 보자기: 조각을 잇지 않고 무늬로 채운 것. 마주 보는 두 모서리에서 긴 끈이 나온다",
-          "page": "https://commons.wikimedia.org/wiki/File:Bojagi_for_queen.jpg"
         }
       ],
-      "summary": "보자기에는 가야의 건국 설화도 얽혀 있다. 나라가 아직 없던 때, 수백 명이 구지봉에 올라 하늘에 제사 지내고 춤추며 노래했다. 그러자 하늘에서 붉은 보자기로 싼 금빛 그릇이 내려왔고, 안에는 해처럼 둥근 황금색 알 여섯 개가 있었다. 열이틀 뒤 알에서 가장 먼저 나온 아이가 수로였다고 전해진다. 이 비단 조각보가 아니라 같은 '보자기'에 얽힌 이야기다. 보자기에 싸 두면 복이 간직된다고도 믿었다.",
+      "summary": "보자기에는 가야의 건국 설화도 얽혀 있다. 전해지기로는, 나라가 아직 없던 때 수백 명이 구지봉에 올라 하늘에 제사 지내고 춤추며 노래했다. 그러자 하늘에서 붉은 보자기로 싼 금빛 그릇이 내려왔고, 안에는 해처럼 둥근 황금색 알 여섯 개가 있었다. 열이틀 뒤 알에서 가장 먼저 나온 아이가 수로였다고 한다. 사람들은 이 네모난 천에 물건을 싸 두면 복도 함께 간직된다고 믿었다.",
       "facts": [
-        "시카고 미술관 소장품(번호 1996.372)으로, 1801~1900년에 만든 것으로 적혀 있다.",
-        "평직 비단 조각을 잇고 리본과 끈을 달았다.",
-        "크기는 약 116.2 × 115.7cm다.",
-        "보자기에는 홑겹의 홑보, 안감과 겉감 두 겹의 겹보, 누벼 만든 누비보 등이 있다.",
-        "보자기를 뜻하는 한자 '복(袱)'은 복 '복(福)'과 뜻이 통한다고 믿었다.",
-        "보자기는 물건을 싸거나 덮는 천으로, 이불보·밥상보처럼 일상에 쓰고 함보처럼 혼례에도 썼다.",
-        "조각보는 남은 천을 다시 쓰려는 데서 생겨났다.",
-        "혼수 물목에는 시집가는 딸을 위해 정성으로 마련한 보자기 수십 개가 있었다고 한다."
+        "보자기는 물건을 싸거나 덮으려고 천으로 네모나게 만든 것이다. 이불보·밥상보처럼 일상에 쓰고 함보처럼 혼례에도 썼다.",
+        "홑겹의 홑보, 두 겹의 겹보, 누벼 만든 누비보, 조각을 이은 조각보 등이 있다.",
+        "조각보는 조각천을 이어 만든 것으로, 폐품을 활용하려는 데서 생겨났다.",
+        "보자기를 뜻하는 한자 '복(袱)'은 '복(福)'과 뜻이 통한다고 믿었다.",
+        "혼수 물목에는 시집가는 딸을 위해 마련한 보자기 수십 개가 있었다고 한다.",
+        "1469년(예종 1)에는 서인이 붉게 물들인 옷과 보자기를 쓰지 못하게 하는 영이 내려졌다.",
+        "영친왕비 패물보는 장신구를 싸서 상자에 보관하던 겹보자기다. 겉감은 송화색 비단, 안감은 암팔선문이 있는 주홍색 비단이고 청색 끈을 달았다.",
+        "패물보의 연대는 박물관 페이지에 없다. 백과사전은 영친왕 일가의 복식·장신구·보자기 유물의 제작 시기를 대한제국기로 적었고, 영친왕비가 혼인한 해는 1920년이다.",
+        "홑보(창덕8087)는 붉은 마직물 두 폭을 잇고 대각선 두 모서리에 끈을 달았다. 박물관은 겉면의 먹글씨를 근거로 계유년에 만들어 대전 곳간에서 쓴 것으로 본다.",
+        "시카고 미술관의 1996.372는 비단 조각을 이은 보자기로, 1801~1900년에 만든 것으로 적혀 있다."
       ],
       "design": [
-        "원문의 보자기는 네모와 비스듬한 세모 조각의 세로줄, 넓은 바깥 띠, 가운데 작은 리본이 핵심이다.",
-        "원문의 보자기처럼 자홍, 청록, 노랑, 남색, 흰색을 흩어 놓고 검은 조각은 적게 넣어 눈을 끊는다.",
-        "링크한 다른 조각보처럼 띠를 여러 겹 두르고 안쪽 조각을 잘게 하면 가운데로 모이는 테두리 무늬가 된다."
+        "네모난 천의 한 모서리나 마주 보는 두 모서리에 긴 끈을 단다.",
+        "겉은 송화색, 속은 무늬를 짠 주홍, 끈은 파랑처럼 안팎과 끈의 색을 나눈다.",
+        "조각보는 띠를 여러 겹 두르거나, 옅은 바탕에 진분홍 긴 네모를 띄엄띄엄 놓는다."
       ],
       "caution": [
-        "링크한 다른 조각보는 20세기 것으로 설명된 다른 유물이다. 19세기 고증에 그대로 쓰지 않는다.",
-        "보자기가 모두 조각보는 아니며, 조각보도 늘 원색은 아니다.",
-        "면 분할만 따오면 서양 추상화처럼 보일 수 있으니 이음선, 주름, 끈을 함께 그린다."
+        "화면의 조각보 두 점은 20세기 것으로 설명된다. 조선 시대 고증에 그대로 쓰지 않는다.",
+        "보자기가 모두 조각보는 아니다. 패물보는 겹보, 홑보는 한 겹 보자기다."
       ],
       "sources": [
         {
-          "label": "위키미디어 공용, 시카고 미술관 소장품 정보",
-          "url": "https://commons.wikimedia.org/wiki/File:1996.372_-_Wrapping_Cloth,_Pojagi.jpg"
+          "label": "국립고궁박물관, 영친왕비 패물보",
+          "url": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=366150"
+        },
+        {
+          "label": "국립고궁박물관, 홑보",
+          "url": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=8000653&psgudSn=365966"
         },
         {
           "label": "한국민족문화대백과사전, 보자기",
           "url": "https://encykorea.aks.ac.kr/Article/E0023523"
+        },
+        {
+          "label": "한국민족문화대백과사전, 수로왕",
+          "url": "https://encykorea.aks.ac.kr/Article/E0031325"
+        },
+        {
+          "label": "한국민족문화대백과사전, 영친왕 일가 복식 및 장신구류",
+          "url": "https://encykorea.aks.ac.kr/Article/E0076964"
+        },
+        {
+          "label": "한국민족문화대백과사전, 이방자",
+          "url": "https://encykorea.aks.ac.kr/Article/E0044346"
+        },
+        {
+          "label": "위키미디어 공용, 시카고 미술관 소장품 정보",
+          "url": "https://commons.wikimedia.org/wiki/File:1996.372_-_Wrapping_Cloth,_Pojagi.jpg"
         },
         {
           "label": "위키미디어 공용, 아시아 미술관 전시 조각보 사진 설명",
@@ -1147,17 +1265,9 @@
         {
           "label": "위키미디어 공용, 호놀룰루 미술관 조각보 사진 설명",
           "url": "https://commons.wikimedia.org/wiki/File:Wrapping_cloth_from_Korea,_Honolulu_Museum_of_Art,_13784.1.JPG"
-        },
-        {
-          "label": "위키미디어 공용, 무늬 보자기 전시 사진",
-          "url": "https://commons.wikimedia.org/wiki/File:Bojagi_for_queen.jpg"
-        },
-        {
-          "label": "한국민족문화대백과사전, 수로왕",
-          "url": "https://encykorea.aks.ac.kr/Article/E0031325"
         }
       ],
-      "reviewed": true
+      "reviewed": false
     },
     {
       "id": "hanbok-workwear",
