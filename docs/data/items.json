@@ -5403,6 +5403,211 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "gat-joseon-headgear",
+      "title": "갓과 조선의 쓰개",
+      "subtitle": "흑립, 초립, 패랭이, 전립, 방갓, 전모",
+      "category": [
+        "clothing",
+        "character"
+      ],
+      "topic": [
+        "일상·생업"
+      ],
+      "era": [
+        "조선 전기",
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "검정",
+        "갈색",
+        "빨강"
+      ],
+      "material": [
+        "목재",
+        "직물",
+        "종이"
+      ],
+      "mood": [
+        "단정함",
+        "소박함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/b4a21700-4149-47d2-8aa7-90b877152ab9?preset=page",
+        "large": "https://devin.aks.ac.kr/image/b4a21700-4149-47d2-8aa7-90b877152ab9?preset=orig",
+        "width": 1200,
+        "height": 733,
+        "alt": "위가 평평한 검은 원통 모자집에 넓고 둥근 차양이 달린 갓. 모자집 밑동에 가는 붉은 선이 둘려 있다",
+        "focus": "50% 50%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0000945",
+        "caption": "흑립: 위가 평평한 원통 모자집과 얇고 넓은 양태, 밑동의 붉은 선"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[흑립] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "초립: 누런 대를 촘촘히 엮은 결, 평평한 윗면과 위로 좁아지는 모자집",
+          "thumb": "https://devin.aks.ac.kr/image/f56445df-194d-4976-9687-952db04d64f3?preset=page",
+          "large": "https://devin.aks.ac.kr/image/f56445df-194d-4976-9687-952db04d64f3?preset=orig",
+          "width": 1200,
+          "height": 834,
+          "alt": "가는 대를 촘촘히 엮은 누런 갈색 갓. 위로 좁아지는 모자집과 넓은 원형 차양이 있다",
+          "focus": "50% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0000945",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[초립] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "패랭이: 둥근 정수리와 댓개비 올이 드러난 짜임. 검은 칠을 하지 않은 것",
+          "thumb": "https://devin.aks.ac.kr/image/ade1f255-693a-43d4-a6ab-4340c0ac7785?preset=page",
+          "large": "https://devin.aks.ac.kr/image/ade1f255-693a-43d4-a6ab-4340c0ac7785?preset=orig",
+          "width": 1200,
+          "height": 877,
+          "alt": "댓개비 올이 드러나게 엮은 밝은 갈색 모자. 정수리가 둥글고 차양이 아래로 비스듬히 퍼진다",
+          "focus": "50% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0000945",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[패랭이] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "전립: 털이 보이는 둥근 모자집, 꼭대기 장식과 붉은 끈, 구슬 갓끈",
+          "thumb": "https://devin.aks.ac.kr/image/57552605-0117-4ad2-a7e3-93e0f7d1d8a2?preset=page",
+          "large": "https://devin.aks.ac.kr/image/57552605-0117-4ad2-a7e3-93e0f7d1d8a2?preset=orig",
+          "width": 1200,
+          "height": 987,
+          "alt": "검은 털로 덮인 둥근 모자와 평평한 차양. 붉은 끈 매듭, 누런 장식, 갈색과 붉은색 구슬 끈이 있다",
+          "focus": "50% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0000945",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[전립] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "방갓: 상제의 외출용. 모자와 차양의 구분 없이 깊고, 가장자리가 파였다",
+          "thumb": "https://devin.aks.ac.kr/image/cc80fc97-e84d-4604-81ae-0e6223013fcf?preset=page",
+          "large": "https://devin.aks.ac.kr/image/cc80fc97-e84d-4604-81ae-0e6223013fcf?preset=orig",
+          "width": 1200,
+          "height": 990,
+          "alt": "촘촘히 엮은 갈색의 깊은 종 모양 쓰개. 가장자리가 몇 군데 파여 꽃잎처럼 갈라진다",
+          "focus": "50% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0000945",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[방갓] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "전모: 여성의 외출용. 살 위에 바른 종이에 태극, 나비, 글자를 장식했다",
+          "thumb": "https://devin.aks.ac.kr/image/8defae2f-b25a-4c43-a25a-1259acc0ee3b?preset=page",
+          "large": "https://devin.aks.ac.kr/image/8defae2f-b25a-4c43-a25a-1259acc0ee3b?preset=orig",
+          "width": 1200,
+          "height": 925,
+          "alt": "살을 댄 낮고 넓은 원뿔 모양 종이 쓰개. 꼭대기에 태극무늬, 둘레에 나비 무늬와 한자가 있다",
+          "focus": "50% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0000945",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[전모] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "임진왜란 때, 적은 검은 갓 흑립을 쓴 양반을 만나면 잡아갔지만 패랭이를 쓴 사람은 몹시 가난하다고 여겨 내버려 두었다. 그러자 양반들까지 댓개비로 성기게 엮은 패랭이를 써 한때 크게 유행했다고 옛 기록은 전한다. 천업인은 패랭이를 쓰되 길에서 양반을 만나면 벗고 엎드리는 습속이 있었다. 쓰개 하나가 처지를 말하던 세상에서 갓은 시대마다 모습을 바꿨고, 순조 말에는 차양이 앉은 사람을 다 덮을 만큼 넓어졌다.",
+      "facts": [
+        "갓은 머리를 덮는 모자와 차양인 양태로 이루어진다. 모자와 양태의 구별이 어려운 방갓형(삿갓, 방갓, 전모)과 구별이 뚜렷한 패랭이형(패랭이, 초립, 흑립, 전립, 주립, 백립 등)의 두 계열이 있다.",
+        "좁은 뜻의 갓은 흑립이며 사대부와 서민 모두 널리 썼다. 상투 튼 머리에 망건과 탕건을 쓰고 그 위에 썼고, 외출이나 의례처럼 의관을 갖출 때 사용했다.",
+        "흑립은 재료에 따라 등급이 나뉜다. 진사립은 가는 대오리(죽사)로 엮은 위에 촉사(명주실)를 입히고 칠한 것으로 왕이나 귀인이 쓰던 최상품이다. 말총으로 모자와 양태를 모두 엮은 것은 마미립이다.",
+        "갓모자 높이와 양태 넓이는 계속 변했다. 중종 말기에는 모자가 매우 높고 양태가 아주 좁았고, 광해군 때는 모자가 아주 낮고 양태가 매우 넓었다. 인조 말부터 효종 때까지는 '큰갓', 숙종 때는 한때 '작은갓'이 유행했다.",
+        "영·정조 때 갓은 양태가 비교적 넓었고 순조 말에는 더 넓어졌다. 흥선대원군 집정 이후 사회개혁의 하나로 '큰갓'은 '작은갓'으로 바뀌었다.",
+        "초립은 누런 빛깔의 가는 대를 엮어 만들며, 원래 선비와 서인이 함께 쓰다가 점차 관례를 치른 소년이 흑립을 쓰기 전까지 쓰는 관모가 되었다. 윗면이 평평하고, 아래로 우긋한 흑립과 달리 양태가 위로 약간 올라갔다.",
+        "패랭이는 가늘게 오린 댓개비로 성기게 얽은 것으로 윗면이 둥글다. 천인 계급과 상제가 썼고, 역졸은 검게 칠한 것을, 보부상은 목화송이를 큼직하게 얹은 것을 썼다. 1895년에 패랭이를 금했지만 천인들은 계속 썼다.",
+        "전립은 짐승 털을 다져 만든 전으로, 모자집은 높고 둥글게, 차양은 넓고 평평하게 만든다. 군뢰가 군장할 때 썼고 품등 높은 무관이 구군복에 갖추기도 했다. 높은 무관의 것에는 꼭대기에 직품에 맞는 금·은 장식을 달았고, 하졸의 것은 거친 돼지털로 만들었다.",
+        "방갓은 상제가 외출할 때 쓰는 갓이다. 가늘게 쪼갠 댓개비를 겉으로 하고 왕골 속을 안에 받쳐 삿갓처럼 짠다. 조선시대에는 향리가 썼는데, 임진왜란 뒤 향리도 꺼리면서 상인(喪人)의 쓰개로 남았다.",
+        "전모는 여성의 외출용 쓰개로, 우산처럼 펼친 살에 종이를 바르고 기름에 절여 만든다. 궁중에서는 의녀와 기행나인이 썼고 신윤복의 풍속도로 보아 기녀도 썼다. 백과사전은 사대부가 부녀자가 쓴 예는 찾을 수 없다고 한다.",
+        "백립은 흰 베로 만든 갓으로 상복에 썼고 국상 때도 썼다. 조선 초에는 평상시에도 흔히 썼으나 조선 중엽 흑립이 자리 잡은 뒤로 선비들은 백립을 상을 당했을 때만 썼다."
+      ],
+      "design": [
+        "흑립은 위가 평평한 원통 모자집과 얇고 넓은 원형 양태의 검은 실루엣이 핵심이다. 사진에는 밑동에 가는 붉은 선이 있다.",
+        "윤곽으로 인물을 나눈다. 패랭이는 둥근 정수리와 올이 드러난 짜임, 전립은 둥근 털모자와 끈 장식, 방갓은 깊은 종 모양, 전모는 낮은 원뿔과 무늬다."
+      ],
+      "caution": [
+        "갓의 크기는 시기마다 다르다. 배경 연대를 먼저 정하고 모자 높이와 양태 넓이를 고른다. 사진 속 쓰개의 제작 연대는 확인되지 않았다.",
+        "패랭이 사진은 칠하지 않은 모습이다. 역졸은 검게 칠한 것을, 보부상은 목화송이를 얹은 것을 썼다.",
+        "전모는 여성의 쓰개다. 백과사전은 사대부가 부녀자가 쓴 예를 찾을 수 없다고 한다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 갓",
+          "url": "https://encykorea.aks.ac.kr/Article/E0000945"
+        },
+        {
+          "label": "한국민족문화대백과사전, 패랭이",
+          "url": "https://encykorea.aks.ac.kr/Article/E0059795"
+        },
+        {
+          "label": "한국민족문화대백과사전, 초립",
+          "url": "https://encykorea.aks.ac.kr/Article/E0057001"
+        },
+        {
+          "label": "한국민족문화대백과사전, 전립",
+          "url": "https://encykorea.aks.ac.kr/Article/E0049389"
+        },
+        {
+          "label": "한국민족문화대백과사전, 방갓",
+          "url": "https://encykorea.aks.ac.kr/Article/E0021657"
+        },
+        {
+          "label": "한국민족문화대백과사전, 전모",
+          "url": "https://encykorea.aks.ac.kr/Article/E0049395"
+        },
+        {
+          "label": "한국민족문화대백과사전, 백립",
+          "url": "https://encykorea.aks.ac.kr/Article/E0022105"
+        },
+        {
+          "label": "국가유산진흥원, 갓일 정춘모",
+          "url": "https://www.kh.or.kr/brd/board/696/L/menu/314?bbIdx=109828&brdType=R&searchField=&searchText=&thisPage=1"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
