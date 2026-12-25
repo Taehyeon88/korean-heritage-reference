@@ -6575,6 +6575,145 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "jongmyo-jeongjeon",
+      "title": "종묘 정전",
+      "subtitle": "조선 왕과 왕비의 신주를 모신 19칸의 긴 사당",
+      "category": [
+        "background"
+      ],
+      "topic": [
+        "궁중·의례"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "빨강",
+        "회색"
+      ],
+      "material": [
+        "목재"
+      ],
+      "mood": [
+        "위엄",
+        "단정함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/7745be09-b55c-4bfd-9488-7b189b720eec?preset=page",
+        "large": "https://devin.aks.ac.kr/image/7745be09-b55c-4bfd-9488-7b189b720eec?preset=orig",
+        "width": 1200,
+        "height": 785,
+        "alt": "넓은 박석 마당과 돌 기단 뒤로 붉은 기둥이 줄지어 선 긴 기와 건물이 비스듬히 뻗어 있고, 왼쪽 끝에 앞으로 튀어나온 작은 건물이 있다",
+        "focus": "50% 55%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0052932",
+        "caption": "비스듬히 본 전체: 긴 기와지붕, 같은 간격의 기둥, 넓은 박석 월대, 앞으로 꺾여 나온 끝 건물"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[종묘 정전] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "정면: 지붕선과 기둥 줄이 수평으로 뻗고, 마당 가운데 짙은 돌길이 건물로 향한다",
+          "thumb": "https://devin.aks.ac.kr/image/355ad9d2-f65a-452b-b32f-ad8b6bc64dd2?preset=page",
+          "large": "https://devin.aks.ac.kr/image/355ad9d2-f65a-452b-b32f-ad8b6bc64dd2?preset=orig",
+          "width": 1200,
+          "height": 788,
+          "alt": "위쪽을 어두운 처마가 가리고, 그 아래로 박석 마당 너머 긴 기와 건물이 정면으로 보인다",
+          "focus": "50% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0052932",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[종묘 정전] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "반대쪽에서 본 전체: 맨 끝에서 앞으로 나온 건물과 마당 가장자리의 돌 기단",
+          "thumb": "https://devin.aks.ac.kr/image/64e0e262-754a-4ded-bab8-95ba1e1ceb4b?preset=page",
+          "large": "https://devin.aks.ac.kr/image/64e0e262-754a-4ded-bab8-95ba1e1ceb4b?preset=orig",
+          "width": 1200,
+          "height": 774,
+          "alt": "하늘 아래 긴 회색 기와지붕과 붉은 기둥의 건물, 오른쪽 끝에 붉은 벽과 회색 벽돌의 작은 건물",
+          "focus": "50% 70%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0052932",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[종묘 정전] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "끝부분 가까이: 둥근 붉은 기둥, 기둥 위 받침재, 두 단 돌 기단과 계단",
+          "thumb": "https://devin.aks.ac.kr/image/5a0dd707-e1ec-4001-9835-e3d5dbe695e0?preset=page",
+          "large": "https://devin.aks.ac.kr/image/5a0dd707-e1ec-4001-9835-e3d5dbe695e0?preset=orig",
+          "width": 1200,
+          "height": 925,
+          "alt": "앞쪽에 붉은 둥근 기둥을 세운 기와 건물과 돌계단, 뒤로 긴 본채가 이어지고 아래에는 잔디가 있다",
+          "focus": "60% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0052932",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[종묘 정전] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "임진왜란에 불탄 종묘를 다시 지을 때, 이가응손이라는 목수가 일을 이끌었다. 『광해군일기』에는 종묘와 궁궐을 다시 짓는 데 공이 컸고 이제 늙었으니 벼슬을 올려 주라는 말이 남아 있다. 왕과 왕비의 신주를 모시는 정전은 모실 분이 늘 때마다 옆으로 칸을 이어 갔다. 영조와 헌종 때를 거치며 붉은 기둥이 끝없이 늘어선 19칸의 긴 집이 되었고, 너른 돌마당에는 종묘제례가 전해 온다.",
+      "facts": [
+        "서울 종로구 종묘의 중심 건물이다. 조선 태조 4년(1395)에 창건했고 임진왜란 때 불탔다. 백과사전은 지금 건물을 광해군 원년(1608)에 다시 지었고 몇 차례 보수를 거쳐 19칸이 되었다고 적는다.",
+        "국가유산청 『국가유산사랑』에 실린 김동욱 교수의 글은 칸 수가 처음 7칸, 명종 때 11칸, 영조 때 15칸, 헌종 때 19칸으로 늘었다고 설명한다.",
+        "2023년 4월 수리 중 영조 대 증축 때의 상량문이 11실 종도리 아래에서 발견되었다. 뉴시스는 『종묘개수도감의궤』를 들어 1725년 8월부터 1726년 4월까지 오른쪽으로 4칸을 늘렸다고 전한다.",
+        "기단은 상하 월대로 되어 있고 바닥에 박석을 깔았다. 낮은 초석 위에 원기둥을 세우고 1출목 2익공의 공포를 짰다.",
+        "지붕은 홑처마 맞배지붕이다.",
+        "정전 좌우에 2칸짜리 제기고가 이어지고, 상월대 좌우 끝에는 5칸씩의 동월랑과 서월랑이 직각으로 놓여 전체가 ㄷ자 모양이다.",
+        "신실 한 칸이 기본 단위다. 안쪽 감실에 신주를 모시고 앞에 제사 공간을 두며, 판문 밖에는 퇴칸이 있다.",
+        "종묘는 1995년 세계유산에, 종묘제례와 종묘제례악은 2001년 인류 구전 및 무형유산 걸작에 올랐다.",
+        "2020년부터 큰 수리를 해 기와 7만 장을 새로 만들어 바꾸고, 2025년 4월 20일 다시 공개했다."
+      ],
+      "design": [
+        "긴 지붕 하나가 화면을 가로지르고 같은 간격의 붉은 기둥과 어두운 문이 반복된다. 장식보다 반복으로 위엄을 낸다.",
+        "박석 마당, 옅은 회색 돌 기단, 붉은 벽, 짙은 회색 기와를 수평 띠로 쌓고 양끝은 앞으로 꺾인 건물로 감싼다."
+      ],
+      "caution": [
+        "19칸은 한 번에 지은 것이 아니다. 임진왜란 전 장면에 지금의 19칸 모습을 넣지 않는다.",
+        "종묘의 다른 사당인 영녕전과 섞지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 종묘 정전",
+          "url": "https://encykorea.aks.ac.kr/Article/E0052932"
+        },
+        {
+          "label": "국가유산청 국가유산사랑, 당상관에 오른 목수의 솜씨 국보 종묘 정전의 정교함(김동욱)",
+          "url": "https://www.khs.go.kr/cop/bbs/selectBoardArticle.do?nttId=82054&bbsId=BBSMSTR_1008&mn=NS_01_09_01"
+        },
+        {
+          "label": "뉴시스, 종묘 정전 수리 중 영조 때 증축 기록 상량문 나왔다(2025-04-18)",
+          "url": "https://www.newsis.com/view/NISX20250418_0003144212"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
