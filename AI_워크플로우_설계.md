@@ -90,7 +90,7 @@ AI 역할을 **4개**로 나누고, 일은 **자료 추가**와 **웹 개발** �
     web-developer.md
     web-tester.md
   skills/
-    add-refs/SKILL.md     /add-refs 식문화 5
+    add-refs/SKILL.md     /add-refs 무기 5
     find-images/SKILL.md  /find-images 보자기
     web-task/SKILL.md     /web-task 비교 화면 만들기
     task-commit/SKILL.md  작업을 끝내면 검사하고 커밋·푸시
@@ -115,7 +115,7 @@ work/                     후보와 검증 기록. 저장소에 올리지 않음
 
 1. **시험:** `verifier`만 만들어 지금 있는 8개를 검증한다. 8개 모두 `reviewed: false`인 채 화면에 올라 있어 어차피 확인이 필요하다.
 2. **자료 흐름:** `researcher`, `publish.mjs`, `/add-refs`를 만들고 한 카테고리 4개로 돌려 본다.
-3. **40개 채우기:** 카테고리마다 4개씩 더해 기획안의 시제품 목표를 맞춘다.
+3. **40개 채우기:** 대표 카테고리마다 5개가 되도록 더해 기획안의 시제품 목표를 맞춘다.
 4. **태그 확정:** 팀이 써 보고 정한다. 그 전에는 40개를 넘기지 않는다.
 5. **웹 흐름:** `web-developer`, `web-tester`, `/web-task`를 만들고 비교 화면부터 맡긴다.
 6. **자동화:** API 인증키를 받은 뒤 수집 스크립트와 정기 점검을 붙인다.

@@ -6,8 +6,12 @@ const tags = await readJson(dataUrl("tags.json"));
 const { items } = await readJson(dataUrl("items.json"));
 const ids = new Set(items.map((item) => item.id));
 
-console.log(`게시된 자료 ${items.length}개`);
-for (const { id, label } of tags.categories) console.log(`  ${label}: ${items.filter((item) => item.category === id).length}`);
+console.log(`게시된 자료 ${items.length}개 (대표 카테고리 기준, 괄호는 추가로 넣은 자료)`);
+for (const { id, label } of tags.categories) {
+  const main = items.filter((item) => item.category[0] === id).length;
+  const extra = items.filter((item) => item.category.indexOf(id) > 0).length;
+  console.log(`  ${label}: ${main}${extra ? ` (+${extra})` : ""}`);
+}
 const waiting = items.filter((item) => !item.reviewed);
 console.log(`사람 확인 전 ${waiting.length}개${waiting.length ? `: ${waiting.map((item) => item.title).join(", ")}` : ""}`);
 
