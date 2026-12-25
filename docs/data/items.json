@@ -975,6 +975,190 @@
         }
       ],
       "reviewed": true
+    },
+    {
+      "id": "porcelain-tteoksal",
+      "title": "백자 떡살",
+      "subtitle": "떡에 무늬를 찍는 도장",
+      "category": "food",
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "use": [
+        "소품",
+        "UI"
+      ],
+      "color": [
+        "흰색",
+        "갈색",
+        "초록"
+      ],
+      "material": [
+        "흙·도자",
+        "목재"
+      ],
+      "mood": [
+        "단정함",
+        "소박함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/c6a3abd0-8868-44f6-8755-47dc137eb038?preset=page",
+        "large": "https://devin.aks.ac.kr/image/c6a3abd0-8868-44f6-8755-47dc137eb038?preset=orig",
+        "width": 1200,
+        "height": 911,
+        "alt": "둥근 것과 네모난 것이 섞인 백자 떡살 일곱 점. 꽃, 기하 선, 물고기 무늬가 깊게 새겨져 있다",
+        "focus": "50% 50%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0017202",
+        "caption": "백자 떡살 일곱 점(소장처와 연대는 원문에 없음): 둥근 면과 네모 면, 짧은 굽 손잡이, 깊게 판 무늬"
+      },
+      "license": {
+        "name": "공공누리 자유이용 (제0유형)",
+        "url": "https://www.kogl.or.kr/info/license.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": false,
+        "shareAlike": false,
+        "credit": "백자떡살, 한국문화재사진연구소, 한국민족문화대백과사전"
+      },
+      "gallery": [
+        {
+          "caption": "찍힌 무늬: 나무 떡살(위)과 그것으로 무늬를 낸 녹색 떡(아래). 빗금 띠, 꽃, 물고기",
+          "thumb": "https://gongu.copyright.or.kr/gongu/wrt/cmmn/wrtFileImageView.do?wrtSn=13013898&filePath=L2Rpc2sxL25ld2RhdGEvMjAxNi8yMS9DTFM2LzEzMDEzODk4X0NOVFJfRUJTX0lNQUdFXzIwMTYxMjI2&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10006",
+          "large": "https://gongu.copyright.or.kr/gongu/wrt/cmmn/wrtFileImageView.do?wrtSn=13013898&filePath=L2Rpc2sxL25ld2RhdGEvMjAxNi8yMS9DTFM2LzEzMDEzODk4X0NOVFJfRUJTX0lNQUdFXzIwMTYxMjI2&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10006",
+          "width": 1120,
+          "height": 630,
+          "alt": "갈색 나무 떡살 아래에 같은 빗금과 꽃, 물고기 무늬가 찍힌 긴 녹색 떡",
+          "focus": "55% 50%",
+          "page": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13013898&menuNo=200018",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "EBS_식품_0940, 한국교육방송공사, CC BY 4.0, 공유마당"
+          }
+        },
+        {
+          "caption": "긴 나무 떡살 두 점(관동대학교박물관): 한 면을 칸으로 나눠 서로 다른 무늬를 줄지어 새김",
+          "thumb": "https://devin.aks.ac.kr/image/6c258d3d-4c5d-428a-b0ef-68da007b8b96?preset=page",
+          "large": "https://devin.aks.ac.kr/image/6c258d3d-4c5d-428a-b0ef-68da007b8b96?preset=orig",
+          "width": 1200,
+          "height": 869,
+          "alt": "원형 꽃과 빗금, 세모 무늬를 칸마다 새긴 길고 가는 나무 떡살 두 점",
+          "focus": "50% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0017202",
+          "license": {
+            "name": "공공누리 출처표시 (제1유형)",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "떡살, 한국학중앙연구원, 한국민족문화대백과사전"
+          }
+        },
+        {
+          "caption": "국립민속박물관의 19세기 떡살 두 점: 뚫린 듯 깊은 꽃무늬와 촘촘한 동심원",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/19th_Century_Rice_Cake_Pattern_Molds_in_the_National_Folk_Museum_of_Korea.jpg/500px-19th_Century_Rice_Cake_Pattern_Molds_in_the_National_Folk_Museum_of_Korea.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/19th_Century_Rice_Cake_Pattern_Molds_in_the_National_Folk_Museum_of_Korea.jpg/960px-19th_Century_Rice_Cake_Pattern_Molds_in_the_National_Folk_Museum_of_Korea.jpg",
+          "width": 960,
+          "height": 1280,
+          "alt": "노란 천 위에 놓인 둥근 떡살 두 점. 하나는 꽃잎, 하나는 여러 겹 동심원 무늬",
+          "focus": "50% 55%",
+          "page": "https://commons.wikimedia.org/wiki/File:19th_Century_Rice_Cake_Pattern_Molds_in_the_National_Folk_Museum_of_Korea.jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": true,
+            "credit": "Ethan Doyle White, CC BY-SA 4.0, Wikimedia Commons"
+          }
+        },
+        {
+          "caption": "현대 도안: 19세기 백자 떡살의 둥근 무늬를 흑백 선으로 정리한 것",
+          "thumb": "https://www.culture.go.kr/ptn/images/6c/a4/6ca4a3c9503c444c8c27d7b0ca531176.png",
+          "large": "https://www.culture.go.kr/ptn/images/6c/a4/6ca4a3c9503c444c8c27d7b0ca531176.png",
+          "width": 500,
+          "height": 500,
+          "alt": "가운데 꽃 둘레로 선이 방사형으로 퍼지는 둥근 흑백 도안",
+          "focus": "50% 50%",
+          "page": "https://www.culture.go.kr/tradition/designPatternView.do?did=79411&seq=5388",
+          "license": {
+            "name": "공공누리 출처표시 (제1유형)",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "백자떡살(5388) 문양, 한국문화정보원, 공공누리 출처표시"
+          }
+        },
+        {
+          "caption": "찍는 장면(현대): 긴 녹색 떡가래에 작은 흰 떡살을 손으로 잇달아 누른다",
+          "page": "https://encykorea.aks.ac.kr/Article/E0049826"
+        }
+      ],
+      "summary": "떡살은 절편 표면에 무늬를 찍는 도장 모양의 도구로, 고려시대부터 썼다고 알려져 있다. 떡에 참기름을 바르고 누른다는 설명과 누른 뒤에 바른다는 설명이 함께 있다. 단오에는 수레무늬, 잔치에는 꽃무늬, 사돈이나 친지에게 보내는 떡에는 길상무늬를 골라 찍었다.",
+      "facts": [
+        "떡살은 주로 나무로 만들지만 사기나 자기로도 만든다. 둥근 것은 대체로 사기나 자기이고, 직사각형은 대체로 나무다.",
+        "자기 떡살은 대개 5~11cm 크기의 둥근 도장 모양이며, 손잡이를 잡고 눌러 찍는다.",
+        "누르는 면에는 오목새김(음각)이나 돋을새김(양각)으로 무늬를 새겼다.",
+        "단오의 수리취절편에는 수레바퀴 무늬를 찍었고, 차륜병이라는 이름이 여기서 나왔다.",
+        "문화포털은 19세기 백자 떡살 한 점의 무늬를 동심원 안의 열두 장 꽃 한 송이와, 둘레를 어긋나게 도는 빗금과 직선으로 설명한다."
+      ],
+      "design": [
+        "백자 떡살은 둥글거나 네모난 납작한 판 아래에 원뿔이나 원통 모양의 짧은 굽 손잡이가 붙은 형태다. 우윳빛 유약에 누런 갈색이 번진 것도 있다.",
+        "겹친 네모, 빗금, 여러 장의 꽃, 꺾인 선, 물고기로 면을 빽빽하게 채운 것이 많고, 꽃 한 송이 둘레를 비워 둔 것도 있다. 선이 깊어 옆빛을 받으면 골마다 그림자가 진다.",
+        "긴 나무 떡살은 한 면을 칸으로 나눠 원 안의 꽃, 빗금, 세모를 번갈아 놓는다. 가로로 긴 테두리 장식에 그대로 옮길 수 있다.",
+        "녹색 떡에는 새김의 요철이 뒤바뀌어 꽃잎이 볼록하게 솟고, 윤기 있는 이랑으로 무늬가 읽힌다."
+      ],
+      "caution": [
+        "떡의 무늬를 색으로 칠한 그림처럼 그리지 않는다. 눌려서 생긴 요철과 그림자로 표현한다.",
+        "만드는 순서는 자료마다 다르다. 백과사전의 떡살 항목은 썬 떡에 참기름을 바르고 찍는다고 하고, 수리취떡 항목은 밀어 편 떡에 찍은 뒤 참기름을 바른다고 한다. 장면 사진은 긴 떡가래에 잇달아 찍는다. 한 가지로 단정하지 않는다.",
+        "찍는 장면 사진은 현대 모습이다. 앞치마, 도마, 포장은 옛 부엌 그림에 옮기지 않는다.",
+        "흑백 도안은 불규칙한 선을 단순하게 정리한 현대 그림이다. 실제 새김과 같다고 보지 않는다. 문화포털은 가운데를 꽃무늬로 설명하므로 수레무늬라고 부르지 않는다.",
+        "시대 '조선 후기'는 문화포털이 19세기로 적은 백자 떡살에 근거한다. 대표 사진의 일곱 점은 연대가 적혀 있지 않으므로 19세기 고증 자료로 단정하지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 떡살",
+          "url": "https://encykorea.aks.ac.kr/Article/E0017202"
+        },
+        {
+          "label": "한국민족문화대백과사전, 절편",
+          "url": "https://encykorea.aks.ac.kr/Article/E0049826"
+        },
+        {
+          "label": "한국민족문화대백과사전, 수리취떡",
+          "url": "https://encykorea.aks.ac.kr/Article/E0031354"
+        },
+        {
+          "label": "공유마당, 떡살",
+          "url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=11993367&menuNo=200018"
+        },
+        {
+          "label": "문화포털 전통문양, 백자떡살(79411) 원천유물",
+          "url": "https://www.culture.go.kr/portal/cltKnw/usePtt/viewOrigin.do?menuNo=200059&did=79411"
+        },
+        {
+          "label": "문화포털 전통문양, 백자떡살(5388)",
+          "url": "https://www.culture.go.kr/tradition/designPatternView.do?did=79411&seq=5388"
+        },
+        {
+          "label": "공유마당, EBS_식품_0940",
+          "url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13013898&menuNo=200018"
+        },
+        {
+          "label": "위키미디어 공용, 국립민속박물관의 19세기 떡살 사진",
+          "url": "https://commons.wikimedia.org/wiki/File:19th_Century_Rice_Cake_Pattern_Molds_in_the_National_Folk_Museum_of_Korea.jpg"
+        }
+      ],
+      "reviewed": true
     }
   ]
 }
