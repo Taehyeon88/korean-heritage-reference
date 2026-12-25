@@ -31,10 +31,13 @@ export function checkItem(item, tags) {
   return errors;
 }
 
-/** 후보 파일은 항목 형식에 근거(evidence)를 더한 것이다. */
+/** 후보 파일은 항목 형식에 근거(evidence)를 더한 것이다. 게시된 자료를 고치는 후보에는 update: true를 둔다. */
 export function checkCandidate(candidate, tags, publishedIds) {
   const errors = checkItem(candidate, tags);
-  if (publishedIds.has(candidate.id)) errors.push("이미 게시된 id입니다");
+  const published = publishedIds.has(candidate.id);
+  if (![undefined, true, false].includes(candidate.update)) errors.push("update는 true 또는 false여야 합니다");
+  if (published && !candidate.update) errors.push("이미 게시된 id입니다. 고치는 후보이면 update를 true로 두세요");
+  if (!published && candidate.update) errors.push("고칠 자료가 게시되어 있지 않습니다");
   if (candidate.reviewed !== false) errors.push("후보의 reviewed는 false여야 합니다");
   const sources = new Set((candidate.sources ?? []).map((s) => s.url));
   const evidence = Array.isArray(candidate.evidence) ? candidate.evidence : [];
