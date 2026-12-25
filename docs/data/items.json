@@ -3250,6 +3250,155 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "kkachi-horangi",
+      "title": "까치호랑이",
+      "subtitle": "큰 눈의 호랑이와 소나무 위의 까치",
+      "category": [
+        "character",
+        "pattern"
+      ],
+      "topic": [
+        "설화·신앙",
+        "공예·예술"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "파랑",
+        "초록",
+        "갈색"
+      ],
+      "material": [
+        "종이"
+      ],
+      "mood": [
+        "해학"
+      ],
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image//PS01001001/duk000/2019/0925171010266/700/duk002506-000-90000.jpg",
+        "large": "https://www.museum.go.kr/relic_image//PS01001001/duk000/2019/0925171010266/700/duk002506-000-90000.jpg",
+        "width": 506,
+        "height": 700,
+        "alt": "청록색 바탕에 노란 눈의 호랑이가 앉아 고개를 돌리고 이를 드러낸다. 오른쪽에는 휘어진 소나무가 있고 위쪽 줄기에서 까치 한 마리가 부리를 벌리고 아래를 본다",
+        "focus": "40% 50%",
+        "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8449",
+        "caption": "덕수2506 전체: 왼쪽 아래의 큰 호랑이와 오른쪽 위의 작은 까치, 그 사이의 빈 바탕"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "까치호랑이(덕수2506), 국립중앙박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "다른 그림(호랑이와 까치, 동원2613): 몸을 활처럼 굽힌 호랑이, 높이 뻗은 꼬리, 까치 두 마리",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/don000/2019/0925153847014/700/don002613-000-90000.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/don000/2019/0925153847014/700/don002613-000-90000.jpg",
+          "width": 343,
+          "height": 700,
+          "alt": "연한 하늘색 족자 안에 머리를 낮춘 줄무늬 호랑이가 있고 위의 소나무 가지에 까치 두 마리가 앉아 있다",
+          "focus": "50% 55%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8450",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "호랑이와 까치(동원2613), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "다른 그림(까치와 호랑이, 건희4066): 먹빛 위주의 옅은 색, 위로 말린 긴 꼬리, 왼쪽 위의 까치",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/lkh000/2023/0106160655748/700/lkh004066-000-80000.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/lkh000/2023/0106160655748/700/lkh004066-000-80000.jpg",
+          "width": 386,
+          "height": 700,
+          "alt": "남색 족자 안에 꼬리를 치켜든 호랑이가 고개를 숙이고 있고 왼쪽 위에 까치 한 마리가 있다",
+          "focus": "50% 45%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=36552744",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "까치와 호랑이(건희4066), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "한국민족문화대백과사전의 또 다른 까치호랑이: 노란 줄무늬와 가는 털 선, 초록 솔잎",
+          "thumb": "https://devin.aks.ac.kr/image/51d98509-c051-4893-a670-cf43292a9f27?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/51d98509-c051-4893-a670-cf43292a9f27?preset=orig",
+          "width": 825,
+          "height": 1200,
+          "alt": "노란 호랑이가 소나무 아래 앉아 정면을 보고, 오른쪽 위 가지에서 까치가 고개를 숙여 부리를 벌린다. 아래에 백과사전 표시가 박혀 있다",
+          "focus": "45% 35%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0048152",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[까치호랑이] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "정월 초하루에 용과 호랑이 그림을 대문에 붙이던 풍속에서 호랑이는 삼재를 쫓는다고 했다. 까치는 좋은 소식을 가져다주는 새로 여겼다. 백과사전 집필자 정병모는 19세기 민화에서 호랑이가 바보스럽게, 까치가 당당하게 그려지며 신분 갈등을 빗댄 풍자가 되었다고 풀이한다. 국립중앙박물관의 조선 그림 「까치호랑이」에서는 호랑이가 이를 드러내고 앉아 있고, 소나무 줄기의 까치가 부리를 벌린 채 아래를 본다.",
+      "facts": [
+        "국립중앙박물관 '까치호랑이'(덕수2506)는 조선 시대로 분류된 종이 그림이며 세로 115.1cm, 가로 83cm다. 박물관 페이지에는 설명글이 없다.",
+        "까치호랑이는 중국 원·명나라의 유호도·자모호도 같은 호랑이 그림에서 비롯되었다고 한다. 전해진 때를 백과사전은 임진왜란 무렵, 민속대백과사전은 임진왜란 전후로 적는다.",
+        "백과사전은 원래 호랑이는 액막이, 까치는 좋은 소식을 가져다주는 길상의 상징이라고 설명한다.",
+        "정월 초하루에 대문에 붙인 용호문배도에서 호랑이는 삼재를 쫓고(호축삼재), 용은 오복을 가져온다(용수오복)고 했다.",
+        "민화 까치호랑이는 구름과 용 그림(운룡도)과 짝지어 그려지는 경우가 많고, 백과사전은 이런 구성이 문배도 형식에서 비롯되었다고 본다.",
+        "19세기 민화의 풍자에서 호랑이는 백과사전에서 탐관오리처럼 힘 있는 사람, 민속대백과사전에서 양반이나 권력을 가진 관리를 뜻하고, 까치는 민초 또는 서민을 대표한다고 풀이된다. 두 글의 집필자는 정병모다.",
+        "민속대백과사전에 따르면 17세기 명나라풍 호랑이 그림에는 까치가 없는 경우가 더 많았고, 19세기 민화에서 까치호랑이가 따로 구분할 만큼 크게 유행했다.",
+        "민속대백과사전은 중국에서 표범(豹)과 까치 그림이 표와 보(報)의 발음이 비슷해 새 소식을 전하는 길상의 그림으로 사랑받았다고 설명한다.",
+        "민속대백과사전은 황해도 무속화의 까치호랑이는 구성이 민화와 같지만 서낭신을 그린 종교화이며, 거기서 호랑이는 서낭신을, 까치는 신의 메신저를 뜻한다고 설명한다."
+      ],
+      "design": [
+        "노란 눈에 세로 동공, 붉은 입과 흰 송곳니만 선명해 어두운 청록 바탕에서 얼굴이 먼저 읽힌다. 가는 선을 겹쳐 털 결을 냈다.",
+        "오른쪽에서 휘어 오르는 소나무가 화면을 감싸고, 가운데를 비워 큰 호랑이와 작은 까치를 대각선으로 마주 놓았다."
+      ],
+      "caution": [
+        "풍속과 풍자 해석은 까치호랑이 일반의 설명이다. 박물관은 이 그림의 뜻, 작가, 제작 해를 설명하지 않는다.",
+        "박물관의 두 사진은 바탕색이 짙은 파랑과 청록으로 다르다. 색을 그대로 원화 색으로 단정하지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "국립중앙박물관, 까치호랑이(덕수2506)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8449"
+        },
+        {
+          "label": "국립중앙박물관, 호랑이와 까치(동원2613)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8450"
+        },
+        {
+          "label": "국립중앙박물관, 까치와 호랑이(건희4066)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=36552744"
+        },
+        {
+          "label": "한국민족문화대백과사전, 작호도",
+          "url": "https://encykorea.aks.ac.kr/Article/E0048152"
+        },
+        {
+          "label": "한국민속대백과사전, 까치호랑이",
+          "url": "https://folkency.nfm.go.kr/topic/detail/6565"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
