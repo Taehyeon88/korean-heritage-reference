@@ -1577,6 +1577,140 @@
         }
       ],
       "reviewed": true
+    },
+    {
+      "id": "yi-sunsin-long-swords",
+      "title": "이순신 장검",
+      "subtitle": "1594년에 만든 한 쌍의 긴 칼",
+      "category": "artifact",
+      "era": [
+        "조선 전기",
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "use": [
+        "캐릭터",
+        "소품",
+        "스토리"
+      ],
+      "color": [
+        "검정",
+        "갈색",
+        "회색"
+      ],
+      "material": [
+        "금속",
+        "목재"
+      ],
+      "mood": [
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/5579273c-b151-466e-b565-06d22e451d12?preset=page",
+        "large": "https://devin.aks.ac.kr/image/5579273c-b151-466e-b565-06d22e451d12?preset=orig",
+        "width": 687,
+        "height": 1200,
+        "alt": "전시장에 세워 놓은 휘어진 긴 칼 두 자루와 양옆의 검은 칼집 두 개, 아래에 설명판",
+        "focus": "50% 40%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0046284",
+        "caption": "두 자루의 긴 비례와 휜 정도(예전 전시 사진. 왼쪽 칼의 자루 끝과 칼집 아래쪽은 잘림. 칼날 홈의 붉은 칠은 근래의 것으로 판단되어 뒤에 제거됨)"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "http://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[이순신 유물 일괄 중 장검] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "국가유산청 사진: 칼과 칼집을 나란히 눕힌 모습. X자로 감은 자루, 칼날의 물결무늬, 은장식, 칼집의 가죽끈",
+          "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=11&ccbaAsno=0003410000000&ccbaCtcd=34"
+        },
+        {
+          "caption": "부위 이름을 적은 선 그림과 칼날 시구 풀이(함께 실린 사진의 붉은 칼날 홈은 제거 전 모습)",
+          "page": "https://kh.or.kr/brd/board/741/L/menu/740?brdType=R&thisPage=1&bbIdx=101082&searchField=&searchText="
+        },
+        {
+          "caption": "칼이 아니라 같은 유물 일괄의 요대: 검은 띠에 금빛 테를 두른 조각 장식판",
+          "thumb": "https://devin.aks.ac.kr/image/a12843c6-d9d8-4ea1-86e6-d3e591928f34?preset=page",
+          "large": "https://devin.aks.ac.kr/image/a12843c6-d9d8-4ea1-86e6-d3e591928f34?preset=orig",
+          "width": 1200,
+          "height": 666,
+          "alt": "네모, 둥근 모양의 조각 장식판을 금빛 테로 두른 검은 고리 모양 허리띠",
+          "focus": "50% 60%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0046284",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[이순신 유물 일괄 중 요대] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "'석 자 칼로 하늘에 맹세하니 산과 강이 떨고.' 이순신의 장검에 새긴 시구다. 다른 한 자루에는 '한번 휘둘러 쓸어버리니 피가 강산을 물들인다'가 이어진다. 만든 이는 태귀련과 이무생이다. 1955년에 채록한 후손의 증언에 따르면, 두 사람은 왜구에게 끌려가 칼 만드는 법을 배웠고, 전쟁 때 왜군의 길잡이로 돌아왔다가 붙잡혔다고 전해진다. 죽을 처지에서 이순신의 명으로 만들어 바친 것이 길이 2m에 가까운 이 두 자루였다고 한다.",
+      "facts": [
+        "두 자루가 한 쌍이며 각각 칼집이 있다. 길이는 주간경향이 196.8cm와 197.2cm(칼날 137.3cm와 137.8cm)로, 한국민족문화대백과사전이 197.5cm로 적는다.",
+        "주간경향에 따르면 칼만의 무게는 4.32kg과 4.20kg이다.",
+        "슴베(자루 속에 박히는 부분)에 1594년 4월 태귀련과 이무생이 만들었다는 명문이 새겨져 있다.",
+        "칼날의 시구는 이순신이 지은 것으로, 1795년에 간행한 『이충무공전서』의 기록과 일치한다.",
+        "『난중일기』 1595년 7월 21일에는 태구련과 언복이 만든 환도를 충청 수사와 두 조방장에게 나누어 주었다는 기록이 있다. 태구련은 태귀련으로도 적는다.",
+        "조선의 환도 형식에 목정혈(자루 고정 못 구멍), X자로 감은 가죽끈, 칼날의 휨과 홈 같은 일본 도검 제작 기법이 더해졌다.",
+        "칼집은 나무에 어피를 씌우고 검게 옻칠했다.",
+        "칼날에서 실전에 쓴 흔적이 보이지 않는다는 전문가 견해가 있고, 현충사관리소 필자도 실제로 쓴 칼은 아니라고 본다.",
+        "2011년 보존처리 때 칼날 홈의 칠을 분석해 합성수지도료로 추정했다. 2015년 논문에 따르면 이 도료는 아세톤으로 제거했고, 그 과정에서 전통 안료는 확인되지 않았다. 현충사관리소 필자는 원래 붉은 옻칠이 바래 다시 칠한 것이 아닌가 추측했다.",
+        "1963년 보물로 지정된 '이순신 유물 일괄'에 들어 있다가 2023년 8월 24일 '이순신 장검'으로 국보가 되었다. 아산 현충사관리소가 관리한다."
+      ],
+      "design": [
+        "약 197cm 가운데 칼날이 137cm가량이다. 긴 자루와 완만하게 휜 외날의 비례를 살린다.",
+        "자루는 검은 가죽끈을 X자로 감아 붉은 갈색 마름모가 줄지어 보인다. 국가유산청 사진에서는 코등이 쪽 몇 칸이 회녹색이다.",
+        "검은 칼집 끝에 은장식을 물리고, 두 고리에 가죽끈을 매어 늘어뜨린다."
+      ],
+      "caution": [
+        "대표 사진의 붉은 칼날 홈은 근래의 칠로 판단되어 제거했으니 그리지 않는다. 자루의 붉은 칠과 검은 칠에서는 근래의 수리가 확인되었다. 제작 당시의 붉은 안료는 석간주로 추정한다.",
+        "실전 흔적이 없는 긴 칼이다. 이 칼로 싸우는 동작은 창작으로 다룬다.",
+        "일본 도검 기법이 섞였지만 조선 칼이다. 일본도 모양으로 바꿔 그리지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 이순신 유물 일괄",
+          "url": "https://encykorea.aks.ac.kr/Article/E0046284"
+        },
+        {
+          "label": "국가유산청, 국보 이순신 장검 설명(공개 API)",
+          "url": "https://www.khs.go.kr/cha/SearchKindOpenapiDt.do?ccbaKdcd=11&ccbaAsno=0003410000000&ccbaCtcd=34"
+        },
+        {
+          "label": "국가유산포털, 이순신 장검",
+          "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=11&ccbaAsno=0003410000000&ccbaCtcd=34"
+        },
+        {
+          "label": "국가유산진흥원 국유정담, 겨레를 살린 칼 충무공 장검 (2014-04, 김대현)",
+          "url": "https://kh.or.kr/brd/board/741/L/menu/740?brdType=R&thisPage=1&bbIdx=101082&searchField=&searchText="
+        },
+        {
+          "label": "주간경향, 이순신 장군 '큰 칼'은 국보 장검? 쌍룡검? (2023-09-15)",
+          "url": "https://weekly.khan.co.kr/article/202309151058321"
+        },
+        {
+          "label": "한국민족문화대백과사전, 태구련",
+          "url": "https://encykorea.aks.ac.kr/Article/E0058887"
+        },
+        {
+          "label": "보물 제326호 이충무공유물의 과학적 보존 (2011)",
+          "url": "https://koreascience.kr/article/JAKO201165251815617.page?lang=ko"
+        },
+        {
+          "label": "보물 제326호 이순신 장검 혈조 내 안료의 규명 및 제거 (2015)",
+          "url": "https://koreascience.kr/article/JAKO201502151148277.page?lang=ko"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
