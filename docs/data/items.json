@@ -5952,6 +5952,183 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "chaekgado-screen",
+      "title": "책가도 병풍",
+      "subtitle": "책갑 더미와 그릇, 문방구를 담은 8폭 병풍 (국립중앙박물관 구3234)",
+      "category": [
+        "pattern",
+        "prop"
+      ],
+      "topic": [
+        "공예·예술"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "갈색",
+        "빨강",
+        "회색"
+      ],
+      "material": [
+        "종이"
+      ],
+      "mood": [
+        "단정함"
+      ],
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image/PS01001001/koo000/2019/0926143259848/700/koo003234-000-80004.jpg",
+        "large": "https://www.museum.go.kr/relic_image/PS01001001/koo000/2019/0926143259848/koo003234-000-80004.jpg",
+        "width": 1154,
+        "height": 3000,
+        "alt": "황갈색 바탕의 세로로 긴 화면. 위에서부터 책과 책갑 더미, 붓을 꽂은 대나무 모양 통, 용무늬 병, 물고기 두 마리가 든 둥근 어항, 벼루, 묶은 두루마리와 책 더미가 놓여 있다",
+        "focus": "50% 60%",
+        "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=28690",
+        "caption": "한 폭(사진 4): 붓통, 받침에 올린 병, 비치는 어항 속 물고기"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[책가도 병풍(구3234)] 국립중앙박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "사진 1: 알뿌리에서 핀 흰 꽃, 묶은 두루마리, 호리병, 금 간 무늬의 병",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/koo000/2019/0926143253217/700/koo003234-000-80001.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/koo000/2019/0926143253217/koo003234-000-80001.jpg",
+          "width": 1154,
+          "height": 3000,
+          "alt": "받침 있는 그릇에 핀 흰 꽃, 두루마리 세 개, 점무늬 호리병, 붉은 선이 있는 책갑 더미, 갈라진 금 무늬의 긴 병",
+          "focus": "50% 25%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=28690",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[책가도 병풍(구3234)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "사진 2: 다리가 긴 그릇, 붓을 꽂은 통, 벼루 등 작은 기물의 배치",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/koo000/2019/0926143255496/700/koo003234-000-80002.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/koo000/2019/0926143255496/koo003234-000-80002.jpg",
+          "width": 1168,
+          "height": 3000,
+          "alt": "덩굴무늬 주전자, 책갑 더미, 꽃봉오리 모양 꼭지의 붉은 뚜껑이 있는 세 다리 그릇, 작은 병, 붓 여러 자루가 꽂힌 통, 둥근 통, 벼루",
+          "focus": "50% 65%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=28690",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[책가도 병풍(구3234)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "사진 6: 벌어진 책갑과 펼친 책, 소용돌이무늬 그릇",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/koo000/2019/0926143304629/700/koo003234-000-80006.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/koo000/2019/0926143304629/koo003234-000-80006.jpg",
+          "width": 1158,
+          "height": 3000,
+          "alt": "쌓인 책갑, 붓통, 소용돌이무늬 그릇, 윗면이 꺾여 안의 책이 보이는 책갑, 맨 아래에 펼쳐 놓은 책",
+          "focus": "50% 75%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=28690",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[책가도 병풍(구3234)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "사진 7: 병에 꽂은 붉은 산호와 공작 깃털, 꽃가지 무늬 주전자",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/koo000/2019/0926143306765/700/koo003234-000-80007.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/koo000/2019/0926143306765/koo003234-000-80007.jpg",
+          "width": 1159,
+          "height": 3000,
+          "alt": "책과 책갑 더미 사이에 손잡이 달린 긴 병, 꽃가지 무늬 주전자, 산호와 공작 깃털을 꽂은 병이 있다",
+          "focus": "50% 45%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=28690",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[책가도 병풍(구3234)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "사진 8: 끈을 맨 구불구불한 물건, 그릇에 세운 울퉁불퉁한 돌",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/koo000/2019/0926143309139/700/koo003234-000-80008.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/koo000/2019/0926143309139/koo003234-000-80008.jpg",
+          "width": 1159,
+          "height": 3000,
+          "alt": "금 간 무늬의 병과 두루마리, 책갑 더미, 붉은 끈을 맨 구불구불한 물건, 세 발 그릇, 그릇에 담아 받침에 올린 돌",
+          "focus": "50% 70%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=28690",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[책가도 병풍(구3234)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "1788년 정조는 책거리를 그리지 않았다는 이유로 화원 신한평과 이종현을 멀리 귀양 보냈다고 전한다. 임금이 \"이것은 책이 아니라 그림이다\"라고 말했다는 이야기도 남아 있다. 책과 문방구, 도자기를 그리는 책가도는 궁중을 넘어 서민의 그림으로까지 퍼졌다. 국립중앙박물관의 이 여덟 폭에는 책장 없이 책갑 더미와 꽃, 병, 붓꽂이, 물고기 어항이 허공에 뜬 듯 놓여 있다. 누가 그렸는지는 알려져 있지 않다.",
+      "facts": [
+        "국립중앙박물관의 책가도 병풍(소장품번호 구3234)은 조선의 종이 그림 8폭 병풍이며 작가는 미상이다. 박물관은 크기를 세로 135.4cm, 가로 52.5cm로 적는다.",
+        "책가도는 책장 안에 책과 도자기, 문방구, 향로, 청동기 등이 놓인 모습을 그린 그림이다. 백과사전은 정조의 구상에 따라 화원이 그린 것이 시초일 것으로 추정한다.",
+        "한국민속대백과사전에 따르면 1788년 9월 18일 신한평과 이종현이 책거리를 그리지 않아 귀양을 갔고, 그날 장한종 등이 자비대령 화원에 임명되었다.",
+        "한국민속대백과사전은 정조의 \"이것은 책이 아니라 그림이다\"라는 말을 근거로, 어좌 뒤에 둔 책가도는 책 위주였을 것으로 추정한다.",
+        "백과사전은 김홍도가 이 기법에 뛰어났다고 하나 그의 책가도는 전하지 않는다고 적는다. 경기도박물관의 장한종 「책가도병풍」은 휘장을 친 책장을 선투시도법과 음영법으로 입체감 있게 그렸다.",
+        "책거리는 책장이 있는 것과 없는 것을 모두 가리켜 책가도보다 넓은 말이다. 백과사전은 19세기에 책장 없는 책거리가 더 성행했다고 적는다.",
+        "이 병풍의 사진 8장에는 책장이 보이지 않고, 책과 책갑, 두루마리, 병과 그릇, 붓과 벼루, 꽃, 산호와 공작 깃털, 물고기 어항, 돌이 빈 바탕 위에 나뉘어 놓여 있다."
+      ],
+      "design": [
+        "책갑은 앞면을 반듯한 네모로 두고 옆면과 윗면을 비스듬히 붙인다. 같은 방향의 상자를 조금씩 어긋나게 쌓아 평평한 바탕에서도 부피를 살린다.",
+        "황갈색 바탕에 먹선과 옅은 칠을 하고, 빨강은 뚜껑·산호·책갑의 띠에 조금만 쓴다.",
+        "금 간 무늬 도자기와 비치는 어항을 섞어 직선의 책 더미에 변화를 준다."
+      ],
+      "caution": [
+        "이 병풍에는 책장 선반이 없다. 칸막이 있는 책가도를 그릴 때는 다른 작품을 참고한다.",
+        "작가와 제작 연대, 주문자는 확인되지 않는다. 정조의 일화를 이 병풍의 내력처럼 쓰지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "국립중앙박물관, 책가도 병풍(구3234)",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=28690"
+        },
+        {
+          "label": "한국민족문화대백과사전, 책가도",
+          "url": "https://encykorea.aks.ac.kr/Article/E0055679"
+        },
+        {
+          "label": "한국민속대백과사전, 책거리",
+          "url": "https://folkency.nfm.go.kr/topic/detail/6591"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
