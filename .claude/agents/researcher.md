@@ -26,7 +26,7 @@ model: sonnet
 
 `.claude/rules/data.md`를 따른다. 여기에 조사할 때 지킬 것을 더한다.
 
-- 이미지 주소를 WebFetch로 열면 파일이 저장되고, 그 위치를 Read로 열면 볼 수 있다. `width`와 `height`는 `large` 이미지를 재서 적고 어림하지 않는다.
+- 이미지 주소를 WebFetch로 열면 파일이 저장되고, 그 위치를 Read로 열면 볼 수 있다. `width`와 `height`는 `large` 이미지를 재서 적고 어림하지 않는다. `gallery`의 이미지도 모두 같다.
 - 맞는 태그가 없으면 `tagSuggestions`에 제안만 적는다.
 
 ## 후보 파일
@@ -44,7 +44,22 @@ model: sonnet
 }
 ```
 
-`summary`와 모든 `facts`에 근거가 하나 이상 있어야 한다.
+`summary`와 모든 `facts`에 근거가 하나 이상 있어야 한다. `caution`과 `design`에 사실을 넣었으면 그 근거도 적는다.
+
+추가 이미지는 `gallery` 배열에 넣는다. 이용 조건을 확인한 이미지는 모든 값을 적고, 모르는 이미지는 `caption`과 `page`만 적는다. `focus`는 작은 이미지에서 가운데에 둘 위치다. 대표 이미지에는 `image.caption`을 더한다.
+
+```json
+{
+  "gallery": [
+    {
+      "caption": "무엇을 봐야 하는지 한 줄", "thumb": "500px 주소", "large": "960px 주소",
+      "width": 960, "height": 640, "alt": "보이는 것", "focus": "50% 50%", "page": "이용 조건이 적힌 주소",
+      "license": { "name": "", "url": "", "commercial": true, "modify": true, "attribution": true, "shareAlike": false, "credit": "" }
+    },
+    { "caption": "이용 조건을 모르는 이미지", "page": "원문 주소" }
+  ]
+}
+```
 
 ## 게시된 자료를 고칠 때
 
