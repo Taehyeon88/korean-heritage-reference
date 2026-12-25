@@ -20,9 +20,9 @@ Claude Code에서는 `/add-refs 식문화 5`처럼 요청하면 조사, 검증, 
 
 | 항목 | 쓰는 법 |
 |---|---|
-| `summary` | 역사 설명. 200자까지 |
+| `summary` | 이야기로 쓴 설명. 300자까지. 지어낸 장면은 "상상한 장면:"으로 시작 |
 | `facts` | `sources`에 적은 원문에서 확인한 사실만 |
-| `design`, `caution` | AI 의견. 화면에서 사실과 따로 표시됨 |
+| `design`, `caution` | AI 의견. 각각 모두 합쳐 200자까지. 화면에서 사실과 따로 표시됨 |
 | `license.commercial`, `license.modify` | `true`, `false`, 모르면 `null`. 이용 등급은 이 값에서 계산됨 |
 | `image` | 이용 조건을 모르면 `null`. 화면에는 원문 링크만 나옴 |
 | `image.caption` | 이미지에서 무엇을 봐야 하는지 한 줄. 없어도 됨 |

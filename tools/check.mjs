@@ -24,7 +24,7 @@ export function checkItem(item, tags) {
   if (!/^[a-z0-9-]+$/.test(item.id ?? "")) fail("id는 영문 소문자, 숫자, 하이픈만 씁니다");
   if (!tags.categories.some((c) => c.id === item.category)) fail(`없는 카테고리: ${item.category}`);
   for (const key of ["title", "summary", "tradition"]) if (!item[key]) fail(`${key}가 비어 있습니다`);
-  if ([...String(item.summary ?? "")].length > 200) fail("summary는 200자를 넘을 수 없습니다");
+  if ([...String(item.summary ?? "")].length > 300) fail("summary는 300자를 넘을 수 없습니다");
   // 화면이 배열로 읽는 값. 빠지면 사이트 전체가 열리지 않는다.
   for (const key of ["era", "facts", "design", "caution"]) if (!Array.isArray(item[key])) fail(`${key}는 배열이어야 합니다`);
   for (const facet of tags.facets) {
@@ -56,6 +56,9 @@ export function checkCandidate(candidate, tags, publishedIds) {
   if (![undefined, true, false].includes(candidate.update)) errors.push("update는 true 또는 false여야 합니다");
   if (published && !candidate.update) errors.push("이미 게시된 id입니다. 고치는 후보이면 update를 true로 두세요");
   if (!published && candidate.update) errors.push("고칠 자료가 게시되어 있지 않습니다");
+  // 먼저 게시된 자료에는 더 긴 글이 있어 후보에서만 검사한다.
+  for (const key of ["design", "caution"])
+    if ([...[candidate[key] ?? []].flat().join("")].length > 200) errors.push(`${key}: 모두 합쳐 200자를 넘을 수 없습니다`);
   if (candidate.reviewed !== false) errors.push("후보의 reviewed는 false여야 합니다");
   const sources = new Set((candidate.sources ?? []).map((s) => s.url));
   const evidence = Array.isArray(candidate.evidence) ? candidate.evidence : [];
