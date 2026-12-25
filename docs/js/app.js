@@ -450,6 +450,12 @@ function bindEvents() {
     changed();
   });
 
+  addEventListener("scroll", () => { $("to-top").hidden = scrollY < innerHeight / 2; }, { passive: true });
+  $("to-top").addEventListener("click", () => {
+    $("main").focus({ preventScroll: true }); // 버튼이 곧 숨으므로 초점을 먼저 옮긴다.
+    scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  });
+
   $("zoom-close").addEventListener("click", () => $("zoom").close());
 
   // 좁은 화면에서는 같은 필터를 대화 상자로 옮겨 보여 준다.

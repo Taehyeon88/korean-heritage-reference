@@ -163,6 +163,10 @@ dt { color: var(--muted); }
 .rights .badge { display: block; }
 .rights .credit { font-size: 15px; }
 
+/* 맨 위로 */
+.to-top { position: fixed; right: var(--margin); bottom: 24px; z-index: 4; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 2px solid #fff; border-radius: 50%; background: var(--green); color: #fff; }
+.site-footer p { padding-right: 64px; } /* 버튼에 글이 가리지 않게 비운다. */
+
 /* 확대 보기 */
 .zoom { width: 100%; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: var(--margin); border: 0; color: inherit; background: var(--surface); text-align: center; }
 .zoom[open] { display: flex; flex-direction: column; gap: 8px; }
