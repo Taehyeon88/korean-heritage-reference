@@ -8179,6 +8179,156 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "temple-flower-lattice",
+      "title": "사찰 꽃살문",
+      "subtitle": "문살 위에 꽃을 새겨 법당 앞을 장식한 나무 창호",
+      "category": [
+        "pattern"
+      ],
+      "topic": [
+        "설화·신앙",
+        "공예·예술"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "갈색",
+        "빨강",
+        "흰색"
+      ],
+      "material": [
+        "목재"
+      ],
+      "mood": [
+        "화려함",
+        "단정함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/d4440f20-bdf3-414b-b0f5-38ee7c27341b?preset=page",
+        "large": "https://devin.aks.ac.kr/image/d4440f20-bdf3-414b-b0f5-38ee7c27341b?preset=orig",
+        "width": 1200,
+        "height": 796,
+        "alt": "칠이 거의 없는 나무 살이 세로와 두 비스듬한 방향으로 엇갈리고, 교차점에 여섯 잎 꽃이 새겨져 있다. 뒤는 흰 종이다",
+        "focus": "50% 45%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0019507",
+        "caption": "부안 내소사 대웅전 소슬꽃살: 세 방향 살이 만나는 자리에 핀 여섯 잎 꽃"
+      },
+      "license": {
+        "name": "공공누리 자유이용 (제0유형)",
+        "url": "https://www.kogl.or.kr/info/license.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": false,
+        "shareAlike": false,
+        "credit": "[부안 내소사 대웅전 문살무늬 / 소슬꽃살] 한국민족문화대백과사전, 주**"
+      },
+      "gallery": [
+        {
+          "caption": "부산 범어사의 꽃살문(어느 전각인지는 원문에 없음): 곧은 가로·세로 살의 교차점마다 네 잎 꽃",
+          "thumb": "https://devin.aks.ac.kr/image/47304c9d-1e89-479b-ba74-11a688071ab6?preset=page",
+          "large": "https://devin.aks.ac.kr/image/47304c9d-1e89-479b-ba74-11a688071ab6?preset=orig",
+          "width": 773,
+          "height": 1200,
+          "alt": "빛바랜 녹회색 네모 격자의 교차점마다 잎 네 장의 꽃이 붙어 있고, 뒤는 얼룩진 흰 종이다",
+          "focus": "50% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0019507",
+          "license": {
+            "name": "공공누리 자유이용 (제0유형)",
+            "url": "https://www.kogl.or.kr/info/license.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": false,
+            "shareAlike": false,
+            "credit": "[부산 범어사 꽃문살] 한국민족문화대백과사전, 주**"
+          }
+        },
+        {
+          "caption": "순천 선암사의 당초문살(어느 전각인지는 원문에 없음): 말리는 덩굴을 뚫어 새기고 붉은 꽃을 얹은 두 짝 문",
+          "thumb": "https://devin.aks.ac.kr/image/c8456423-3f82-4916-a57a-333680299a51?preset=page",
+          "large": "https://devin.aks.ac.kr/image/c8456423-3f82-4916-a57a-333680299a51?preset=orig",
+          "width": 1200,
+          "height": 797,
+          "alt": "붉은 갈색 문틀 안에 흰 덩굴 무늬가 뚫려 있고, 아래쪽에 큰 붉은 꽃, 위쪽에 작은 분홍빛 꽃이 흩어져 있다. 가운데에 둥근 쇠고리가 있다",
+          "focus": "50% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0019507",
+          "license": {
+            "name": "공공누리 자유이용 (제0유형)",
+            "url": "https://www.kogl.or.kr/info/license.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": false,
+            "shareAlike": false,
+            "credit": "[순천 선암사 당초문살] 한국민족문화대백과사전, 주**"
+          }
+        },
+        {
+          "caption": "꽃살창호가 달린 자리: 부안 내소사 대웅보전 정면(1985년 촬영, 현수막은 당시의 것)",
+          "thumb": "https://devin.aks.ac.kr/image/45e302da-79ff-4bfb-bd70-9ee76193eee4?preset=page",
+          "large": "https://devin.aks.ac.kr/image/45e302da-79ff-4bfb-bd70-9ee76193eee4?preset=orig",
+          "width": 1200,
+          "height": 782,
+          "alt": "바위산과 숲 앞에 팔작지붕 목조 법당이 서 있다. 가운데 문은 열려 있고 그 옆과 왼쪽 칸에 격자 문이 보인다. 앞에 돌계단과 석탑이 있다",
+          "focus": "50% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0012489",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[부안 내소사 대웅보전 정면] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "부안 내소사 대웅보전은 호랑이가 변한 대호선사가 지었고, 벽화는 황금빛 날개의 새가 그렸다는 전설이 전한다. 이 법당 정면의 문을 보면 나무 살이 엇갈리는 자리마다 꽃이 피어 있다. 법당의 꽃살문은 부처가 설법하던 영산회상에 내린 꽃비를 뜻한다고도 한다. 절마다 솜씨는 달라서, 범어사의 문은 곧은 살에 네 잎 꽃을 얹었고 선암사의 문은 말리는 덩굴을 뚫어 새겼다.",
+      "facts": [
+        "백과사전은 문살 무늬를 정자살, 빗살, 솟을빗살로 나누고, 솟을빗살 위에 꽃무늬를 새긴 솟을빗살 꽃살을 특징으로 든다. 솟을빗살 무늬는 주로 궁궐과 사찰에서 보인다.",
+        "내소사 대웅보전은 정면과 측면이 각 3칸인 팔작지붕 건물로, 정면 3칸에 모두 정교하게 조각한 소슬빗꽃살창호를 달았다. 1963년 보물로 지정되었다.",
+        "지은 해는 백과사전 안에서도 다르다. 대웅보전 항목은 1633년(인조 11) 청민대사가 절을 고칠 때 지었다고 전한다고 적고, 내소사 일원 항목은 1623년(인조 1)에 지었다고 적는다.",
+        "영남일보 기사는 내소사 대웅보전 앞쪽 8개 문짝이 모두 꽃살문이며, 시기적으로 가장 오래된 것으로 파악된다고 적는다.",
+        "영남일보 기사는 꽃살문을 만드는 방식으로 문살 자체를 꽃 모양으로 조각해 짜 맞추는 것, 따로 조각한 꽃을 살의 교차점마다 붙이는 것, 판자에 꽃무늬를 뚫어 새겨 문살 위에 붙이는 것 등을 든다.",
+        "우리문화신문은 내소사의 꽃살문이 깨우침의 단계를 표현하려고 꽃봉오리와 활짝 핀 꽃을 함께 새겼으며, 지금은 단청 빛이 바랬다고 설명한다."
+      ],
+      "design": [
+        "세로살과 두 방향 빗살이 만드는 격자 교차점에 여섯 잎 꽃을 두면 이어 붙이기 좋은 반복 무늬가 된다. 살의 작은 돌기가 잎처럼 보인다.",
+        "선암사 문처럼 덩굴을 뚫어 채우고 큰 꽃을 아래에 두면 두 짝이 마주 보는 패널 구도가 된다."
+      ],
+      "caution": [
+        "문을 가까이 찍은 사진 세 장은 내소사, 범어사, 선암사의 서로 다른 문이다. 한 문의 부분처럼 섞지 않는다.",
+        "내소사 사진의 맨 나무색은 단청이 바랜 뒤의 모습이다. 처음 색으로 단정하지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 문살무늬",
+          "url": "https://encykorea.aks.ac.kr/Article/E0019507"
+        },
+        {
+          "label": "한국민족문화대백과사전, 부안 내소사 대웅보전",
+          "url": "https://encykorea.aks.ac.kr/Article/E0012489"
+        },
+        {
+          "label": "한국민족문화대백과사전, 내소사",
+          "url": "https://encykorea.aks.ac.kr/Article/E0012487"
+        },
+        {
+          "label": "한국민족문화대백과사전, 내소사 일원",
+          "url": "https://encykorea.aks.ac.kr/Article/E0012493"
+        },
+        {
+          "label": "영남일보, 사찰 꽃살문(山寺미학)",
+          "url": "https://www.yeongnam.com/web/view.php?key=20190530.010220755010001"
+        },
+        {
+          "label": "우리문화신문, 향기를 품은 내소사 대웅전 꽃살문",
+          "url": "https://koya-culture.com/mobile/article.html?no=123926"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
