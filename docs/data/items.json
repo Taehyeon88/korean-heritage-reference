@@ -553,7 +553,7 @@
           "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=109850"
         }
       ],
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "royal-early-breakfast",
@@ -1267,7 +1267,7 @@
           "url": "https://commons.wikimedia.org/wiki/File:Wrapping_cloth_from_Korea,_Honolulu_Museum_of_Art,_13784.1.JPG"
         }
       ],
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "hanbok-workwear",
@@ -1388,7 +1388,7 @@
           "url": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=19109"
         }
       ],
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "porcelain-tteoksal",
