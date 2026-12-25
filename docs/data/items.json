@@ -1729,6 +1729,186 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "irworobongdo",
+      "title": "일월오봉도",
+      "subtitle": "임금의 자리 뒤에 놓던 해·달·다섯 봉우리 병풍",
+      "category": [
+        "pattern",
+        "background"
+      ],
+      "topic": [
+        "궁중·의례",
+        "공예·예술"
+      ],
+      "era": [
+        "조선 후기",
+        "근대"
+      ],
+      "tradition": "고증",
+      "color": [
+        "파랑",
+        "초록",
+        "빨강",
+        "흰색"
+      ],
+      "material": [
+        "직물"
+      ],
+      "mood": [
+        "위엄",
+        "화려함"
+      ],
+      "image": {
+        "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=416LJE&fileSn=103&thumb=Y",
+        "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=416LJE&fileSn=103&thumb=Y",
+        "width": 2048,
+        "height": 1090,
+        "alt": "짙은 파란 하늘에 왼쪽 흰 달과 오른쪽 붉은 해, 초록과 남색의 다섯 봉우리, 두 줄기 폭포, 양 끝의 붉은 소나무, 아래 물결을 그린 여섯 폭 병풍",
+        "focus": "50% 40%",
+        "page": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=363399",
+        "caption": "전체(창덕6416): 가운데 가장 높은 봉우리를 축으로 봉우리, 폭포, 소나무가 좌우로 거의 대칭이다"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "일월오봉도 병풍(창덕6416), 국립고궁박물관 소장, 공공누리 제1유형, https://www.gogung.go.kr"
+      },
+      "gallery": [
+        {
+          "caption": "다른 6폭 병풍(창덕6415): 물결이 더 높게 차오르고, 벗겨진 하늘 안료가 보인다",
+          "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=415LJE&fileSn=103&thumb=Y",
+          "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=415LJE&fileSn=103&thumb=Y",
+          "width": 2130,
+          "height": 1148,
+          "alt": "해와 달, 다섯 봉우리, 폭포, 붉은 소나무와 겹겹의 큰 물결을 그린 여섯 폭 병풍. 파란 하늘 곳곳이 희끗하게 벗겨져 있다",
+          "focus": "50% 45%",
+          "page": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=363398",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "일월오봉도병풍(창덕6415), 국립고궁박물관 소장, 공공누리 제1유형, https://www.gogung.go.kr"
+          }
+        },
+        {
+          "caption": "다른 6폭 병풍(창덕6419): 같은 구도라도 아래 비단의 색과 무늬, 테두리 색이 다르다",
+          "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=417LJE&fileSn=104&thumb=Y",
+          "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=417LJE&fileSn=104&thumb=Y",
+          "width": 2064,
+          "height": 1102,
+          "alt": "자줏빛 테두리와 무늬 있는 푸른 비단을 두른 여섯 폭 일월오봉도 병풍",
+          "focus": "50% 40%",
+          "page": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=363400",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "일월오봉도(창덕6419), 국립고궁박물관 소장, 공공누리 제1유형, https://www.gogung.go.kr"
+          }
+        },
+        {
+          "caption": "세로형 삽병(창덕6421): 한 폭에 좁고 높게 다시 짠 구도. 바위와 물결의 겹침을 가까이 볼 수 있다",
+          "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=429LJE&fileSn=30728&thumb=Y",
+          "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=429LJE&fileSn=30728",
+          "width": 3060,
+          "height": 3859,
+          "alt": "나무틀 안 자홍색 비단 테두리를 두른 세로 그림. 흰 달, 붉은 해, 좁고 높은 다섯 봉우리, 두 폭포, 양옆의 붉은 소나무와 물결",
+          "focus": "50% 40%",
+          "page": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800067&psgudSn=363135",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "일월오봉도삽병(창덕6421), 국립고궁박물관 소장, 공공누리 제1유형, https://www.gogung.go.kr"
+          }
+        },
+        {
+          "caption": "놓인 자리(위 병풍들과 다른 경복궁 근정전의 그림): 붉은 기둥과 단청 사이, 어좌 뒤에 선 모습",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg/500px-Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg/960px-Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+          "width": 960,
+          "height": 640,
+          "alt": "단청을 한 높은 전각 안, 안쪽 가운데 주홍색 어좌 뒤에 해와 산을 그린 병풍이 작게 보인다",
+          "focus": "50% 70%",
+          "page": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": true,
+            "credit": "Basile Morin, CC BY-SA 4.0, Wikimedia Commons"
+          }
+        }
+      ],
+      "summary": "창덕궁 인정전 어좌 뒤의 일월오봉도를 2016년부터 뜯어 손볼 때의 일이다. 병풍틀에 맨 먼저 바른 종이 가운데 27장이 과거 시험 답안지였다. 그중 25장은 1840년 시험에서 떨어진 답안이었다. 임금의 권위를 뜻하는 다섯 봉우리와 해, 달 뒤에 낙방한 이들의 글씨가 겹겹이 숨어 있었던 셈이다. 화면의 6폭 병풍에서 나온 것은 아니지만, 이 그림도 왕의 자리를 꾸미던 같은 주제다.",
+      "facts": [
+        "대표 그림(창덕6416)은 19세기~20세기 초에 비단에 채색한 6폭 병풍이다. 가로 362.2cm, 세로 196.5cm다.",
+        "일월오봉도는 왕의 권위와 존엄을 상징하고 왕조가 영구히 이어지라는 뜻을 담는다. 왕이 임어하는 곳은 실내외를 가리지 않고 어좌 뒤에 두었다.",
+        "왕이 죽은 뒤 신주를 모시는 곳과 왕의 초상(어진)을 봉안하는 곳에도 설치했다.",
+        "조선 후기의 일월오봉도는 대부분 가운데 가장 큰 봉우리를 양쪽 두 개씩의 작은 봉우리가 받치고, 해와 달, 폭포, 소나무, 물결을 그린다. 달은 왼쪽 하늘에 둔다. 전주 경기전 병풍처럼 폭포가 없는 예도 있다.",
+        "청·홍·녹·백·흑의 선명한 단청 안료를 썼다.",
+        "남아 있는 형식은 4폭·6폭·8폭 병풍, 받침대에 끼워 세우는 삽병, 네 짝이 한 조인 창호 그림 등이다. 구성과 기본 구도는 대부분 같지만 세부 묘사와 경물 위치는 조금씩 다르다.",
+        "그림의 연원을 중국 『시경』의 「천보」 시에서 찾는 견해가 있다. 「천보」는 왕의 덕을 기리고 하늘과 조상의 축복을 비는 시다. 우리나라의 조선 후기 이전 그림은 발견되지 않았다.",
+        "삽병(창덕6421)은 1901년과 1902년의 어진 관련 의궤에 매우 비슷한 모습이 그려져 있어, 어진을 만들거나 봉안할 때 쓴 것으로 국립고궁박물관은 설명한다."
+      ],
+      "design": [
+        "가운데 큰 봉우리와 좌우 두 봉우리, 해와 달, 소나무를 거의 대칭으로 놓아 한가운데 앉는 사람이 중심이 된다.",
+        "평평한 파랑·초록·빨강을 굵은 윤곽으로 나눈다. 물결은 비늘처럼 반복되는 반원 띠다.",
+        "위에서부터 산, 흰 포말, 짙은 물결이 가로 층을 이루고, 흰 폭포가 산을 세로로 가른다."
+      ],
+      "caution": [
+        "해는 보는 쪽에서 오른쪽, 달은 왼쪽이다. 좌우를 뒤집지 않는다.",
+        "왕의 자리를 나타내는 그림이라 평민 집의 장식으로 흔하게 두지 않는다.",
+        "병풍마다 물결 높이와 색이 다르니 한 점을 정해 따른다. 아래 푸른 띠는 화면 밖 비단이다."
+      ],
+      "sources": [
+        {
+          "label": "국립고궁박물관, 일월오봉도 병풍(창덕6416)",
+          "url": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=363399"
+        },
+        {
+          "label": "국립고궁박물관, 일월오봉도병풍(창덕6415)",
+          "url": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=363398"
+        },
+        {
+          "label": "국립고궁박물관, 일월오봉도(창덕6419)",
+          "url": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=363400"
+        },
+        {
+          "label": "국립고궁박물관, 일월오봉도삽병(창덕6421)",
+          "url": "https://gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800067&psgudSn=363135"
+        },
+        {
+          "label": "한국민족문화대백과사전, 일월오봉도",
+          "url": "https://encykorea.aks.ac.kr/Article/E0047296"
+        },
+        {
+          "label": "경향신문, 일월오봉도 해체 보존처리 (2022-01-19)",
+          "url": "https://www.khan.co.kr/culture/scholarship-heritage/article/202201191758001"
+        },
+        {
+          "label": "위키미디어 공용, 근정전 내부 사진",
+          "url": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_Geunjeongjeon_Hall_at_Gyeongbokgung_Palace_in_Seoul.jpg"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
