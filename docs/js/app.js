@@ -89,6 +89,9 @@ const hasFilters = () => Object.values(state.filters).some((set) => set.size);
 function changed() {
   history.replaceState(history.state, "", toUrl(state));
   syncList();
+  // 내려 본 상태에서 조건을 바꾸면 개수와 첫 결과가 보이게 올린다. 이미 보이면 그대로 둔다.
+  const { top } = document.querySelector(".results").getBoundingClientRect();
+  if (top < 0) scrollBy(0, top - 8);
 }
 
 function clearFilters() {
