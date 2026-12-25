@@ -7438,6 +7438,192 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "pyeongtaek-nongak",
+      "title": "평택농악",
+      "subtitle": "무동놀이로 이름난 경기 평택의 농악",
+      "category": [
+        "event",
+        "clothing"
+      ],
+      "topic": [
+        "놀이·공연"
+      ],
+      "era": [
+        "근대",
+        "현대"
+      ],
+      "tradition": "고증",
+      "color": [
+        "흰색",
+        "빨강",
+        "파랑",
+        "노랑",
+        "초록"
+      ],
+      "material": [
+        "직물"
+      ],
+      "mood": [
+        "화려함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/fcc49e46-ddbf-4f1b-a634-a608af20f7aa?preset=orig",
+        "large": "https://devin.aks.ac.kr/image/fcc49e46-ddbf-4f1b-a634-a608af20f7aa?preset=orig",
+        "width": 812,
+        "height": 1200,
+        "alt": "흰옷에 색 띠를 두른 남자 위에 또 한 사람이 서고, 맨 위에서 아이가 두 팔을 벌린다. 양옆에도 아이 둘이 매달려 있다",
+        "focus": "50% 35%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0060081",
+        "caption": "무동놀이: 층층이 올라선 탑과 양옆으로 펼친 아이들의 좌우 대칭"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "http://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[평택농악] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "행진: 색 띠를 두른 행렬이 마당을 비스듬히 가로지르고 구경꾼이 둘러앉는다",
+          "thumb": "https://devin.aks.ac.kr/image/9e5c3662-2743-4957-815b-1379aeaa43a9?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/9e5c3662-2743-4957-815b-1379aeaa43a9?preset=orig",
+          "width": 1200,
+          "height": 793,
+          "alt": "넓은 흙마당에 흰옷과 빨강, 노랑, 초록 띠의 연희자들이 긴 줄로 걷고 주위에 관객이 빽빽하다",
+          "focus": "55% 60%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0060081",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[평택농악] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "악기를 치는 남자들과 앞서 가는 무동: 흰 고깔 차림과 초록 소매, 파랑 조끼 차림이 섞여 있다",
+          "thumb": "https://devin.aks.ac.kr/image/3e85b4f1-7830-49b6-9f72-0d1823b3f884?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/3e85b4f1-7830-49b6-9f72-0d1823b3f884?preset=orig",
+          "width": 1200,
+          "height": 791,
+          "alt": "왼쪽에서 남자들이 놋쇠 악기를 치고, 오른쪽 앞으로 흰 고깔에 붉은 띠를 두른 아이들과 파랑, 초록, 자홍 옷의 아이들이 걸어간다",
+          "focus": "45% 60%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0060081",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[평택농악] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "상모: 모자에서 뻗은 긴 흰 끈의 곡선과 손에 든 둥근 악기",
+          "thumb": "https://devin.aks.ac.kr/image/44d2898e-da51-4483-b200-8f31584f72cc?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/44d2898e-da51-4483-b200-8f31584f72cc?preset=orig",
+          "width": 1200,
+          "height": 812,
+          "alt": "파란 하늘 아래 흰옷의 남자들이 비스듬히 줄지어 서서 긴 흰 끈이 달린 모자를 쓰고 태극무늬 북 등을 두드린다",
+          "focus": "35% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0060081",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[평택농악] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "북을 멘 연희자들: 분홍, 노랑, 파랑의 둥근 꽃 장식 모자",
+          "thumb": "https://devin.aks.ac.kr/image/fd12e721-c643-40a8-a28a-5d74706a7fad?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/fd12e721-c643-40a8-a28a-5d74706a7fad?preset=orig",
+          "width": 1200,
+          "height": 783,
+          "alt": "큰 꽃송이 모양 모자를 쓰고 색 띠를 늘어뜨린 연희자들이 마당에서 둥글게 움직인다",
+          "focus": "30% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0060081",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[평택농악] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "삼동고리: 풀밭에서 본 층 구조. 파란 조끼와 붉은 띠 차림",
+          "thumb": "https://devin.aks.ac.kr/image/6ac75eae-d9de-4b54-adb1-4f6dbe0401fd?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/6ac75eae-d9de-4b54-adb1-4f6dbe0401fd?preset=orig",
+          "width": 964,
+          "height": 1200,
+          "alt": "파란 조끼를 입은 남자의 머리 위에 또 다른 남자가 서고 그 앞에 고깔 쓴 아이가 안겨 있다. 뒤로 강과 다리가 흐릿하게 보인다",
+          "focus": "50% 35%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0060081",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[평택농악 / 삼동고리] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "1950년대, 대통령 생일을 기리는 농악경연대회가 열렸다. 상쇠 최은창은 농악패를 꾸려 '평택농악'이라는 이름으로 나갔고, 백과사전은 이를 평택농악의 시초로 적는다. 그는 열여섯 살부터 농악을 시작해 마을 두레의 상쇠를 맡았고, 가을걷이가 끝나면 걸립패로 활동했다. 1980년에는 전국대회에 경기도 대표로 나가 대통령상을 받았다. 마당에서는 아이들이 어른 어깨 위에 올라서는 무동놀이가 펼쳐진다.",
+      "facts": [
+        "평택농악은 1985년 12월 1일 국가무형유산(당시 중요무형문화재)으로 지정되었다. 상쇠 최은창과 상버꾸 이돌천이 보유자로 인정되었고, 2000년에는 김용래가 인정되었다.",
+        "최은창의 태어난 해를 백과사전 '평택농악' 항목은 1914년, '최은창' 항목은 1915년으로 적는다.",
+        "백과사전은 평택농악이 한 마을에 전해 온 마을농악보다 명인을 중심으로 한 개인 단체의 성격이 강하다고 설명한다. 평택시 자료는 두레패와 전문연희패의 성격을 함께 지니며 전문연희패 성격이 강하다고 적는다.",
+        "백과사전에 따르면 편성은 꽹과리 2, 징 1, 장구 3, 북 2의 잽이 8명에 법고 8명, 무동 8명, 태평소와 양반 각 1명, 농기 1개와 영기 2개를 드는 기수가 더해진다.",
+        "판굿은 16마당이다. 인사굿으로 시작해 돌림법고, 당산벌림, 오방진, 무동놀이, 버나돌리기, 채상놀이 등을 거쳐 인사굿으로 끝난다.",
+        "무동놀이에는 세 명이 하는 삼무동, 다섯 명이 하는 오무동(곡마단) 등이 있어 무동이 많다.",
+        "평택시 자료는 던질사위, 앞뒤곤두, 만경창파돛대사위 같은 무동놀이를 자랑거리로 꼽는다. 네 명이 4층을 쌓는 '회초리 사무동'은 지금은 끊어졌다고 한다.",
+        "가락은 3소박 4박이 많고, 빠른 2소박 4박의 자진가락과 더드래기가 있다.",
+        "농악 일반에서는 꽹과리, 장구, 북, 징, 소고 같은 악기를 쓰며 패에 따라 태평소와 나발을 더한다."
+      ],
+      "design": [
+        "흰 바지저고리에 빨강, 노랑, 파랑, 초록 띠를 겹쳐 둘러 멀리서도 인물과 움직임이 읽힌다.",
+        "무동놀이는 세로로 긴 실루엣이라 보스 연출이나 행사 장면의 중심에 세우기 좋다.",
+        "상모의 흰 끈은 회전 궤적이 된다."
+      ],
+      "caution": [
+        "농악 일반의 악기와 복색을 평택만의 특징으로 쓰지 않는다.",
+        "사진은 현대의 공연 장면이며 촬영 연도는 확인하지 못했다. 옛 걸립패의 옷차림으로 단정하지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 평택농악",
+          "url": "https://encykorea.aks.ac.kr/Article/E0060081"
+        },
+        {
+          "label": "한국민족문화대백과사전, 최은창",
+          "url": "https://encykorea.aks.ac.kr/Article/E0067394"
+        },
+        {
+          "label": "한국민족문화대백과사전, 농악",
+          "url": "https://encykorea.aks.ac.kr/Article/E0013137"
+        },
+        {
+          "label": "평택시, 평택농악의 특성",
+          "url": "https://sisa.pyeongtaek.go.kr/bbs/board.php?bo_table=ca06&wr_id=32"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
