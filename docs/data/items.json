@@ -3118,6 +3118,138 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "gakgung",
+      "title": "각궁",
+      "subtitle": "고종이 쓰던 활로 전해지는 물소뿔 합성궁",
+      "category": [
+        "weapon"
+      ],
+      "topic": [
+        "군사",
+        "놀이·공연"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "갈색",
+        "초록",
+        "파랑"
+      ],
+      "material": [
+        "목재",
+        "직물"
+      ],
+      "mood": [
+        "단정함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/51fef924-617a-4c16-bff5-e628c5078897?preset=orig",
+        "large": "https://devin.aks.ac.kr/image/51fef924-617a-4c16-bff5-e628c5078897?preset=orig",
+        "width": 1200,
+        "height": 1180,
+        "alt": "나무판 위에 둥글게 말린 활이 놓여 있다. 가운데 손잡이는 초록 천으로 감겼고 하늘색 끈이 안쪽에 느슨하게 늘어졌으며, 가운데 종이에 '虎尾'와 '珠淵 高宗皇帝愛用品'이 적혀 있다",
+        "focus": "50% 45%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0000437",
+        "caption": "고종의 활로 전해지는 각궁(국가민속문화유산), 시위를 걸지 않고 둔 모습: 둥글게 말린 몸체와 초록 손잡이"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "http://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[각궁] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "시위를 건 활과 화살 다섯 대(국립민속박물관, 대표 사진과 다른 활이며 각궁인지는 설명에 없음): 손잡이에서 양옆으로 솟았다가 끝이 다시 꺾이는 윤곽",
+          "thumb": "https://devin.aks.ac.kr/image/b368364d-1bfc-4ec4-9712-39976925d779?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/b368364d-1bfc-4ec4-9712-39976925d779?preset=orig",
+          "width": 1200,
+          "height": 676,
+          "alt": "흑백 사진. 위에는 시위를 건 굽은 활, 아래에는 깃을 단 화살 다섯 대가 나란히 놓여 있다",
+          "focus": "50% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0065019",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[활과 화살] 한국민족문화대백과사전, 국립민속박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "쓰는 장면, 김홍도 《단원 풍속도첩》 「활쏘기」(활의 종류는 설명에 없음): 당긴 활의 곡선, 자세를 잡아 주는 사람, 화살을 살피는 사람",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/bon006/2016/1213161519678/700/bon006504-02-01.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/bon006/2016/1213161519678/700/bon006504-02-01.jpg",
+          "width": 700,
+          "height": 698,
+          "alt": "갓 쓴 사람이 활을 당긴 젊은이의 자세를 잡아 주고, 오른쪽에는 화살을 살피는 사람과 쪼그려 앉아 활을 만지는 사람이 있는 그림. 가장자리에 색 보정표가 함께 찍혀 있다",
+          "focus": "45% 45%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=531",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "활쏘기, 《단원 풍속도첩》(본관6504-2), 국립중앙박물관, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "조선 말 고종이 쓰던 활이라고 전해지는 각궁이 있다. 활에 쓴 검은 물소뿔 양 끝에는 '주연(珠淵)'과 '호미(虎尾)'라는 글씨를 새기고 붉게 칠했다. 주연은 고종의 호다. 호미는 뿔에 난 무늬가 호랑이 꼬리 같다 하여 붙은 이름이라고 한다. 백과사전은 고종이 황학정에서 활쏘기를 즐길 때 이 활을 썼다고 설명한다. 각궁은 쓸 때 반대로 뒤집어 시위를 걸고 쏘는 활이다. 사진은 시위를 걸지 않아 둥글게 말린 모습이다.",
+      "facts": [
+        "대표 사진의 활은 1976년 12월 31일 지정된 국가민속문화유산 '각궁'이다. 국가유산포털은 소재지를 육군박물관, 소유자를 대한궁도협회로 적는다. 한국민족문화대백과사전 본문은 김덕문 소유로 황학정에 보관한다고 적어 서로 다르다.",
+        "백과사전은 전체 길이 124cm, 오금 너비 3cm로 적는다.",
+        "백과사전은 당시 활 장인 장문환이 만들어 바쳤다고 구전된다고 적는다.",
+        "백과사전은 이 활을 고종이 황학정에서 활쏘기를 즐길 때 쓴 유물로 설명한다.",
+        "백과사전은 손잡이(줌통)를 두꺼운 종이로 싸서 그 위에 녹색 융단을 감았고, 시위를 거는 양냥고자는 가죽으로 감쌌다고 적는다.",
+        "각궁의 재료로 백과사전 '활' 항목은 물소뿔, 소힘줄, 대나무, 뽕나무 조각, 민어 부레풀, 화피를 든다. 실록위키는 뽕나무, 뿔, 심줄, 부레풀, 실, 칠의 여섯 가지를 든다.",
+        "백과사전에 따르면 만들기 좋은 때는 10월부터 다음 해 3월까지이고, 완성까지 약 4개월이 걸린다.",
+        "실록위키에 따르면 각궁은 쓸 때 반대로 뒤집어 시위를 걸고 쏘며, 이런 활을 만궁(彎弓)이라 한다.",
+        "실록위키에 따르면 물소뿔은 전적으로 수입에 의존했고, 1694년(숙종 20) 뿔 수입을 맡는 공계인 궁각계를 두었다.",
+        "백과사전은 각궁에 전투·수렵용과 연회·연습용의 두 종류가 있다고 설명한다."
+      ],
+      "design": [
+        "시위를 걸지 않은 대표 사진은 양 끝이 안으로 말려 고리에 가깝다. 시위를 건 흑백 사진의 활은 손잡이 양옆이 솟고 끝이 다시 꺾인다. 두 상태를 따로 그린다.",
+        "밝은 나무색 몸, 짙은 갈색 마디와 끝, 끝의 색띠, 초록 손잡이로 부위를 나눈다."
+      ],
+      "caution": [
+        "시위를 푼 활을 둥근 고리 모양 그대로 쏘게 그리지 않는다.",
+        "초록 손잡이와 명문은 고종의 활로 전해지는 한 점의 모습이다. 병사의 활에 일괄 적용하지 않는다.",
+        "다른 나라의 합성궁과 섞지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 각궁",
+          "url": "https://encykorea.aks.ac.kr/Article/E0000437"
+        },
+        {
+          "label": "한국민족문화대백과사전, 활",
+          "url": "https://encykorea.aks.ac.kr/Article/E0065019"
+        },
+        {
+          "label": "국가유산포털, 국가민속문화유산 각궁",
+          "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1481100350000"
+        },
+        {
+          "label": "실록위키, 각궁",
+          "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EA%B0%81%EA%B6%81(%E8%A7%92%E5%BC%93)"
+        },
+        {
+          "label": "실록위키, 궁각계",
+          "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EA%B6%81%EA%B0%81%EA%B3%84(%E5%BC%93%E8%A7%92%E5%A5%91)"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
