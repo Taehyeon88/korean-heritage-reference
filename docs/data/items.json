@@ -3399,6 +3399,175 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "changdeokgung-huwon",
+      "title": "창덕궁 후원과 부용정",
+      "subtitle": "네모난 연못과 둥근 섬을 숲이 둘러싼 궁궐 정원",
+      "category": [
+        "background"
+      ],
+      "topic": [
+        "궁중·의례"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "초록",
+        "빨강",
+        "회색"
+      ],
+      "material": [
+        "목재"
+      ],
+      "mood": [
+        "단정함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/ae4319b2-530d-4ff2-a0ef-f9467706897a?preset=orig",
+        "large": "https://devin.aks.ac.kr/image/ae4319b2-530d-4ff2-a0ef-f9467706897a?preset=orig",
+        "width": 1200,
+        "height": 807,
+        "alt": "네모난 연못 가운데 나무가 자란 둥근 섬이 있다. 왼쪽 물가에 정자가, 오른쪽 언덕에 계단과 작은 문, 2층 누각이 있고 뒤는 짙은 숲이다. 누각 왼쪽에는 흰 가림막을 씌운 구조물이 보인다",
+        "focus": "45% 55%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0055385",
+        "caption": "부용지 일대 전체: 왼쪽 부용정, 가운데 둥근 섬, 오른쪽 위 주합루. 연못과 건물, 숲의 높낮이를 본다"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "http://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[창덕궁 부용정과 부용지] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "현판이 걸린 쪽에서 본 부용정: '芙蓉亭' 현판, 초록 창살문, 붉은 난간, 물 위로 내민 마루와 돌기둥",
+          "thumb": "https://devin.aks.ac.kr/image/070d51f2-f113-472b-a123-915dceb0c998?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/070d51f2-f113-472b-a123-915dceb0c998?preset=orig",
+          "width": 1200,
+          "height": 800,
+          "alt": "기와지붕을 얹은 정자를 현판이 걸린 쪽에서 본 모습. 왼쪽은 뭍의 계단으로 이어지고 오른쪽 마루는 돌기둥 위로 연못에 나와 있다. 오른쪽에 소나무와 담장의 작은 문이 보인다",
+          "focus": "35% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0055385",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[창덕궁 부용정] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "옆에서 본 부용정: 석축에 걸터앉은 몸체와 연못에 선 돌기둥 두 개, 꺾이며 이어지는 지붕선",
+          "thumb": "https://devin.aks.ac.kr/image/58aa4f2b-625e-4afc-9609-ff2981ca3543?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/58aa4f2b-625e-4afc-9609-ff2981ca3543?preset=orig",
+          "width": 1200,
+          "height": 800,
+          "alt": "돌을 쌓은 못가에 선 정자를 옆에서 본 모습. 마루 끝이 돌기둥 두 개에 받쳐 물 위에 나와 있고 뒤에는 나무가 빽빽하다",
+          "focus": "32% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0055385",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[창덕궁 부용정] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "현판과 처마 세부: 흰 바탕의 검은 글씨, 초록 서까래 끝의 꽃무늬, 붉고 초록인 띠무늬",
+          "thumb": "https://devin.aks.ac.kr/image/5e5953ca-fdbe-4ba7-beaa-c9c4cd23a260?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/5e5953ca-fdbe-4ba7-beaa-c9c4cd23a260?preset=orig",
+          "width": 1200,
+          "height": 800,
+          "alt": "붉은 테두리의 흰 현판에 '芙蓉亭'이 적혀 있다. 위에는 끝에 꽃무늬를 칠한 서까래가, 아래에는 붉은색과 초록색 무늬 띠가 있다",
+          "focus": "50% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0055385",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[창덕궁 부용정 현판] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "부용지 건너 주합루: 연잎이 덮인 못, 섬의 나무, 작은 문과 계단 위 누각이 층을 이룬다",
+          "thumb": "https://devin.aks.ac.kr/image/2010bc9b-ccf7-48dc-8e3d-d14c4a4e54d1?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/2010bc9b-ccf7-48dc-8e3d-d14c4a4e54d1?preset=orig",
+          "width": 1190,
+          "height": 1200,
+          "alt": "왼쪽에 처마가 걸쳐 있고 연잎이 덮인 연못과 섬 너머로 계단, 작은 문, 2층 누각이 보인다",
+          "focus": "55% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0025210",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[창덕궁 주합루] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "창덕궁 후원의 네모난 연못 부용지에는 둥근 섬이 있고, 정자 부용정이 물에 돌기둥을 세운 채 서 있다. 못 북쪽에는 2층 누각 주합루가 있다. 그 정문 어수문에는 임금을 물에, 신하를 물고기에 빗대어 둘이 어우러진다는 뜻이 담겼다고 한다. 부용정은 왕이 과거 급제자에게 주연을 베풀던 곳이다. 1795년 수원 화성을 다녀온 정조가 부용정에서 신하들과 낚시를 즐겼다는 이야기도 전한다.",
+      "facts": [
+        "백과사전에 따르면 창덕궁은 1405년 이궁으로 창건되었고, 이듬해 후원 동북쪽에 해온정을 짓고 그 앞에 못을 팠다.",
+        "백과사전에 따르면 후원의 누정과 연못은 자연의 지세에 따라 배치되었다. 나무는 가지치기를 하지 않았고 꽃밭도 따로 만들지 않았다.",
+        "부용정은 1707년(숙종 33) 택수재라는 이름으로 처음 지었다.",
+        "부용정으로 바뀐 때와 공사는 자료마다 다르게 적는다. 백과사전 '부용정' 항목은 1792년 부용지를 고치면서, '후원' 항목은 1792년 택수재를 헐고 다시 지으면서 이름을 바꿨다고 한다. 송석호·심우경의 2016년 논문은 1793년에 증축해 바꿨다고 본다.",
+        "주합루는 1층을 규장각, 2층을 주합루라 했다. 지은 해를 백과사전 '주합루' 항목은 1776년, '후원' 항목은 1777년(규장각을 지었다고 함)으로 적는다.",
+        "백과사전은 부용지를 길이 34.5m, 폭 29.4m의 네모난 연못으로, 가운데 섬을 지름 9m로 적는다.",
+        "백과사전에 따르면 부용정은 크게 보아 十자형 평면의 팔작지붕 건물이며, 남쪽 면을 다각으로 접었다. 북쪽 면은 부용지 안으로 들어가 육각형 돌기둥 위에 얹혔다.",
+        "백과사전에 따르면 부용정 사방에는 네 짝으로 된 세살문을 달아 전체를 열 수 있게 했다. 다만 사진에서는 못 쪽으로 내민 부분의 창살이 네모를 엮은 다른 무늬로 보인다.",
+        "백과사전은 부용정에서 왕이 과거 급제자에게 주연을 베풀었다고 설명한다.",
+        "창덕궁 부용정은 2012년 3월 2일 보물로 지정되었다."
+      ],
+      "design": [
+        "곧은 석축의 네모난 못, 둥근 섬, 짙은 숲 배경이 뼈대다.",
+        "낮은 물가의 정자와 건너편 계단 위 2층 누각으로 높낮이를 만든다.",
+        "정자는 한쪽을 뭍에, 내민 마루를 돌기둥에 얹는다. 초록 창살, 붉은 난간, 회색 기와가 숲에서 드러난다."
+      ],
+      "caution": [
+        "부용정 평면은 단순한 네모나 육각이 아니라 十자형에 남쪽을 꺾은 모양이다.",
+        "1792~1793년에 바뀌기 전 택수재의 모습으로 쓰지 않는다.",
+        "대표 사진의 흰 가림막 구조물은 옛 건물의 모습으로 옮기지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 창덕궁 부용정",
+          "url": "https://encykorea.aks.ac.kr/Article/E0055385"
+        },
+        {
+          "label": "한국민족문화대백과사전, 창덕궁 후원",
+          "url": "https://encykorea.aks.ac.kr/Article/E0025210"
+        },
+        {
+          "label": "한국민족문화대백과사전, 창덕궁 주합루",
+          "url": "https://encykorea.aks.ac.kr/Article/E0055387"
+        },
+        {
+          "label": "국가유산포털, 창덕궁 부용정",
+          "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1121117630000"
+        },
+        {
+          "label": "송석호·심우경(2016), 창덕궁 후원 부용정의 조영사적 특성",
+          "url": "https://koreascience.or.kr/article/JAKO201625749460339.page"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
