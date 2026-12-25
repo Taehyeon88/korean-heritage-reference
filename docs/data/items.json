@@ -16,6 +16,7 @@
         "소품"
       ],
       "color": [
+        "갈색",
         "회색"
       ],
       "material": [
@@ -25,41 +26,129 @@
         "신비로움",
         "위엄"
       ],
-      "image": null,
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image/PS01001001/bon000/2023/0215102153986/700/bon013971-000-90100.jpg",
+        "large": "https://www.museum.go.kr/relic_image/PS01001001/bon000/2023/0215102153986/700/bon013971-000-90100.jpg",
+        "width": 700,
+        "height": 537,
+        "alt": "입을 크게 벌린 귀신이 양팔을 벌리고 뾰족한 바위산과 물결 위에 정면으로 선 모습을 새긴 네모난 벽돌",
+        "focus": "50% 50%",
+        "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4362",
+        "caption": "전체: 큰 머리와 갈기, 허리띠, 아래의 바위산과 물결이 한 장 안에 좌우 대칭으로 놓인 구성"
+      },
       "license": {
-        "name": "공공누리 제1유형으로 알려졌으나 원출처에서 확인 안 됨",
-        "url": null,
-        "commercial": null,
-        "modify": null,
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
         "attribution": true,
         "shareAlike": false,
-        "credit": "산수귀문전, 국립중앙박물관"
+        "credit": "귀형문 전(본관13971), 국립중앙박물관, 공공누리 제1유형"
       },
-      "summary": "충남 부여군 규암면 외리의 옛 절터에서 나온 백제 벽돌이다. 산과 물이 있는 풍경 속에 귀신 형상이 서 있다.",
+      "gallery": [
+        {
+          "caption": "같은 문양전 일괄의 다른 귀신 벽돌(연꽃 받침형): 몸은 닮았고 발밑이 바위산 대신 연꽃잎이다",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/bon013/2017/0511110656106/700/bon013971-00-00.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/bon013/2017/0511110656106/700/bon013971-00-00.jpg",
+          "width": 700,
+          "height": 466,
+          "alt": "연꽃잎 받침 위에 정면으로 선 귀신을 새긴 네모난 벽돌",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4362",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "귀형문 전(본관13971), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "연꽃 받침형 벽돌을 비스듬히 본 모습: 벽돌의 두께, 낮게 솟은 부조, 옆면의 홈",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/bon013/2017/0511110656106/700/bon013971-00-01.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/bon013/2017/0511110656106/700/bon013971-00-01.jpg",
+          "width": 700,
+          "height": 466,
+          "alt": "비스듬히 세워 놓은 네모 벽돌, 오른쪽 옆면에 작은 홈이 보인다",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4362",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "귀형문 전(본관13971), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "같은 문양전 일괄의 산수무늬 벽돌: 둥근 봉우리를 겹쳐 쌓고, 위에는 봉황과 구름 무늬를 두었다",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/bon000/2023/0215102202251/700/bon013972-000-90100.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/bon000/2023/0215102202251/700/bon013972-000-90100.jpg",
+          "width": 700,
+          "height": 551,
+          "alt": "둥근 산봉우리가 겹겹이 솟고 위쪽 가운데에 날개를 편 봉황, 둘레에 구름무늬가 있는 네모난 벽돌",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=856",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "산수무늬 벽돌(본관13972), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "이어 놓는 방식: 산수무늬 벽돌끼리, 귀신무늬 벽돌끼리 나란히 놓아 이음매의 산 모양이 이어지는 모습",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0501000000.do?schM=view&relicRecommendId=16914"
+        }
+      ],
+      "summary": "1937년 충남 부여 외리에서 나온 백제 벽돌이다. 출토지는 절터로 추정하지만 확정되지 않았다. 바위산과 물결 위에 귀신이 정면으로 서 있다. 네 모서리의 홈으로 다른 벽돌과 이었다. 국립중앙박물관은 건물 기단이나 벽면에 썼다고 추정하고, 백과사전은 이어 깔 수 있는 벽돌로 설명한다.",
       "facts": [
         "같은 곳에서 나온 문양전은 연꽃, 구름, 봉황, 용, 귀신, 산 풍경 등 여덟 종류다.",
-        "한 변 약 29cm, 두께 약 4cm인 네모 벽돌이다.",
-        "모서리에 홈이 있어 벽돌끼리 이어 깔 수 있었던 것으로 본다.",
+        "문양전은 한 변 약 29cm, 두께 약 4cm인 네모 벽돌이다.",
+        "귀신 벽돌은 두 종류다. 하나는 연꽃 받침 위에, 이 벽돌은 뾰족한 바위와 산 풍경 위에 귀신이 서 있다.",
+        "귀신은 벌거벗은 몸으로 양팔을 벌리고, 이빨과 날카로운 갈기, 갈퀴 모양의 손발을 드러낸다. 허리에는 띠를 둘렀다.",
+        "국립중앙박물관 해설은 산수무늬 벽돌 두 종류와 귀신무늬 벽돌 두 종류를 한 그룹으로 묶고, 두 장을 붙이면 아래쪽 산과 물결무늬가 이어진다고 설명한다.",
+        "용도는 견해가 갈린다. 한국민족문화대백과사전은 모서리 홈으로 이어 깔 수 있게 만들었다고 하고, 국립중앙박물관은 건물 기단이나 벽면에 썼을 것으로 추정한다.",
         "1963년 문양전 8매가 '부여 외리 문양전 일괄'로 함께 보물로 지정되었다."
       ],
       "design": [
-        "정면을 보고 선 대칭 자세라 문지기나 보스 캐릭터의 첫 등장 포즈로 참고하기 좋다.",
-        "낮은 부조라 선이 단순하다. 벽면 타일이나 바닥 문양으로 반복하기 쉽다."
+        "머리와 갈기가 위쪽 3분의 1가량을 차지하고 좌우로 넓게 퍼진다. 가슴, 잘록한 허리, 짧은 다리로 갈수록 좁아지는 역삼각형 덩어리다.",
+        "얼굴은 툭 튀어나온 동그란 두 눈, 넓은 코, 모서리가 각진 모양으로 크게 벌린 입, 위아래 송곳니와 가지런한 이빨로 짠다. 갈기는 결을 여러 줄로 새긴 불꽃 모양이다.",
+        "허리띠에서 아래로 긴 띠 한 가닥이 곧게 내려와 가운데 축을 만든다. 벌린 팔 끝은 갈고리처럼 말린 형태다.",
+        "아래 절반은 발밑의 지형이다. 좌우에는 벽돌 가운데 높이까지 각지고 뾰족한 바위기둥을 세우고, 맨 아래에는 구불구불한 물결 띠를 겹친다. 모두 낮은 부조라 윤곽선과 그림자로 형태가 읽힌다."
       ],
       "caution": [
-        "자료에 따라 '도깨비' 또는 '귀면'으로 부른다. 옛이야기 속 도깨비의 모습이라고 단정하지 않는다."
+        "같은 곳의 연꽃 받침형 귀신 벽돌과 섞지 않는다. 산수 귀신 벽돌은 발밑이 연꽃잎이 아니라 바위산과 물결이다.",
+        "백과사전은 '도깨비', 박물관은 '귀신' 또는 '귀형'으로 부른다. 옛이야기 삽화의 뿔 달린 방망이 도깨비로 바꿔 그리지 않는다.",
+        "사진에 보이는 회색, 갈색은 지금 남은 벽돌의 색이며 조명에 따라 달라 보인다. 만들 당시 색을 칠했는지는 근거를 찾지 못했으므로 채색을 사실처럼 넣지 않는다.",
+        "무늬는 네모 벽돌 한 장에 맞춰 짠 낮은 부조다. 귀신만 떼어 입체상으로 만들면 옆모습과 뒷모습은 근거가 없는 창작이 된다."
       ],
       "sources": [
         {
-          "label": "한국민족문화대백과사전, 부여 외리 문양전 일괄",
-          "url": "https://encykorea.aks.ac.kr/Article/E0019585"
+          "label": "국립중앙박물관, 귀형문 전(본관13971)",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4362"
         },
         {
-          "label": "위키미디어 공용, 사진",
-          "url": "https://commons.wikimedia.org/wiki/File:%EC%82%B0%EC%88%98%EA%B7%80%EB%AC%B8%EC%A0%84.jpg"
+          "label": "국립중앙박물관, 산수무늬 벽돌(본관13972)",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=856"
+        },
+        {
+          "label": "국립중앙박물관, 백제인의 심성이 스며있는 여덟가지 무늬벽돌",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0501000000.do?schM=view&relicRecommendId=16914"
+        },
+        {
+          "label": "한국민족문화대백과사전, 부여 외리 문양전 일괄",
+          "url": "https://encykorea.aks.ac.kr/Article/E0019585"
         }
       ],
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "geunjeongjeon",
@@ -592,9 +681,10 @@
         "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240199.jpg/960px-%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240199.jpg",
         "width": 960,
         "height": 1280,
-        "alt": "구름과 학 무늬를 새긴 고려 청자 매병",
+        "alt": "작은 입과 둥근 어깨를 지닌 청록색 매병에 흰 학과 구름이 흩어져 있다",
         "focus": "50% 35%",
-        "page": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240199.jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240199.jpg",
+        "caption": "전체: 좁은 입, 크게 부푼 어깨, 좁아졌다가 살짝 벌어지는 밑동과 넓은 여백"
       },
       "license": {
         "name": "CC0",
@@ -605,39 +695,135 @@
         "shareAlike": false,
         "credit": "메트로폴리탄 미술관, CC0"
       },
-      "summary": "어깨가 넓고 아래로 좁아지는 매병에 구름과 학을 상감으로 새긴 고려 청자다.",
+      "gallery": [
+        {
+          "caption": "다른 면: 내려오는 학 한 마리를 가운데 두고 구름이 위아래로 흩어진 배치, 굽 위의 꺾인 선 띠",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240189.jpg/500px-%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240189.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240189.jpg/960px-%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240189.jpg",
+          "width": 960,
+          "height": 1280,
+          "alt": "매병의 다른 면, 가운데에 아래로 날아 내려오는 학과 둘레의 구름",
+          "focus": "50% 50%",
+          "page": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240189.jpg",
+          "license": {
+            "name": "CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": false,
+            "shareAlike": false,
+            "credit": "메트로폴리탄 미술관, CC0"
+          }
+        },
+        {
+          "caption": "또 다른 면: 위로 날아오르는 학 두 마리, 고르지 않은 유약 색과 어깨의 가는 금",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240197.jpg/500px-%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240197.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240197.jpg/960px-%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240197.jpg",
+          "width": 960,
+          "height": 1280,
+          "alt": "매병의 다른 면, 날아오르는 학 두 마리와 구름, 어깨에 갈라진 선과 갈색 얼룩",
+          "focus": "50% 35%",
+          "page": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240197.jpg",
+          "license": {
+            "name": "CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": false,
+            "shareAlike": false,
+            "credit": "메트로폴리탄 미술관, CC0"
+          }
+        },
+        {
+          "caption": "학 세부: 흰 몸과 날개, 검은 부리·눈·다리, S자로 굽힌 목, 고리 모양으로 새긴 깃털",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_Scan_Fig_2.12R2_19K.jpg/500px-%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_Scan_Fig_2.12R2_19K.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_Scan_Fig_2.12R2_19K.jpg/960px-%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_Scan_Fig_2.12R2_19K.jpg",
+          "width": 960,
+          "height": 826,
+          "alt": "청자 표면에 흰색과 검은색으로 새긴, 고개를 숙이고 내려오는 학 한 마리를 가까이서 본 모습",
+          "focus": "45% 45%",
+          "page": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_Scan_Fig_2.12R2_19K.jpg",
+          "license": {
+            "name": "CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": false,
+            "shareAlike": false,
+            "credit": "메트로폴리탄 미술관, CC0"
+          }
+        },
+        {
+          "caption": "바닥: 유약이 덮인 안쪽 바닥과 거친 흙색 굽 테두리(종이 딱지와 번호는 후대에 붙인 것이며, 11.8.1은 미술관 소장번호다)",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240200.jpg/500px-%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240200.jpg",
+          "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240200.jpg/960px-%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240200.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "눕혀 놓은 매병의 둥근 바닥, 가장자리에 흙이 드러난 굽과 여러 장의 종이 딱지",
+          "focus": "50% 55%",
+          "page": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240200.jpg",
+          "license": {
+            "name": "CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ko",
+            "commercial": true,
+            "modify": true,
+            "attribution": false,
+            "shareAlike": false,
+            "credit": "메트로폴리탄 미술관, CC0"
+          }
+        }
+      ],
+      "summary": "고려에서 만든 청자 매병으로, 메트로폴리탄 미술관은 12세기 후반 작품으로 본다. 무늬 자리를 파고 다른 색 흙을 메우는 상감 기법으로 학과 구름을 넣었다. 매병은 중국에서 전해진 병 모양이다. 고려에서는 술그릇으로 썼다고 보며, 꿀이나 참기름을 담은 예도 확인되었다.",
       "facts": [
-        "메트로폴리탄 미술관은 12세기 후반 작품으로 본다.",
-        "매병은 술을 담는 그릇으로 쓰인 것으로 본다.",
-        "무늬를 상감으로 넣고 청자 유약을 씌웠다.",
-        "학과 구름은 오래 사는 것을 상징한다."
+        "높이 33.5cm, 폭 19.1cm다.",
+        "매병이 술그릇이었다고 보는 근거 가운데 하나는 관청 이름이 새겨진 14세기 청자 매병이다.",
+        "상감은 반쯤 마른 그릇에 무늬를 새겨 백토나 자토를 메우고, 유약을 입혀 굽는 기법이다. 백토는 흰색, 자토는 검은색이 된다.",
+        "청자에 상감 무늬를 넣기 시작한 것은 12세기 전반부터로 알려져 있다.",
+        "구름과 학은 오래 사는 것을 뜻하는 무늬로 널리 쓰였다."
       ],
       "design": [
-        "넓은 여백에 작은 학을 흩어 놓은 배치는 UI 배경 무늬로 옮기기 좋다.",
-        "옥빛 바탕에 흰색과 검은색만 쓴 배색이라 글자를 올려도 방해가 적다."
+        "높이가 폭의 약 1.75배다. 짧은 목 위 작은 입, 위쪽에서 둥글게 가장 크게 부푼 어깨, 아래로 길게 좁아지다 바닥에서 살짝 벌어지는 곡선을 잡는다.",
+        "학과 구름은 병 크기에 비해 작고 서로 떨어져 있다. 학은 위로 날거나 아래로 내려오는 자세가 섞여 있어 빙 돌아가며 움직임이 생긴다.",
+        "구름은 뭉게뭉게한 머리 덩어리에서 가는 꼬리가 S자로 흘러내린다. 학은 흰 면에 검은 선을 아주 조금만 써서 부리와 다리를 표시하고, 눈은 작은 점으로 찍는다.",
+        "바탕은 윤이 나는 회청록색이며 푸른 녹색, 회색, 갈색 기운이 얼룩처럼 번진다. 밑동에는 각지게 꺾이는 선을 이은 띠 한 줄을 두른다."
       ],
       "caution": [
-        "매병 모양은 중국에서 전해졌다. 고려 양식으로 쓰려면 모양뿐 아니라 상감 무늬와 유약 색을 함께 참고한다."
+        "학은 흰 면과 검은 선으로 표현했고, 대표 사진에서 한 마리의 눈만 적갈색으로 보인다. 머리의 붉은 점이나 금색을 더하지 않는다.",
+        "유약 색을 한 가지 밝은 민트색으로 칠하지 않는다. 사진에서도 면마다 색이 다르고 갈색이 도는 부분이 있다.",
+        "어깨와 몸통의 갈색 가는 선은 그려 넣은 무늬가 아니라 금이 간 자리로 보인다. 새 물건으로 그릴 때는 빼야 한다.",
+        "매병 모양은 중국에서 전해졌다. 고려 것으로 보이게 하려면 모양만 따오지 말고 상감 무늬와 유약 색을 함께 살린다."
       ],
       "sources": [
         {
-          "label": "메트로폴리탄 미술관, Maebyeong decorated with cranes and clouds",
+          "label": "메트로폴리탄 미술관, Maebyeong decorated with cranes and clouds (11.8.1)",
           "url": "https://www.metmuseum.org/art/collection/search/42301"
+        },
+        {
+          "label": "메트로폴리탄 미술관 공개 데이터, 소장품 42301",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/42301"
         },
         {
           "label": "한국민족문화대백과사전, 청자 상감 포도동자문 매병",
           "url": "https://encykorea.aks.ac.kr/Article/E0056657"
         },
         {
+          "label": "한국민족문화대백과사전, 상감",
+          "url": "https://encykorea.aks.ac.kr/Article/E0026995"
+        },
+        {
           "label": "한국민족문화대백과사전, 운학문",
           "url": "https://encykorea.aks.ac.kr/Article/E0040406"
         },
         {
-          "label": "한국민족문화대백과사전, 청자 상감 매죽학문 매병",
-          "url": "https://encykorea.aks.ac.kr/Article/E0056633"
+          "label": "한국민족문화대백과사전, 청자 음각 연화절지문 매병 및 죽찰",
+          "url": "https://encykorea.aks.ac.kr/Article/E0071234"
+        },
+        {
+          "label": "한국민족문화대백과사전, 청자 상감 국화모란유로죽문 매병 및 죽찰",
+          "url": "https://encykorea.aks.ac.kr/Article/E0071218"
         }
       ],
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "silk-pojagi",
