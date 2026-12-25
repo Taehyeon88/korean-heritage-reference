@@ -4916,6 +4916,184 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "damyang-soswaewon",
+      "title": "담양 소쇄원",
+      "subtitle": "계곡을 품은 조선 선비의 별서 정원",
+      "category": [
+        "background"
+      ],
+      "topic": [
+        "공예·예술"
+      ],
+      "era": [
+        "조선 전기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "초록",
+        "갈색",
+        "회색"
+      ],
+      "material": [
+        "목재",
+        "흙·도자"
+      ],
+      "mood": [
+        "단정함",
+        "소박함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/4aabfdd9-170f-4e9c-b25e-f6e147acd4ed?preset=page",
+        "large": "https://devin.aks.ac.kr/image/4aabfdd9-170f-4e9c-b25e-f6e147acd4ed?preset=orig",
+        "width": 1200,
+        "height": 773,
+        "alt": "우거진 나무 사이 돌축대 위에 기와지붕을 얹은 작은 정자가 서 있고, 뒤에 돌담과 또 다른 건물이 보인다",
+        "focus": "38% 55%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0013811",
+        "caption": "광풍각: 돌축대 위에 기둥을 세워 연 작은 건물과 이끼 낀 기와지붕"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[광풍각 / 소쇄원] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "제월당: 높은 돌기단, 트인 마루와 흙벽 방, 안쪽에 걸린 현판",
+          "thumb": "https://devin.aks.ac.kr/image/5d39efb8-3ccd-4e33-8d6e-919c5bc29dca?preset=page",
+          "large": "https://devin.aks.ac.kr/image/5d39efb8-3ccd-4e33-8d6e-919c5bc29dca?preset=orig",
+          "width": 1200,
+          "height": 865,
+          "alt": "돌기단 위에 기와지붕 건물이 있고 왼쪽은 흙벽과 창, 오른쪽은 트인 마루이며 '霽月堂' 현판이 보인다",
+          "focus": "50% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0013811",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[담양 소쇄원 제월당] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "1986년 전경: 계곡을 사이에 둔 기와 건물, 초가 모정, 긴 담의 배치",
+          "thumb": "https://devin.aks.ac.kr/image/f998be30-2e2b-4961-b522-bb20bb13d06b?preset=page",
+          "large": "https://devin.aks.ac.kr/image/f998be30-2e2b-4961-b522-bb20bb13d06b?preset=orig",
+          "width": 1200,
+          "height": 492,
+          "alt": "왼쪽에 기와지붕 정자, 가운데 큰 나무들과 계곡, 오른쪽에 초가지붕 모정과 담, 서 있는 사람이 있는 가로로 긴 풍경",
+          "focus": "50% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0013811",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[담양 소쇄원 전경] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "1986년 대봉대: 축대 위 초가지붕 모정과 낮은 난간, 뒤의 흙돌담 (근래 복원한 것)",
+          "thumb": "https://devin.aks.ac.kr/image/1602289c-d83a-44f7-a72c-83756ce2f0d0?preset=page",
+          "large": "https://devin.aks.ac.kr/image/1602289c-d83a-44f7-a72c-83756ce2f0d0?preset=orig",
+          "width": 1200,
+          "height": 802,
+          "alt": "나뭇잎 사이로 돌축대 위의 초가지붕 정자와 난간이 보이고 뒤에 긴 담이 있다",
+          "focus": "47% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0013811",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[담양 소쇄원 대봉대 후측면] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "1984년 오곡문 담: 돌 박은 흙담과 기와, 담 아래 넓적한 돌로 괸 틈",
+          "thumb": "https://devin.aks.ac.kr/image/b3248478-11e4-4a27-9c1a-67272cc18d35?preset=page",
+          "large": "https://devin.aks.ac.kr/image/b3248478-11e4-4a27-9c1a-67272cc18d35?preset=orig",
+          "width": 1200,
+          "height": 975,
+          "alt": "'五曲門' 글씨가 있는 기와 얹은 흙돌담과 그 아래 큰 돌, 앞의 흙마당, 뒤의 짙은 숲",
+          "focus": "65% 65%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0013811",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[담양 소쇄원 오곡문] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "1984년 담장 세부: 크고 작은 돌과 황토, 겹친 기와, 흰 바탕의 '소쇄처사양공지려' 글씨",
+          "thumb": "https://devin.aks.ac.kr/image/1dd9d16b-bcc1-409f-9eac-b36026d2a671?preset=page",
+          "large": "https://devin.aks.ac.kr/image/1dd9d16b-bcc1-409f-9eac-b36026d2a671?preset=orig",
+          "width": 1196,
+          "height": 1200,
+          "alt": "비스듬히 이어지는 기와 얹은 흙돌담에 한자를 쓴 흰 판이 있고 앞에는 풀밭, 뒤에는 나무가 있다",
+          "focus": "45% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0013811",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[담양 소쇄원 소쇄처사양공지려] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "스승 조광조가 훈구파에게 몰려 유배되자, 양산보는 세상의 뜻을 버리고 고향으로 내려왔다. 그는 계곡 물줄기를 중심에 두고 담과 건물을 앉혀 소쇄원을 가꾸었다. 물은 담 아래 구멍으로 들어와 바위 위를 갈지자로 다섯 번 돌아 흐른다. 주인이 머무는 제월당과 사랑방 구실을 한 광풍각의 이름은, 송나라 황정견이 주돈이의 사람됨을 평한 '광풍제월'이라는 말에서 따왔다.",
+      "facts": [
+        "소쇄원은 양산보(1503~1557)가 조성한 정원이다. 백과사전은 조성 시기를 그가 은둔한 1520년에서 1557년 사이로 본다.",
+        "2008년 5월 2일 명승으로 지정되었다.",
+        "계류를 중심축으로 한 계단식(노단식) 정원이지만 구성은 비대칭적인 산수원림이다. 애양단, 오곡문, 제월당, 광풍각 구역으로 나뉜다.",
+        "애양단은 김인후가 지은 소쇄원 48영의 시제를 따서 송시열이 붙인 이름이다.",
+        "'오곡'은 주변 암반 위로 계류가 갈지자 모양으로 다섯 번 돌아 흘러 내려간다는 뜻이다. 담 아래 구멍이 계류가 들어오는 수문 구실을 한다.",
+        "제월당 구역은 주인을 위한 사적 공간이고, 광풍각 구역은 사랑방 기능의 공간이다.",
+        "'제월'과 '광풍'은 송나라 황정견이 주돈이의 사람됨을 '광풍제월'에 빗대어 평한 데서 유래했다.",
+        "흙으로 메움을 하고 기와지붕을 얹은 직선의 흙돌담이 외부와 경계를 이룬다.",
+        "대봉대는 계류 쪽으로 튀어나온 작은 축대이며, 그 위 삿갓지붕 모정은 근래에 복원한 것이다.",
+        "당시의 건물은 임진왜란 때 불탔고 뒤에 고쳐 지었다. 백과사전은 현재 2동이 남아 있다고 적는다.",
+        "1755년 목판화 소쇄원도에는 바위 다리와 물레방아 등이 기록되어 있어 원형을 살피는 중요한 자료가 된다."
+      ],
+      "design": [
+        "벽을 거의 트고 가는 나무 기둥으로 세운 건물을 돌축대 위에 올려, 짙은 숲에서 기와지붕 선이 떠 보이게 한다.",
+        "크기가 다른 돌을 누런 흙에 박고 기와를 얹은 담을 길게 뻗어 화면을 나눈다. 담 아래는 물길처럼 비워 둔다."
+      ],
+      "caution": [
+        "사진은 1984년, 1986년 것과 연도 미상이 섞여 있어 지금 모습과 다를 수 있다.",
+        "처음 건물은 임진왜란 때 불탔다. 지금 건물은 뒤에 고쳐 지은 것이고, 초가 모정은 근래 복원했다.",
+        "사진 속 관람객과 제월당 오른쪽의 흰 벽 건물 같은 현대 요소는 옮기지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 담양 소쇄원",
+          "url": "https://encykorea.aks.ac.kr/Article/E0013811"
+        },
+        {
+          "label": "국가유산포털, 담양 소쇄원",
+          "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=15&ccbaAsno=00400000&ccbaCtcd=36"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
