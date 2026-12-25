@@ -7090,6 +7090,200 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "muye-dobo-tongji",
+      "title": "무예도보통지",
+      "subtitle": "정조 때 펴낸 그림 있는 무예서",
+      "category": [
+        "weapon",
+        "character"
+      ],
+      "topic": [
+        "군사"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "흰색",
+        "검정",
+        "갈색"
+      ],
+      "material": [
+        "종이"
+      ],
+      "mood": [
+        "단정함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/044061d7-afa8-47cb-8c72-88a66ab65018?preset=orig",
+        "large": "https://devin.aks.ac.kr/image/044061d7-afa8-47cb-8c72-88a66ab65018?preset=orig",
+        "width": 803,
+        "height": 1200,
+        "alt": "바랜 종이에 칼을 든 작은 인물들이 여러 줄로 그려지고, 구불구불한 선이 인물 사이를 잇는 목판 그림",
+        "focus": "50% 30%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0023743",
+        "caption": "본국검 총도의 시작 쪽('起'): 선을 따라가며 긴 칼의 자세가 바뀌는 순서"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "http://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[무예도보통지 / 본국검보총도] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "본국검 총도의 끝나는 쪽('終'): 제자리에서 도는 고리 선과 외발로 선 자세",
+          "thumb": "https://devin.aks.ac.kr/image/ce0caae3-1d85-4916-88d2-3c67f92e4b89?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/ce0caae3-1d85-4916-88d2-3c67f92e4b89?preset=orig",
+          "width": 815,
+          "height": 1200,
+          "alt": "칼을 든 인물들이 굽은 선과 동그란 고리를 따라 배치되고 인물마다 한자 자세 이름이 붙은 목판 그림",
+          "focus": "50% 35%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0023743",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[무예도보통지 / 본국검보총도] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "권법(맨손 무예) 총도: 발차기, 앉은 자세, 둘이 맞서 잡는 동작. 좌우가 뒤집힌 사진이라 한자가 거꾸로 보인다",
+          "thumb": "https://devin.aks.ac.kr/image/662d3088-b180-4ffd-9b04-cbefdf366e66?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/662d3088-b180-4ffd-9b04-cbefdf366e66?preset=orig",
+          "width": 780,
+          "height": 1200,
+          "alt": "맨손의 인물들이 일곱 줄에 걸쳐 여러 자세를 취한 목판 그림. 아래 줄에는 두 사람씩 엉켜 있다",
+          "focus": "50% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0074278",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[무예도보통지 / 권법총도] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "편곤 총도: 두 사람이 편과 곤을 나누어 잡고 맞서는 대련 순서. 도리깨처럼 끝마디가 꺾이는 쪽이 편이다",
+          "thumb": "https://devin.aks.ac.kr/image/4c60de0a-87d8-4132-91bb-8ab21e93a6fc?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/4c60de0a-87d8-4132-91bb-8ab21e93a6fc?preset=orig",
+          "width": 753,
+          "height": 1200,
+          "alt": "한자 번호가 붙은 열 장면에 긴 자루를 든 두 인물이 마주 서 있는 목판 그림",
+          "focus": "50% 35%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0074278",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[무예도보통지 / 편곤총도] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "표지: 갈색 종이에 '武藝圖譜 全'이라 세로로 쓰고 오른쪽을 실로 꿰맸다",
+          "thumb": "https://devin.aks.ac.kr/image/9f8e95ab-31d3-4ca7-aa40-a2a7c710b207?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/9f8e95ab-31d3-4ca7-aa40-a2a7c710b207?preset=orig",
+          "width": 742,
+          "height": 1200,
+          "alt": "낡은 갈색 책 표지에 검은 붓글씨 제목과 아래쪽 흰 번호표, 오른쪽 가장자리의 꿰맨 실",
+          "focus": "30% 30%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0019166",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[무예도보통지] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "'병기총서'가 시작되는 본문 쪽: 세로줄 칸에 맞춘 판짜기",
+          "thumb": "https://devin.aks.ac.kr/image/e0dd71f9-c975-450a-b2ce-6007bdcc9140?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/e0dd71f9-c975-450a-b2ce-6007bdcc9140?preset=orig",
+          "width": 635,
+          "height": 1200,
+          "alt": "테두리와 세로줄 안에 '兵技總叙'라는 제목과 한자 본문을 인쇄한 책장",
+          "focus": "50% 40%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0019166",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "http://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[무예도보통지] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "1790년 음력 4월, 실록은 『무예도보통지』가 완성되었다고 적는다. 선조 때 여섯 가지 무예를 담은 책이 나왔고, 장헌세자(사도세자)가 정사를 대신하던 때 열두 가지가 더해졌다. 아들 정조는 이를 스물네 가지로 넓히며 이덕무와 박제가에게 책을 엮게 했다. 장용영 장교 백동수는 기예를 직접 시험한 뒤 판에 새기는 일을 감독했다. 책 속의 작은 무사들은 선을 따라 자세를 바꾸며 칼과 맨손의 움직임을 이어 간다.",
+      "facts": [
+        "백과사전은 이 책이 4권 4책의 목판본이며 1790년(정조 14)에 완간되었다고 적는다. 『무예도보』, 『무예통지』로도 부른다.",
+        "한교의 『무예제보』와 1759년(영조 35)의 『무예신보』를 모아 보완한 책이다. 『무예제보』의 연도를 백과사전 '무예도보통지' 항목은 1598년, '무예24기' 항목은 1594년으로 적는다.",
+        "실록에 따르면 장용영에서 책을 인쇄해 올리고 각 군영에 반포했다. 책에는 언해 1권도 함께 들어갔다.",
+        "백과사전 '무예도보통지' 항목은 권별 무예가 23종으로 나뉘며, 등패에서 요도와 표창을 따로 세어 24기로 본다고 설명한다. 위키백과는 권2의 왜검교전을 따로 세어 24종으로 나눈다.",
+        "백과사전 '무예24기' 항목은 지상무예 18가지와 마상무예 6가지(기창, 마상월도, 마상쌍검, 마상편곤, 격구, 마상재)로 나눈다.",
+        "백과사전에 따르면 본국검은 허리에 차는 칼(요도)로 하며 32세로 이루어진다. 안법 6수, 격법 5수, 세법 4수, 자법 7수와 지검대적세 같은 기본자세 및 방어법이 들어 있다.",
+        "『동경잡기』에는 신라 소년 황창랑이 백제왕 앞에서 검무를 추다가 왕을 찔러 죽였다는 이야기가 전하며, 『무예도보통지』는 본국검이 그의 검술에서 생겨났다고 적는다. 백과사전은 신라 화랑이 쓰던 검술인지는 확실히 알 수 없다고 한다.",
+        "백과사전 '무예24기' 항목은 이 무예들이 구한말 구식 군대가 해산되기 전까지 나라의 군사 무예로 쓰였다고 설명한다."
+      ],
+      "design": [
+        "한 면에 같은 인물을 거듭 그리고 선으로 이어 동작 순서를 보여 준다. 콤보 안내 화면에 옮길 만하다.",
+        "외발 서기, 칼을 머리 위로 든 자세, 낮게 앉은 자세처럼 윤곽만으로 구분되는 실루엣을 동작 키프레임으로 쓴다."
+      ],
+      "caution": [
+        "목판 그림이라 복식과 무기의 색은 알 수 없다.",
+        "본국검을 신라 화랑의 실제 검술로 단정하지 않는다.",
+        "무예 가짓수는 세는 법에 따라 달라진다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 무예도보통지",
+          "url": "https://encykorea.aks.ac.kr/Article/E0019166"
+        },
+        {
+          "label": "한국민족문화대백과사전, 본국검",
+          "url": "https://encykorea.aks.ac.kr/Article/E0023743"
+        },
+        {
+          "label": "한국민족문화대백과사전, 무예24기",
+          "url": "https://encykorea.aks.ac.kr/Article/E0074278"
+        },
+        {
+          "label": "한국민족문화대백과사전, 편곤",
+          "url": "https://encykorea.aks.ac.kr/Article/E0059829"
+        },
+        {
+          "label": "조선왕조실록, 정조 14년 4월 29일 '《무예도보통지》가 완성되다'",
+          "url": "https://sillok.history.go.kr/id/kva_11404029_005"
+        },
+        {
+          "label": "조선왕조실록 위키, 무예도보통지",
+          "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EB%AC%B4%EC%98%88%EB%8F%84%EB%B3%B4%ED%86%B5%EC%A7%80(%E6%AD%A6%E8%97%9D%E5%9C%96%E8%AD%9C%E9%80%9A%E5%BF%97)"
+        },
+        {
+          "label": "위키백과, 무예도보통지",
+          "url": "https://ko.wikipedia.org/wiki/%EB%AC%B4%EC%98%88%EB%8F%84%EB%B3%B4%ED%86%B5%EC%A7%80"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
