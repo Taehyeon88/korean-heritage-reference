@@ -8329,6 +8329,163 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "jagyeongjeon-flower-wall",
+      "title": "자경전 꽃담과 십장생 굴뚝",
+      "subtitle": "대비의 처소를 두른 무늬 담장과 담이 된 굴뚝",
+      "category": [
+        "pattern",
+        "background"
+      ],
+      "topic": [
+        "궁중·의례",
+        "공예·예술"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "빨강",
+        "흰색",
+        "회색"
+      ],
+      "material": [
+        "흙·도자"
+      ],
+      "mood": [
+        "화려함",
+        "단정함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/9624fe58-f2a4-4cf3-b5d5-631932e4dc13?preset=page",
+        "large": "https://devin.aks.ac.kr/image/9624fe58-f2a4-4cf3-b5d5-631932e4dc13?preset=orig",
+        "width": 1200,
+        "height": 1146,
+        "alt": "눈 덮인 기와를 인 주황빛 벽돌 담. 위아래에 꺾인 선 띠를 두르고, 흰 바탕의 식물 그림 칸과 벽돌 무늬 칸이 번갈아 놓였다. 담 뒤로 단청한 전각이 보인다",
+        "focus": "50% 70%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0064910",
+        "caption": "자경전 꽃담(1985년 이전 촬영): 식물 칸과 글자꼴 무늬 칸이 번갈아 놓인 배열"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[서울 경복궁 자경전 꽃담] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "꽃담을 비스듬히 본 모습(1983년 이전 촬영): 담 전체에 이어지는 칸의 리듬. 앞에 검은 난간이 있다",
+          "thumb": "https://devin.aks.ac.kr/image/21e352a3-4a21-4bf2-9332-e3c30c3f6c7c?preset=page",
+          "large": "https://devin.aks.ac.kr/image/21e352a3-4a21-4bf2-9332-e3c30c3f6c7c?preset=orig",
+          "width": 1200,
+          "height": 802,
+          "alt": "기와를 인 긴 벽돌 담에 흰 바탕의 식물 그림 칸들과 벽돌 무늬 칸들이 이어지고, 뒤로 기와지붕과 나무가 보인다",
+          "focus": "60% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0002448",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[서울 경복궁 자경전 꽃담의 문양] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "십장생 굴뚝(1986년 이전 촬영): 가운데 긴 화면, 위아래의 네모 부조, 지붕 위에 늘어선 연가",
+          "thumb": "https://devin.aks.ac.kr/image/f949ba04-5e87-4fe2-b7e4-a9dadc2793a4?preset=page",
+          "large": "https://devin.aks.ac.kr/image/f949ba04-5e87-4fe2-b7e4-a9dadc2793a4?preset=orig",
+          "width": 1189,
+          "height": 1200,
+          "alt": "주황빛 벽돌 굴뚝 벽 가운데 흰 화면에 소나무, 사슴, 학, 대나무, 연꽃, 포도가 돋아 있다. 위에는 부조 세 개, 아래에는 짐승 부조 두 개가 있고 지붕에 작은 검은 연가가 열 개 있다",
+          "focus": "50% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0002449",
+          "license": {
+            "name": "공공누리 자유이용 (제0유형)",
+            "url": "https://www.kogl.or.kr/info/license.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": false,
+            "shareAlike": false,
+            "credit": "[서울 경복궁 자경전 십장생 굴뚝 문양] 한국민족문화대백과사전, 배**"
+          }
+        },
+        {
+          "caption": "담이 두르는 자경전(2018년 이전 촬영): 긴 전각 오른쪽에 높은 돌기둥 위 누각이 붙어 있다",
+          "thumb": "https://devin.aks.ac.kr/image/7ac1bdef-88f6-4105-925b-2d50ba4198a6?preset=page",
+          "large": "https://devin.aks.ac.kr/image/7ac1bdef-88f6-4105-925b-2d50ba4198a6?preset=orig",
+          "width": 1200,
+          "height": 800,
+          "alt": "넓은 흙 마당 뒤에 녹색 창호와 붉은 기둥의 긴 전각이 있고 오른쪽에 누각이 이어져 있다",
+          "focus": "55% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0002448",
+          "license": {
+            "name": "공공누리 자유이용 (제0유형)",
+            "url": "https://www.kogl.or.kr/info/license.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": false,
+            "shareAlike": false,
+            "credit": "[서울 경복궁 자경전 정측면] 한국민족문화대백과사전, 문화재청"
+          }
+        }
+      ],
+      "summary": "고종 때 경복궁을 다시 지으면서 임금의 양어머니 조대비를 위해 자경전을 세웠다. 불에 타 사라졌다가 1888년 다시 선 이 대비의 처소에는 붉은 벽돌 꽃담이 둘렸다. 담에는 꽃과 나무를 담은 네모 그림과 글자 무늬가 줄지어 있다. 뒤뜰에서는 샛담 한 부분이 그대로 굴뚝이 된다. 해와 구름, 소나무와 사슴, 학과 거북이 한 화면에 모였는데, 백과사전은 조대비의 만수무강을 빌어 만든 것으로 보인다고 적는다.",
+      "facts": [
+        "자경전은 경복궁의 대비 침전으로 신정왕후 조대비를 위해 지었다. 지은 해는 출처마다 다르다. 백과사전의 자경전 항목은 1867년(고종 4), 십장생 굴뚝 항목은 1865년(고종 2), 국가유산청 월간지는 1868년(고종 5)이라고 적는다. 자경전 항목은 두 번의 화재로 소실된 것을 1888년(고종 25)에 중건했다고 적는다.",
+        "십장생 굴뚝은 뒤뜰 샛담의 일부를 굴뚝으로 만든 것이다. 뒷마당 쪽 외벽 가운데를 긴 네모로 나누고 벽돌로 무늬를 짜 맞춘 뒤 회를 발랐다. 벽면은 너비 381cm, 높이 236cm, 두께 65cm이며 1985년 보물로 지정되었다.",
+        "백과사전이 드는 화면의 소재는 해, 산, 구름, 바위, 소나무, 대나무, 거북, 사슴, 학, 연꽃, 불로초 등이다. 백세시대 기사는 화폭 왼쪽에 국화와 소나무·사슴이, 오른편에 포도·연실·석류가 있다고 적는다.",
+        "백과사전은 화면 위 가운데에 용문전, 좌우에 영지를 문 학문전, 맨 아래에 벽사상, 꼭대기에 점토 연가를 두었다고 적는다. 백세시대 기사는 위 가운데를 나티, 아래를 불가사리로 알려진 서수라고 적는다.",
+        "2022년 6월 연합뉴스 보도에 따르면 노재현 우석대 교수는 학술지 논문에서 이 화면의 문양이 기존에 알려진 15종 안팎보다 많은 20종이라고 보았다.",
+        "국가유산청 월간지는 자경전 서쪽 담장 바깥벽을 매화, 천도, 모란, 국화, 대나무, 나비, 연꽃 등을 색 벽돌로 장식했다고 설명한다.",
+        "백과사전이 실은 일제강점기 사진 설명에는 서쪽 꽃담의 문양과 함께 萬, 年, 春, 長, 樂, 歲, 疆 등의 글자가 나온다.",
+        "2024년 오준영의 논문은 1929년 조선박람회를 준비하며 담장을 헐었다가 되쌓는 과정에서 꽃담의 문양이 바뀌거나 사라졌을 가능성이 높다고 본다."
+      ],
+      "design": [
+        "벽돌색 바탕에 밝은 줄눈으로 꺾은선 띠를 위아래에 두르고, 흰 식물 칸과 기하 글자 칸을 번갈아 놓으면 긴 배경에 쓸 반복 리듬이 된다.",
+        "굴뚝은 긴 흰 화면 하나에 여러 소재를 채우고 위아래에 작은 네모 부조를 대칭으로 둔 구도다."
+      ],
+      "caution": [
+        "굴뚝 화면은 왼쪽이 소나무, 오른쪽이 포도다. 좌우가 뒤집힌 사진이 있으니 방향을 확인한다.",
+        "지금 꽃담의 무늬가 처음 그대로라고 단정하지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 경복궁 자경전",
+          "url": "https://encykorea.aks.ac.kr/Article/E0002448"
+        },
+        {
+          "label": "한국민족문화대백과사전, 경복궁 자경전 십장생 굴뚝",
+          "url": "https://encykorea.aks.ac.kr/Article/E0002449"
+        },
+        {
+          "label": "한국민족문화대백과사전, 화초담",
+          "url": "https://encykorea.aks.ac.kr/Article/E0064910"
+        },
+        {
+          "label": "국가유산청 월간 국가유산사랑, 경복궁 자경전",
+          "url": "https://www.khs.go.kr/cop/bbs/selectBoardArticle.do?nttId=81867&bbsId=BBSMSTR_1008&mn=NS_01_09_01"
+        },
+        {
+          "label": "백세시대, 굴뚝에 장식된 십장생도",
+          "url": "http://www.100ssd.co.kr/news/articleView.html?idxno=18176"
+        },
+        {
+          "label": "연합뉴스(다음), 자경전 십장생굴뚝 문양 20종",
+          "url": "https://v.daum.net/v/EbpoGQW1jK?f=p"
+        },
+        {
+          "label": "KoreaScience, 경복궁 자경전 꽃담의 내력과 도상 구성에 관한 재고(오준영, 2024)",
+          "url": "https://koreascience.or.kr/article/JAKO202459245749662.page?lang=ko"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
