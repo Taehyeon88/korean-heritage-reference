@@ -7792,6 +7792,157 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "deoksugung-jeonggwanheon-seokjojeon",
+      "title": "덕수궁 정관헌과 석조전",
+      "subtitle": "대한제국 궁궐에 지은 전통·서양 절충 건물과 서양식 돌 궁전",
+      "category": [
+        "background"
+      ],
+      "topic": [
+        "궁중·의례"
+      ],
+      "era": [
+        "근대"
+      ],
+      "tradition": "고증",
+      "color": [
+        "흰색",
+        "초록",
+        "검정",
+        "회색"
+      ],
+      "material": [
+        "목재",
+        "금속"
+      ],
+      "mood": [
+        "화려함",
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/afe9e599-6439-40be-8d6d-304b4448efed?preset=page",
+        "large": "https://devin.aks.ac.kr/image/afe9e599-6439-40be-8d6d-304b4448efed?preset=orig",
+        "width": 1200,
+        "height": 812,
+        "alt": "낮은 돌 기단 위의 긴 단층 건물. 가는 짙은 색 기둥이 줄지어 있고 기둥 사이 위쪽은 색칠한 투각 장식, 아래는 둥근 무늬가 든 난간이며 안쪽에 굵은 기둥이 보인다",
+        "focus": "55% 55%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0015361",
+        "caption": "정관헌: 바깥의 가는 기둥과 안쪽의 굵은 기둥, 색칠한 투각 장식, 무늬 난간"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "서울 덕수궁 중 정관헌 차양막 정측면, 한국학중앙연구원, 한국민족문화대백과사전, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "석조전 정면: 좌우 대칭의 긴 기둥 줄, 가운데 삼각 박공, 앞의 분수 정원",
+          "thumb": "https://devin.aks.ac.kr/image/76b436eb-dcdb-4ba8-befa-dc8dcf9efab4?preset=page",
+          "large": "https://devin.aks.ac.kr/image/76b436eb-dcdb-4ba8-befa-dc8dcf9efab4?preset=orig",
+          "width": 1200,
+          "height": 800,
+          "alt": "흰빛 돌로 지은 3층 건물 정면에 기둥이 늘어서고 가운데에 삼각형 박공이 있다. 앞에는 물을 뿜는 분수와 잔디가 있고 뒤로 현대 고층 건물이 보인다",
+          "focus": "50% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0015361",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "서울 덕수궁 중 석조전 정면, 한국학중앙연구원, 한국민족문화대백과사전, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "석조전의 기둥과 박공: 소용돌이 모양 기둥머리, 세로 홈, 박공 속 돋을새김",
+          "thumb": "https://devin.aks.ac.kr/image/967fd8a0-8ae7-4059-99c9-6677816f188b?preset=page",
+          "large": "https://devin.aks.ac.kr/image/967fd8a0-8ae7-4059-99c9-6677816f188b?preset=orig",
+          "width": 1200,
+          "height": 800,
+          "alt": "아래에서 올려다본 홈 파인 돌기둥들과 삼각형 박공, 기둥 머리는 양쪽이 소용돌이 모양으로 말려 있다",
+          "focus": "50% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0015365",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "서울 덕수궁 중 석조전 이오니아식 기둥과 박공, 한국학중앙연구원, 한국민족문화대백과사전, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "석조전 정측면: 높은 기단, 바깥 계단, 2개 층을 꿰는 기둥과 뒤로 물러난 벽",
+          "thumb": "https://devin.aks.ac.kr/image/5b8fbd9e-d4d4-46cf-bc8c-a564aa39e649?preset=page",
+          "large": "https://devin.aks.ac.kr/image/5b8fbd9e-d4d4-46cf-bc8c-a564aa39e649?preset=orig",
+          "width": 1200,
+          "height": 795,
+          "alt": "소나무 가지 너머로 비스듬히 본 석조 건물. 기단 위로 긴 기둥이 늘어서고 층 사이에 돌난간이 있으며 왼쪽과 오른쪽에 돌계단이 있다",
+          "focus": "55% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0015365",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "서울 덕수궁 중 석조전 정측면, 한국학중앙연구원, 한국민족문화대백과사전, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "덕수궁의 정관헌은 고종이 다과를 들고 음악을 듣던 곳으로 널리 알려져 있지만, 정확한 쓰임은 확실하지 않다고도 한다. 1900년 선원전이 불타자 새로 짓는 동안 태조의 어진을 이곳에 모시기도 했다. 같은 궁의 석조전은 황제와 황후의 침실까지 갖추도록 설계되어 1910년에 완성되었다. 광복 뒤에는 이 돌집에서 미소공동위원회가 열렸고, 6·25 전쟁 때는 내부가 불탔다.",
+      "facts": [
+        "정관헌: 함녕전 북서쪽 언덕에 있는 건물로, 전통 요소와 서양 요소를 절충해 설계했다. 지은 때를 백과사전 양관 항목은 1897~1900년의 중건 과정으로, 실록위키는 1897년에서 1901년 사이로 본다.",
+        "정관헌의 설계자는 확정되지 않았다. 러시아인 사바틴이 설계했다는 설이 있으나 실록위키는 확실한 증거가 없다고 한다.",
+        "정관헌의 쓰임: 백과사전은 고종이 다과를 들고 음악을 감상하던 곳이며 한때 태조·고종·순종의 영정을 봉안했다고 한다. 한국학중앙연구원의 다른 위키는 용도가 확실하지 않고 실록에는 어진 관련 기사만 있으며, 다과와 음악 이야기는 널리 알려진 설명이라고 적는다.",
+        "정관헌의 지금 구조: 조적식 벽체에 석조 기둥을 세우고, 바깥에 가는 목조 기둥을 둘러 퇴를 두었다. 안두리기둥이 받친 부분에는 팔작지붕을 씌웠다. 기단 동·서·남면에는 구리 난간을 둘렀고, 난간동자기둥 위에는 나무를 깎은 코린트식 오더를 기둥머리까지 세우고, 그 위 네모난 나무 기둥에 꽃병 새김과 식물 무늬 투각을 더했다. 실록위키는 옛 사진을 근거로, 원래는 벽돌로 둘러싸여 있었고 일제강점기에 외벽이 개조되어 1938년에는 이미 기둥 사이에 벽이 없었다고 본다.",
+        "석조전: 1900년에서 1910년에 걸쳐 지은 3층 석조건물이다. 설계자는 영국인 하딩이며, 서울신문은 설계한 해를 1898년으로 적는다.",
+        "석조전의 크기를 백과사전은 정면 54m, 너비 31m라고 하고, 서울신문은 길이 54.2m, 높이 31m라고 한다.",
+        "석조전은 신고전주의 양식으로, 높은 기단 위에 열주랑을 두고 정면과 양 측면 현관에 박공을 올렸다. 기둥 양식을 백과사전 본문은 도리스식이라 하지만, 같은 항목의 사진 설명은 이오니아식 기둥이라 적는다.",
+        "석조전의 1층은 시중드는 사람의 거실, 2층은 접견실과 홀, 3층은 황제와 황후의 침실·거실·욕실·담화실 등으로 설계되었다.",
+        "석조전에서는 광복 뒤 미소공동위원회가 열렸다. 6·25 전쟁 중 내부가 불탔고, 1986년까지 국립현대미술관으로 쓰였다. 2009년 시작한 복원 공사를 거쳐 2014년 대한제국역사관으로 공개되었다."
+      ],
+      "design": [
+        "정관헌은 낮고 긴 수평 지붕, 겹줄 기둥, 그늘진 안쪽으로 깊이를 만든다. 색칠한 투각 띠와 둥근 무늬 난간을 위아래 장식 띠로 쓴다.",
+        "석조전은 좌우 대칭, 삼각 박공, 반복되는 흰 기둥으로 전통 목조 전각과 뚜렷이 대비된다."
+      ],
+      "caution": [
+        "정관헌을 고종이 커피 마시던 곳으로 단정하지 않는다. 다과 이야기도 확실하지 않다.",
+        "사진 뒤의 고층 건물은 지금 것이다. 백과사전은 일본인이 석조전 남쪽에 서양식 연못을 만들었다고 하니, 분수 정원을 대한제국 장면에 그대로 넣지 않는다.",
+        "정관헌의 트인 모습은 외벽이 바뀐 뒤의 것이다. 대한제국 때는 벽돌로 둘러싸였던 것으로 보인다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 덕수궁 양관",
+          "url": "https://encykorea.aks.ac.kr/Article/E0015365"
+        },
+        {
+          "label": "한국민족문화대백과사전, 덕수궁",
+          "url": "https://encykorea.aks.ac.kr/Article/E0015361"
+        },
+        {
+          "label": "한국학중앙연구원 실록위키, 정관헌",
+          "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EC%A0%95%EA%B4%80%ED%97%8C(%E9%9D%9C%E8%A7%80%E8%BB%92)"
+        },
+        {
+          "label": "한국학중앙연구원 교육용 위키, 정관헌",
+          "url": "https://dh.aks.ac.kr/~dh_edu/wiki/index.php/%EC%A0%95%EA%B4%80%ED%97%8C"
+        },
+        {
+          "label": "서울신문, 석조전 복원 공개(2014)",
+          "url": "https://www.seoul.co.kr/news/life/2014/10/08/20141008019006"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
