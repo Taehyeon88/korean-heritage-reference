@@ -6446,6 +6446,135 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "yeondeunghoe",
+      "title": "연등회",
+      "subtitle": "등불을 밝혀 복을 비는 불교 행사, 고려의 국가 행사에서 오늘의 연등행렬까지",
+      "category": [
+        "event",
+        "background"
+      ],
+      "topic": [
+        "설화·신앙",
+        "놀이·공연"
+      ],
+      "era": [
+        "고려",
+        "조선 전기",
+        "조선 후기",
+        "현대"
+      ],
+      "tradition": "재현",
+      "color": [
+        "빨강",
+        "노랑",
+        "흰색"
+      ],
+      "material": [
+        "종이"
+      ],
+      "mood": [
+        "화려함",
+        "신비로움"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/775aaf6e-fd57-4983-8769-e47c4b4e5a11?preset=page",
+        "large": "https://devin.aks.ac.kr/image/775aaf6e-fd57-4983-8769-e47c4b4e5a11?preset=orig",
+        "width": 1200,
+        "height": 797,
+        "alt": "밤의 절 마당을 불 켜진 등 수백 개가 채우고, 오른쪽 큰 나무에도 작은 등이 점점이 달려 있다. 왼쪽 법당에는 '대웅전' 편액과 '부처님 오신날 법요식' 현수막이 걸려 있다",
+        "focus": "50% 60%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0004800",
+        "caption": "현대의 초파일 밤(현수막에 불기 2528년): 바닥을 덮은 등의 면, 나무에 흩뿌린 점 같은 등, 어두운 처마"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[초파일] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "현대의 낮 법요식: 분홍·빨강·노랑·흰 꽃등과 각진 흰 등을 줄에 매어 늘어놓은 모습",
+          "thumb": "https://devin.aks.ac.kr/image/4ca9eb50-eeeb-4ba3-abf7-cbcfab58e5dc?preset=page",
+          "large": "https://devin.aks.ac.kr/image/4ca9eb50-eeeb-4ba3-abf7-cbcfab58e5dc?preset=orig",
+          "width": 1200,
+          "height": 783,
+          "alt": "낮의 절 마당에 여러 색 등이 줄줄이 매달려 있고 그 사이에 사람들이 모여 앉아 있다. 왼쪽 법당에 '부처님 오신날 법요식' 현수막이 걸려 있다",
+          "focus": "50% 65%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0036751",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[연등회] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "유네스코 등재 페이지의 연등회 사진(링크)",
+          "page": "https://ich.unesco.org/en/RL/yeondeunghoe-lantern-lighting-festival-in-the-republic-of-korea-00882"
+        }
+      ],
+      "summary": "1102년 9월, 고려의 궁궐에서 신호사까지 가는 길에 수만 개의 등이 걸렸다. 연등은 태조가 훈요에서 지극히 바라는 바라고 남긴 행사였고, 성종 때 멈췄다가 현종 때 되살아났다. 초파일을 앞둔 고려의 아이들은 종이를 오려 대나무에 기를 만들어 달고 성안을 돌며 등불에 쓸 쌀과 베를 구했는데, 이를 '호기'라 했다. 정월과 2월의 보름을 밝히던 등불은 뒷날 사월 초파일로도 번졌고, 오늘날에는 부처님오신날을 앞두고 서울 종로를 연등 행렬이 지난다.",
+      "facts": [
+        "시작을 두고 설명이 다르다. 백과사전은 551년(진흥왕 12) 팔관회의 개설과 함께 국가 행사로 열리게 되었다고 하고, 국가유산청 자료는 통일신라인 9세기에 이미 확인된다고 적는다.",
+        "우리역사넷에 따르면 고려 태조는 훈요에서 \"짐이 지극히 원하는 바는 연등과 팔관에 있다\"고 했다.",
+        "백과사전에 따르면 고려 초에는 정월 15일에 열었고, 987년(성종 6)에 멈췄다가 현종 때 2월 15일로 다시 열어 고려 멸망 때까지 이어졌다. 우리역사넷의 사료는 1010년 윤2월에 연등회를 복구했다고 적는다.",
+        "백과사전은 1102년(숙종 7) 9월 궁궐에서 신호사까지의 길에 수만 개의 등을 달았고, 1296년에는 공주가 신효사에서 주옥으로 만든 등으로 연등했다고 전한다.",
+        "사월 초파일 연등의 최초 기록을 백과사전은 의종 때 백선연의 4월 8일 점등으로 들고, 공민왕 때부터 서민층까지 퍼졌다고 적는다. 조선왕조실록사전은 1245년 최이가 4월 8일로 옮기면서 상원의 등석이 사라졌다고 설명한다.",
+        "호기는 아이들이 등불 비용이나 재료를 구하던 풍속이다. 백과사전 연등회 항목은 한 달 전부터, 관등놀이 항목은 초파일 며칠 전부터라고 적는다. 관등놀이 항목은 물고기 껍질로 북을 지었다고도 한다.",
+        "조선에서는 1415년(태종 15)에 초파일 연등을 중지시켰다. 뒤의 관등 행사는 민간에서 이어졌다고 백과사전은 설명한다.",
+        "집에서는 마당에 긴 장대(등간)를 세우고 꼭대기에 꿩 꼬리털을 꽂고 오색 비단 깃발을 늘어뜨렸다.",
+        "등은 마늘·연꽃·수박·학·잉어 모양 등으로 만들었다. 나무나 대나무 살에 종이를 바른 것이 많고 천을 바르기도 했다. 주마등은 안에서 짐승 모양 종이가 돌아 그림자가 사냥하는 것처럼 보였다.",
+        "2012년에 국가무형문화재(현 국가무형유산)로 지정되었고 2020년 12월 유네스코 인류무형문화유산에 올랐다. 유네스코는 아기 부처를 씻기는 의식, 등을 든 행렬, 함께하는 놀이의 순서를 소개한다."
+      ],
+      "design": [
+        "바닥을 빽빽이 덮은 등, 나무 위의 점 같은 등, 처마 밑 한 줄의 등으로 빛의 층을 셋으로 나눈다.",
+        "둥근 꽃등(분홍·빨강·노랑·흰색)과 각진 흰 등을 섞고 아래에 색 꼬리표를 늘어뜨린다.",
+        "긴 장대에 깃털과 오색 깃발, 줄줄이 매단 등을 세우면 마을 야경의 윤곽이 된다."
+      ],
+      "caution": [
+        "사진은 현대의 절 행사다. 현수막, 건물, 옷차림을 고려 장면에 옮기지 않는다.",
+        "고려의 연등회는 정월·2월 보름 행사였던 때가 길다. 언제나 초파일 행사로 그리지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 연등회",
+          "url": "https://encykorea.aks.ac.kr/Article/E0036751"
+        },
+        {
+          "label": "한국민족문화대백과사전, 관등놀이",
+          "url": "https://encykorea.aks.ac.kr/Article/E0004800"
+        },
+        {
+          "label": "우리역사넷, 사료로 본 한국사(연등회와 팔관회)",
+          "url": "https://contents.history.go.kr/front/hm/view.do?treeId=010404&tabId=01&levelId=hm_067_0020"
+        },
+        {
+          "label": "우리역사넷, 한국문화사(고려 태조와 연등·팔관)",
+          "url": "https://contents.history.go.kr/mobile/km/view.do?levelId=km_017_0050_0020_0010"
+        },
+        {
+          "label": "조선왕조실록사전, 등석",
+          "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EB%93%B1%EC%84%9D(%E7%87%88%E5%A4%95)"
+        },
+        {
+          "label": "공공데이터포털, 국가유산청 국가무형유산 기록화영상 연등회",
+          "url": "https://www.data.go.kr/data/15161902/fileData.do?format=md"
+        },
+        {
+          "label": "UNESCO, Yeondeunghoe, lantern lighting festival",
+          "url": "https://ich.unesco.org/en/RL/yeondeunghoe-lantern-lighting-festival-in-the-republic-of-korea-00882"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
