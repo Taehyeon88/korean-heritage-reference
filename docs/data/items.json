@@ -2762,6 +2762,183 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "bujeok",
+      "title": "부적판",
+      "subtitle": "수리와 짐승을 양면에 새긴 나무 부적판",
+      "category": [
+        "effect",
+        "pattern"
+      ],
+      "topic": [
+        "설화·신앙"
+      ],
+      "era": [
+        "근대"
+      ],
+      "tradition": "고증",
+      "color": [
+        "검정",
+        "갈색",
+        "빨강"
+      ],
+      "material": [
+        "목재",
+        "종이"
+      ],
+      "mood": [
+        "신비로움"
+      ],
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image//PS01001001/ssu000/2019/0925112528475/700/ssu009579-000-90000.jpg",
+        "large": "https://www.museum.go.kr/relic_image//PS01001001/ssu000/2019/0925112528475/700/ssu009579-000-90000.jpg",
+        "width": 525,
+        "height": 700,
+        "alt": "회색 배경에 선 검은 나무판. 위에는 날개를 편 수리, 아래에는 줄무늬 짐승이 있고, 그 사이와 오른쪽 위에 꽃, 오른쪽 가운데에 네모난 도장 모양이 새겨져 있다. 꼭대기에 작은 구멍이 있다",
+        "focus": "50% 50%",
+        "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=2161",
+        "caption": "한 면 전체: 날개를 편 수리를 위에, 줄무늬 짐승을 아래에 쌓은 세로 구도. 꼭대기에 구멍이 있다"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "부적판(신수9579), 국립중앙박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "같은 판의 다른 면: 옆으로 선 수리와 점무늬 짐승의 얼굴, 새김 선으로 깃과 털을 나눈 방식",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/ssu000/2019/0925112531806/700/ssu009579-000-90001.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/ssu000/2019/0925112531806/700/ssu009579-000-90001.jpg",
+          "width": 525,
+          "height": 700,
+          "alt": "검은 나무판에 옆을 향한 수리와 꽃, 아래쪽에 점무늬 짐승의 정면 얼굴이 새겨져 있다",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=2161",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "부적판(신수9579), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "위 나무판과 다른 자료인 삼재 부적: 머리 셋 달린 매를 누런 종이에 붉은색으로, 글자를 왼쪽에 세로로 배치",
+          "thumb": "https://devin.aks.ac.kr/image/5aea0f8e-66a9-4785-9170-e15b55d691c1?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/5aea0f8e-66a9-4785-9170-e15b55d691c1?preset=orig",
+          "width": 823,
+          "height": 1200,
+          "alt": "누런 종이의 붉은 테두리 안에 머리가 셋인 매가 바위에 서 있고 왼쪽에 한자와 부적 글자가 있다",
+          "focus": "55% 30%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0026787",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[삼재 부적] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "다른 삼재 부적: 세 머리를 겹쳐 그리고 한글 문구와 네모난 부적 글자를 칸에 나눠 넣었다",
+          "thumb": "https://devin.aks.ac.kr/image/3e0bce69-13a4-4564-a2d5-9d83313d24b7?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/3e0bce69-13a4-4564-a2d5-9d83313d24b7?preset=orig",
+          "width": 1013,
+          "height": 1200,
+          "alt": "붉은색으로 머리 셋 달린 새를 그리고 둘레에 '악귀불침' 같은 한글 칸과 미로 모양 글자를 배치한 종이",
+          "focus": "40% 30%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0026787",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[삼재 부적] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "글자만으로 짠 귀신불침부: 칸을 나눈 격자 안에 각진 획을 채운 붉은 구성",
+          "thumb": "https://devin.aks.ac.kr/image/448b0a4e-fde6-4148-a0ef-4815838cd4ac?preset=orig",
+          "large": "https://devin.aks.ac.kr/image/448b0a4e-fde6-4148-a0ef-4815838cd4ac?preset=orig",
+          "width": 775,
+          "height": 1200,
+          "alt": "맨 위에 '鬼神不侵符'라고 적고 아래를 칸으로 나눠 붉은 글자를 채운 세로 종이",
+          "focus": "50% 30%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0024533",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[귀신불침부] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "다른 자료인 삼재소멸부판(문화포털): 머리 셋 달린 수탉을 새긴, 부적을 찍는 목판",
+          "page": "https://culture.go.kr/tradition/traditionalUseOrigin.do?did=19707&gubun=&reffer=shape"
+        }
+      ],
+      "summary": "민간에서는 아홉 해마다 삼재라는 액운이 돌아온다고 믿었다. 조선 후기의 『동국세시기』에는 이를 막으려 매 세 마리를 그려 방문 위에 붙인다고 적혀 있다. 부적은 이렇게 액을 쫓고 복을 부른다고 믿은 그림과 글씨다. 국립중앙박물관에 있는 일제강점기의 검은 나무 부적판에는 양면에 짐승과 그 등에 탄 수리가 새겨져 있다. 위쪽 구멍은 끈으로 묶어 쓰려던 것으로 보인다고 한다. 다만 박물관 설명은 이 판을 삼재 부적용이라고 하지 않는다.",
+      "facts": [
+        "국립중앙박물관 소장 부적판(신수9579)은 나무로 만들었고 두께 1.4cm이며, 시대는 일제강점기로 분류되어 있다.",
+        "박물관은 이 판을 무속적인 그림을 새긴 일종의 부적판이라고 설명한다.",
+        "박물관 설명에 따르면 한 면에는 표범과 그 등에 탄 수리, 제비 등이, 다른 면에는 표범과 그 등에 탄 수리, 국화꽃, 낙관이 새겨져 있다.",
+        "박물관은 윗부분의 구멍을 끈으로 묶어 쓰기 위한 것으로 보인다고 설명한다.",
+        "한국민족문화대백과사전은 부적을 악귀를 쫓고 복을 가져다준다고 믿어 글씨, 그림, 기호 등을 그린 종이라고 정의한다.",
+        "부적은 경면주사나 영사를 기름이나 설탕물에 개어 괴황지나 누런 창호지에 그린다고 한다.",
+        "삼재는 띠에 따라 9년마다 돌아와 3년 동안 든다고 믿은 액운이다.",
+        "『동국세시기』는 세 마리 매를 그려 방문 위에 붙인다고 했고, 지금 풍속으로는 머리가 셋이고 몸이 하나인 매를 붉게 그려 붙이는 방식이 소개되어 있다."
+      ],
+      "design": [
+        "깃은 짧은 V자 칼자국, 털은 물결 선, 점무늬는 작은 고리를 빽빽이 새겨 검은 한 색 안에서 질감을 나눈다.",
+        "그림 윤곽을 따라 판 가장자리를 울퉁불퉁하게 깎고 위에 구멍 꼭지를 둔 세로 실루엣이다.",
+        "효과로 옮기면 누런 종이의 붉은 획에서 세 머리 매가 튀어나오는 연출이 된다."
+      ],
+      "caution": [
+        "이 판을 조선 유물이나 삼재 부적용으로 단정하지 않는다. 박물관은 일제강점기의 부적판으로만 설명한다.",
+        "함께 실은 종이 부적들은 이 판과 관계없는 다른 자료다. 박물관 설명에는 이 판으로 부적을 찍었다는 말이 없다.",
+        "부적의 효험은 믿음이다. 중국 도교 부적의 양식과 섞지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "국립중앙박물관, 부적판(신수9579)",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=2161"
+        },
+        {
+          "label": "한국민족문화대백과사전, 부적",
+          "url": "https://encykorea.aks.ac.kr/Article/E0024533"
+        },
+        {
+          "label": "한국민족문화대백과사전, 삼재",
+          "url": "https://encykorea.aks.ac.kr/Article/E0026787"
+        },
+        {
+          "label": "한국민속대백과사전, 삼재풀이",
+          "url": "https://folkency.nfm.go.kr/topic/detail/2305"
+        },
+        {
+          "label": "한국민족문화대백과사전, 동국세시기",
+          "url": "https://encykorea.aks.ac.kr/Article/E0016268"
+        },
+        {
+          "label": "문화포털 전통문양, 삼재소멸부판",
+          "url": "https://culture.go.kr/tradition/traditionalUseOrigin.do?did=19707&gubun=&reffer=shape"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
