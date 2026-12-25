@@ -1,5 +1,6 @@
-// 사람이 승인한 후보만 게시하거나, 게시된 자료를 후보로 바꾼다: node tools/publish.mjs <id> ...
+// 승인한 후보만 게시하거나, 게시된 자료를 후보로 바꾼다: node tools/publish.mjs <id> ...
 // 하나라도 문제가 있으면 아무것도 바꾸지 않는다.
+// reviewed는 사람이 직접 확인했다는 표시라 여기서 true로 바꾸지 않는다.
 import { stat, writeFile } from "node:fs/promises";
 import { checkCandidate, dataUrl, readJson, workUrl } from "./check.mjs";
 
@@ -27,7 +28,7 @@ for (const id of wanted) {
     if ((await stat(reviewFile)).mtimeMs < (await stat(candidateFile)).mtimeMs) add("검증한 뒤 후보가 바뀌었습니다. 다시 검증하세요");
     checkCandidate(candidate, tags, ids).forEach(add);
     const { evidence, tagSuggestions, notes, update, ...item } = candidate;
-    approved.push({ ...item, reviewed: true });
+    approved.push({ ...item, reviewed: false });
   } catch (error) {
     add(`후보나 검증 결과를 읽지 못했습니다 (${error.message})`);
   }
