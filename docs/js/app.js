@@ -40,6 +40,12 @@ function prepare(item) {
   return prepared;
 }
 
+/** 화면에 실을 수 있는 이미지. 대표 이미지가 있으면 맨 앞이다. 링크만 있는 원소는 빠진다. */
+const pictures = (item) => [
+  item.image && { ...item.image, license: item.rights },
+  ...(item.gallery ?? []).filter((entry) => entry.large),
+].filter(Boolean);
+
 /* ---------- 주소 ↔ 상태 ---------- */
 
 function readUrl() {
@@ -120,13 +126,14 @@ function buildControls() {
 }
 
 function thumbnail(item) {
-  if (!item.image) {
+  const [picture] = pictures(item);
+  if (!picture) {
     return h("span", { class: "thumb link-only" }, h("span", {}, "이미지는 원문에서 볼 수 있습니다"));
   }
-  const { thumb, alt, focus } = item.image;
+  const { thumb, alt, focus } = picture;
   return h("span", { class: "thumb" },
     h("img", {
-      src: thumb, alt, width: 500, height: 500, style: `object-position:${focus}`,
+      src: thumb, alt, width: 500, height: 500, style: focus && `object-position:${focus}`,
       loading: "lazy", onerror: (event) => event.target.closest(".thumb").classList.add("broken"),
     }));
 }
@@ -136,12 +143,11 @@ function card(item) {
     h("a", { class: "card", href: toUrl({ ...state, item: item.id }), "data-item": item.id },
       thumbnail(item),
       h("span", { class: "card-title" }, item.title),
-      h("span", { class: "card-meta" }, item.era.join(", ")),
-      gradeBadge(item)));
+      h("span", { class: "card-meta" }, item.era.join(", "))));
 }
 
-const gradeBadge = (item) =>
-  h("span", { class: `badge grade-${["사용 가능", "조건부", "참고만"].indexOf(item.license)}` }, item.license);
+const gradeBadge = (grade) =>
+  h("span", { class: `badge grade-${["사용 가능", "조건부", "참고만"].indexOf(grade)}` }, grade);
 
 function syncList() {
   const found = items.filter((item) => matches(item));
@@ -212,9 +218,97 @@ function copyButton(text) {
   return button;
 }
 
+function openZoom({ large, width, height, alt, caption, license }) {
+  for (const [key, value] of Object.entries({ src: large, width, height, alt })) $("zoom-image").setAttribute(key, value);
+  $("zoom-caption").textContent = caption ?? "";
+  $("zoom-credit").textContent = license.credit ?? "";
+  $("zoom").showModal();
+}
+
+/** 큰 이미지와 그 아래의 작은 이미지 버튼, 링크만 있는 이미지 칸. 고른 이미지는 주소에 남기지 않는다. */
+function gallery(item) {
+  const shown = pictures(item);
+  const links = (item.gallery ?? []).filter((entry) => !entry.large);
+  const many = shown.length > 1;
+  let chosen = 0;
+  let hero;
+
+  // 설명을 모두 같은 자리에 겹쳐 두어, 이미지를 바꿔도 아래 내용이 움직이지 않게 한다.
+  const captions = shown.map(({ caption, license }) =>
+    h("div", {}, caption && h("p", { class: "caption" }, caption), h("p", { class: "credit" }, license.credit)));
+  const buttons = many ? shown.map((picture, index) =>
+    h("button", {
+      type: "button", class: "pick", "aria-label": `이미지 ${index + 1}: ${picture.caption ?? picture.alt}`,
+      onclick: () => choose(index),
+    }, h("img", { src: picture.thumb, alt: "", style: picture.focus && `object-position:${picture.focus}`, loading: "lazy" }))) : [];
+
+  function choose(index) {
+    chosen = index;
+    const { large, width, height, alt } = shown[index];
+    for (const [key, value] of Object.entries({ src: large, width, height, alt })) hero.setAttribute(key, value);
+    hero.parentElement.setAttribute("aria-label", `확대 보기: ${alt}`);
+    buttons.forEach((button, i) => button.setAttribute("aria-pressed", String(i === index)));
+    captions.forEach((caption, i) => caption.classList.toggle("off", i !== index));
+  }
+
+  let viewer;
+  if (shown.length) {
+    hero = h("img", { fetchpriority: "high" });
+    viewer = h("figure", { class: many ? "hero many" : "hero" },
+      h("button", {
+        type: "button", class: "stage",
+        // 마우스로 눌러도 닫은 뒤 초점이 돌아오도록 먼저 초점을 준다.
+        onclick: (event) => { event.currentTarget.focus(); openZoom(shown[chosen]); },
+      }, hero),
+      h("figcaption", {}, captions));
+    choose(0);
+  } else {
+    viewer = h("div", { class: "hero link-only" },
+      h("p", {}, "이용 조건을 확인하지 못해 이미지를 싣지 않았습니다."),
+      external(item.sources[0].url, "원문에서 이미지 보기"));
+  }
+
+  const cells = [
+    ...buttons,
+    ...links.map(({ caption, page }) =>
+      h("a", { class: "pick-link", href: page, target: "_blank", rel: "noopener" },
+        h("strong", {}, "원문에서 보기"), h("span", {}, caption))),
+  ];
+  return h("div", { class: "media" },
+    viewer,
+    cells.length > 0 && h("ul", { class: "strip", "aria-label": "이미지 목록" }, cells.map((cell) => h("li", {}, cell))));
+}
+
+/** 접힌 이용 조건. 이미지마다 조건이 다를 수 있어 하나씩 적는다. */
+function rightsDetails(item) {
+  const entries = pictures(item).map((picture, index) => ({
+    ...picture,
+    name: [`이미지 ${index + 1}`, index === 0 && item.image && "(대표)"].filter(Boolean).join(" "),
+  }));
+  // 대표 이미지가 없으면 자료 자체의 조건을 맨 앞에 적는다.
+  if (!item.image) entries.unshift({ name: "원문 이미지", page: item.sources[0].url, license: item.rights });
+  const many = entries.length > 1;
+
+  return h("details", { class: "rights" },
+    h("summary", {}, `이용 조건: ${item.license}, ${item.rights.name}${many ? " (이미지마다 다를 수 있음)" : ""}`),
+    h("div", { class: "rights-list" }, entries.map(({ name, caption, page, large, license }) =>
+      h("section", {},
+        many && h("h3", {}, caption ? `${name}: ${caption}` : name),
+        gradeBadge(licenseGrade(license)),
+        h("dl", {},
+          h("dt", {}, "표시"), h("dd", {}, license.url ? external(license.url, license.name) : license.name),
+          h("dt", {}, "상업적 이용"), h("dd", {}, yesNo(license.commercial)),
+          h("dt", {}, "변형"), h("dd", {}, yesNo(license.modify)),
+          h("dt", {}, "출처 표시"), h("dd", {}, license.attribution ? "필요" : "의무 아님"),
+          license.shareAlike && [h("dt", {}, "변형물 공개"), h("dd", {}, "같은 조건으로 공개해야 함")]),
+        large && [
+          h("p", { class: "credit" }, license.credit),
+          copyButton([license.credit, page].filter(Boolean).join(", ")),
+        ],
+        h("p", {}, external(page, "원문 페이지에서 조건 확인"))))));
+}
+
 function showDetail(item) {
-  const { rights, image } = item;
-  const origin = image?.page ?? item.sources[0].url;
   const back = h("a", { class: "back", href: toUrl({ ...state, item: null }), "data-back": true }, "← 목록으로");
 
   if (!item.title) {
@@ -225,43 +319,27 @@ function showDetail(item) {
   $("detail-view").replaceChildren(
     back,
     h("div", { class: "detail-top" },
-      image
-        ? h("figure", { class: "hero" },
-            h("img", { src: image.large, alt: image.alt, width: image.width, height: image.height, fetchpriority: "high" }),
-            h("figcaption", {}, rights.credit))
-        : h("div", { class: "hero link-only" },
-            h("p", {}, "이용 조건을 확인하지 못해 이미지를 싣지 않았습니다."),
-            external(origin, "원문에서 이미지 보기")),
-      h("div", { class: "detail-head" },
+      gallery(item),
+      h("div", {},
         h("p", { class: "detail-category" }, item.categoryLabel),
         h("h1", {}, item.title),
         h("p", { class: "detail-subtitle" }, item.subtitle),
+        !item.reviewed && h("p", { class: "unreviewed" }, "아직 사람이 검수하지 않은 자료입니다."),
         h("p", { class: "detail-summary" }, item.summary),
+        h("div", { class: "opinion" },
+          h("p", { class: "opinion-label" }, "AI가 쓴 의견입니다. 고증 자료가 아닙니다."),
+          section("디자인 포인트", list(item.design)),
+          section("고증 주의점", list(item.caution))))),
+    h("div", { class: "detail-info" },
+      section("원문에서 확인한 사실", list(item.facts),
+        h("p", { class: "source-line" }, "근거: ",
+          item.sources.flatMap((source, index) => [index ? ", " : null, external(source.url, source.label)]))),
+      section("분류",
         h("dl", { class: "tag-table" },
           tags.facets.filter((facet) => facet.id !== "license" && [item[facet.id] ?? []].flat().length).flatMap((facet) => [
             h("dt", {}, facet.label), h("dd", {}, [item[facet.id]].flat().join(", ")),
           ])))),
-    h("div", { class: "detail-body" },
-      h("div", { class: "detail-main" },
-        section("원문에서 확인한 사실", list(item.facts),
-          h("p", { class: "source-line" }, "근거: ",
-            item.sources.flatMap((source, index) => [index ? ", " : null, external(source.url, source.label)]))),
-        h("div", { class: "opinion" },
-          h("p", { class: "opinion-label" }, "AI가 쓴 의견입니다. 고증 자료가 아닙니다."),
-          section("디자인 포인트", list(item.design)),
-          section("고증 주의점", list(item.caution)))),
-      h("section", { class: "rights" },
-        h("h2", {}, "이용 조건"),
-        gradeBadge(item),
-        h("dl", {},
-          h("dt", {}, "표시"), h("dd", {}, rights.url ? external(rights.url, rights.name) : rights.name),
-          h("dt", {}, "상업적 이용"), h("dd", {}, yesNo(rights.commercial)),
-          h("dt", {}, "변형"), h("dd", {}, yesNo(rights.modify)),
-          h("dt", {}, "출처 표시"), h("dd", {}, rights.attribution ? "필요" : "의무 아님"),
-          rights.shareAlike && [h("dt", {}, "변형물 공개"), h("dd", {}, "같은 조건으로 공개해야 함")]),
-        image && [h("p", { class: "credit" }, rights.credit), copyButton(`${rights.credit}, ${image.page}`)],
-        h("p", {}, external(origin, "원문 페이지에서 조건 확인")),
-        !item.reviewed && h("p", { class: "unreviewed" }, "아직 사람이 검수하지 않은 자료입니다."))),
+    rightsDetails(item),
     h("section", { class: "related" },
       h("h2", {}, "관련 자료"),
       h("ul", { class: "grid" }, related(item).map(card))));
@@ -270,6 +348,7 @@ function showDetail(item) {
 /* ---------- 화면 전환 ---------- */
 
 function render() {
+  $("zoom").close();
   const showingDetail = Boolean(state.item);
   $("list-view").hidden = showingDetail;
   $("detail-view").hidden = !showingDetail;
@@ -343,6 +422,8 @@ function bindEvents() {
     state.query = event.target.value;
     changed();
   });
+
+  $("zoom-close").addEventListener("click", () => $("zoom").close());
 
   // 좁은 화면에서는 같은 필터를 대화 상자로 옮겨 보여 준다.
   const dialog = $("filter-dialog");

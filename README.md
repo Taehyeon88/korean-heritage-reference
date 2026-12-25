@@ -20,10 +20,13 @@ Claude Code에서는 `/add-refs 식문화 5`처럼 요청하면 조사, 검증, 
 
 | 항목 | 쓰는 법 |
 |---|---|
+| `summary` | 역사 설명. 200자까지 |
 | `facts` | `sources`에 적은 원문에서 확인한 사실만 |
 | `design`, `caution` | AI 의견. 화면에서 사실과 따로 표시됨 |
 | `license.commercial`, `license.modify` | `true`, `false`, 모르면 `null`. 이용 등급은 이 값에서 계산됨 |
 | `image` | 이용 조건을 모르면 `null`. 화면에는 원문 링크만 나옴 |
+| `image.caption` | 이미지에서 무엇을 봐야 하는지 한 줄. 없어도 됨 |
+| `gallery` | 추가 이미지 목록. 없어도 됨. 이미지마다 `caption`, `page`와 이용 조건(`license`)을 적고, 조건을 모르면 `caption`과 `page`만 적어 링크로 둠 |
 | `reviewed` | 사람이 확인한 뒤 `true` |
 
 ## 폴더

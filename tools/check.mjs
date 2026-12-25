@@ -5,12 +5,26 @@ export const dataUrl = (name) => new URL(`../docs/data/${name}`, import.meta.url
 export const workUrl = (name) => new URL(`../work/${name}`, import.meta.url);
 export const readJson = async (url) => JSON.parse(await readFile(url, "utf8"));
 
+/** gallery 원소는 실을 수 있는 이미지이거나 원문 링크만 있는 것이다. */
+function checkPicture(entry, fail) {
+  if (!entry?.caption) fail("caption이 없습니다");
+  if (!/^https?:\/\//.test(entry?.page)) fail(`잘못된 원문 주소: ${entry?.page}`);
+  if (entry?.thumb === undefined && entry?.large === undefined) return;
+  if (!entry.thumb || !entry.large) fail("thumb와 large는 둘 다 있어야 합니다");
+  if (!entry.alt) fail("이미지 설명(alt)이 없습니다");
+  for (const key of ["width", "height"]) if (!(entry[key] > 0)) fail(`${key}는 0보다 큰 수여야 합니다`);
+  if (typeof entry.license?.commercial !== "boolean" || typeof entry.license?.modify !== "boolean")
+    fail("이용 조건을 모르는 이미지는 싣지 않고 원문 링크만 둡니다");
+  if (entry.license?.attribution && !entry.license.credit) fail("출처 표시 문구가 없습니다");
+}
+
 export function checkItem(item, tags) {
   const errors = [];
   const fail = (message) => errors.push(message);
   if (!/^[a-z0-9-]+$/.test(item.id ?? "")) fail("id는 영문 소문자, 숫자, 하이픈만 씁니다");
   if (!tags.categories.some((c) => c.id === item.category)) fail(`없는 카테고리: ${item.category}`);
   for (const key of ["title", "summary", "tradition"]) if (!item[key]) fail(`${key}가 비어 있습니다`);
+  if ([...String(item.summary ?? "")].length > 200) fail("summary는 200자를 넘을 수 없습니다");
   // 화면이 배열로 읽는 값. 빠지면 사이트 전체가 열리지 않는다.
   for (const key of ["era", "facts", "design", "caution"]) if (!Array.isArray(item[key])) fail(`${key}는 배열이어야 합니다`);
   for (const facet of tags.facets) {
@@ -27,6 +41,10 @@ export function checkItem(item, tags) {
     if (!item.image.alt) fail("이미지 설명(alt)이 없습니다");
     if (item.license?.commercial == null || item.license?.modify == null)
       fail("이용 조건을 모르는 이미지는 싣지 않고 원문 링크만 둡니다");
+  }
+  if (item.gallery !== undefined) {
+    if (!Array.isArray(item.gallery)) fail("gallery는 배열이어야 합니다");
+    else item.gallery.forEach((entry, index) => checkPicture(entry, (message) => fail(`gallery[${index}]: ${message}`)));
   }
   return errors;
 }
