@@ -8059,6 +8059,126 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "bongsu-bongdon",
+      "title": "봉수와 봉돈",
+      "subtitle": "낮에는 연기, 밤에는 불로 변방의 소식을 잇던 신호 시설",
+      "category": [
+        "effect",
+        "background"
+      ],
+      "topic": [
+        "군사"
+      ],
+      "era": [
+        "고려",
+        "조선 전기",
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "회색",
+        "파랑"
+      ],
+      "material": [
+        "흙·도자"
+      ],
+      "mood": [
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/0dddc1ce-7a1f-44a7-a174-e5f454a24ecb?preset=page",
+        "large": "https://devin.aks.ac.kr/image/0dddc1ce-7a1f-44a7-a174-e5f454a24ecb?preset=orig",
+        "width": 1200,
+        "height": 797,
+        "alt": "파란 하늘 아래 벽돌 담 위로 위가 좁아지는 둥근 벽돌 화두 다섯 개가 한 줄로 서 있고, 앞쪽에는 계단식 벽과 기와지붕이 보인다",
+        "focus": "55% 45%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0023945",
+        "caption": "수원 화성 봉돈: 성 안쪽에서 본 화두 다섯 개와 층을 이룬 벽돌 벽"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[수원 화성 봉돈 정측면] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "수원 화성 봉돈 전경(1989년 이전 촬영): 작은 홍예문이 난 벽돌 담 뒤로 화두 다섯 개가 솟아 있다",
+          "thumb": "https://devin.aks.ac.kr/image/b1027d1f-6832-43e3-856d-ed80cd8cd04e?preset=page",
+          "large": "https://devin.aks.ac.kr/image/b1027d1f-6832-43e3-856d-ed80cd8cd04e?preset=orig",
+          "width": 1200,
+          "height": 785,
+          "alt": "잎이 넓은 식물이 빽빽한 밭 너머로 가운데에 작은 아치문이 난 벽돌 담이 있고, 그 뒤로 둥근 벽돌 화두 다섯 개가 솟아 있다. 왼쪽에 가로등이 있다",
+          "focus": "65% 40%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0023945",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[수원 화성 봉돈 외측 전경] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "화성 봉돈과 다른 시설인 제주 협자연대(서귀포시 성산읍): 언덕 위에 검은 돌을 쌓은 낮고 넓은 대",
+          "thumb": "https://devin.aks.ac.kr/image/7f47cbde-ceef-45c6-8fab-f4289d4cb0c0?preset=page",
+          "large": "https://devin.aks.ac.kr/image/7f47cbde-ceef-45c6-8fab-f4289d4cb0c0?preset=orig",
+          "width": 1200,
+          "height": 785,
+          "alt": "풀과 덤불로 덮인 언덕 꼭대기에 검은 돌을 네모지게 쌓은 낮은 석축이 있고 앞에 안내판이 붙어 있다",
+          "focus": "52% 35%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0023945",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[협자연대] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "해가 지면 수원 화성의 벽돌 봉돈에서는 남쪽 첫째 구멍에 횃불 하나가 올랐다. 그러면 동쪽 용인 석성산의 봉수가 불로 응했다. 평상시의 불 하나는 별일 없다는 뜻이었고, 위급할수록 불의 수가 늘었다. 낮에는 연기, 밤에는 불이 산에서 산으로 이어져 서울 남산에 닿는 것이 봉수다. 그러나 1510년 삼포왜란 때에는 웅천이 함락되도록 봉군이 불을 올리지 못했다.",
+      "facts": [
+        "봉수는 높은 산에 올라 밤에는 불(봉), 낮에는 연기(수)로 소식을 알리던 통신 제도다. 백과사전은 1894년(고종 31)에 8로 봉수를 전화통신 체제로 바꾸었다고 적는다.",
+        "백과사전에 따르면 고려 의종 때 봉수 격식을 정했고 불은 1~4개였다. 평상시 1거, 위급하면 2거, 적이 침입해 전투가 가까우면 3거, 접전하면 4거였다.",
+        "1419년(세종 1) 5월에는 1거부터 5거까지의 거화법을 정했다. 바다에서는 무사 1거, 왜적 출현 2거, 해안 접근 3거, 병선 접전 4거, 육지 침입 5거였다. 육지에서는 국경 밖 출현 2거, 변경 접근 3거, 국경 침범 4거, 접전 5거였고 낮에는 연기로 대신했다. 『경국대전』에서는 바다와 육지 구분 없이 5거로 확정되었다.",
+        "비바람 등으로 연기와 불빛이 보이지 않으면 봉수군이 다음 봉수로 급히 달려가 알려야 했다. 백과사전은 봉화 말고 포성과 각성도 함께 썼다고 적는다.",
+        "백과사전에 따르면 봉수마다 봉수대를 다섯 개 두는 것이 원칙이었지만 지켜지지 않은 예가 많았다. 변방의 연변봉수에는 높이 25척, 둘레 70척의 연대를 쌓고, 안쪽의 내지봉수에는 대개 아궁이(연조)만 두었다. 전국의 주요 선로는 5개이며 모두 서울 목멱산(남산)에 닿았다.",
+        "수원 화성 봉돈은 1796년(정조 20)에 세운 벽돌 건축이다. 화두(불구멍) 다섯 개를 두었고, 성 밖으로 18척 튀어나와 치(성벽의 돌출부)처럼 생겼으나 그보다 크다.",
+        "『삼국유사』에는 수로왕이 유천간에게 망산도 앞바다에서 붉은 돛을 단 배가 보이면 봉화로 알리게 했다는 이야기가 실려 있다."
+      ],
+      "design": [
+        "위로 갈수록 좁아지는 둥근 벽돌 화두를 한 줄로 세우면 멀리서도 신호 시설로 읽힌다. 켜진 화두의 개수로 경보 단계를 보여 줄 수 있다.",
+        "제주 연대처럼 언덕 꼭대기에 검은 돌을 낮고 넓게 쌓으면 해안 초소의 실루엣이 된다."
+      ],
+      "caution": [
+        "거화 수의 뜻은 고려(4거)와 조선(5거)이 다르고, 조선도 바다와 육지가 달랐다.",
+        "화성 봉돈(벽돌, 정조 때)을 모든 봉수대의 모양으로 쓰지 않는다. 제주 연대는 돌을 쌓은 다른 형태다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 봉수",
+          "url": "https://encykorea.aks.ac.kr/Article/E0023945"
+        },
+        {
+          "label": "경기문화재단 경기역사문화유산원, 수원 화성",
+          "url": "https://gjicp.ggcf.kr/mediaObjects/257"
+        },
+        {
+          "label": "한국학중앙연구원 문화유산 위키, 수원 화성 봉돈",
+          "url": "https://dh.aks.ac.kr/~heritage/wiki/index.php/%EC%88%98%EC%9B%90_%ED%99%94%EC%84%B1_-_%EB%B4%89%EB%8F%88"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
