@@ -5094,6 +5094,205 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "danwon-genre-album",
+      "title": "단원 풍속도첩",
+      "subtitle": "김홍도의 화첩에 담긴 일터와 생활 장면",
+      "category": [
+        "character",
+        "clothing"
+      ],
+      "topic": [
+        "일상·생업",
+        "공예·예술"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "흰색",
+        "갈색",
+        "회색",
+        "파랑"
+      ],
+      "material": [
+        "종이"
+      ],
+      "mood": [
+        "해학",
+        "소박함"
+      ],
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon006/2016/1213161649247/700/bon006504-04-01.jpg",
+        "large": "https://www.museum.go.kr/relic_image//PS01001001/bon006/2016/1213161649247/700/bon006504-04-01.jpg",
+        "width": 700,
+        "height": 668,
+        "alt": "높은 화덕 앞에서 한 사람이 집게로 쇠를 잡고 두 사람이 망치를 휘두르며, 뒤에서 아이가 줄을 당기고 앞에서 한 사람이 연장을 가는 그림",
+        "focus": "50% 55%",
+        "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=533",
+        "caption": "대장간: 집게, 모루, 망치, 풀무 줄, 숫돌로 나뉜 다섯 사람의 자세"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "대장간, 《단원 풍속도첩》(본관6504), 국립중앙박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "벼타작: 볏단을 치켜들고 내려치고 쓸어 모으는 몸짓과, 자리에 비스듬히 누워 지켜보는 갓 쓴 인물",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon006/2016/1213161649247/700/bon006504-14-01.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/bon006/2016/1213161649247/700/bon006504-14-01.jpg",
+          "width": 687,
+          "height": 700,
+          "alt": "여러 사람이 볏단을 지고 들고 털며 일하고, 오른쪽 위에는 갓을 쓴 사람이 자리에 누워 긴 담뱃대를 들고 있다",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=543",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "벼타작, 《단원 풍속도첩》(본관6504), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "길쌈: 베틀에 앉은 자세와 틀의 구조, 위쪽에서 실을 손질하는 여인, 아이를 업은 할머니",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon006/2016/1213161649247/700/bon006504-16-01.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/bon006/2016/1213161649247/700/bon006504-16-01.jpg",
+          "width": 687,
+          "height": 700,
+          "alt": "아래에는 베틀에서 천을 짜는 여인과 아이를 업은 노인, 어린아이가 있고 위에는 쪼그려 앉아 긴 실을 손질하는 여인이 있다",
+          "focus": "50% 60%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=545",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "길쌈, 《단원 풍속도첩》(본관6504), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "우물가: 두레박줄, 머리에 인 동이, 돌을 두른 우물, 가슴을 드러내고 물을 마시는 남자",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon006/2016/1213161649247/700/bon006504-11-01.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/bon006/2016/1213161649247/700/bon006504-11-01.jpg",
+          "width": 682,
+          "height": 700,
+          "alt": "돌 우물 둘레에 여인 셋이 있고 가운데에서 갓을 벗어 든 남자가 줄 달린 두레박으로 물을 마신다",
+          "focus": "48% 50%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=540",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "우물가, 《단원 풍속도첩》(본관6504), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "빨래터: 방망이질, 헹구기, 머리 손질의 자세와 바위 뒤에서 부채 너머로 엿보는 선비",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon006/2016/1213161649247/700/bon006504-10-01.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/bon006/2016/1213161649247/700/bon006504-10-01.jpg",
+          "width": 700,
+          "height": 657,
+          "alt": "냇가 바위에서 여인들이 빨래하고 머리를 손질하며, 오른쪽 위 바위 뒤에 갓 쓴 남자가 부채로 얼굴을 가리고 있다",
+          "focus": "50% 55%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=539",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "빨래터, 《단원 풍속도첩》(본관6504), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "주막: 초가지붕과 기둥, 부뚜막의 그릇, 국자를 든 주모와 상 앞에서 먹는 손님",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon006/2016/1213161649247/700/bon006504-08-01.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/bon006/2016/1213161649247/700/bon006504-08-01.jpg",
+          "width": 700,
+          "height": 643,
+          "alt": "초가지붕 아래 부뚜막에 그릇이 놓이고 주모와 아이, 담뱃대를 문 사람, 작은 상 앞에서 먹는 갓 쓴 남자가 있다",
+          "focus": "45% 60%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=537",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "주막, 《단원 풍속도첩》(본관6504), 국립중앙박물관, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "여인들이 모인 우물가에 한 남정네가 끼어든다. 그가 가슴을 드러낸 채 거리낌 없이 물을 들이켜자, 여인들은 수줍어 고개를 돌리거나 딴 곳을 본다. 냇가에서는 선비가 바위 뒤에 숨어 빨래하는 아낙들을 몰래 훔쳐보고, 대장간에서는 달군 쇠 위로 쇠망치가 떨어진다. 김홍도의 《단원 풍속도첩》은 이렇게 조선 사람들의 일과 쉼, 눈치와 웃음을 몸짓으로 붙잡은 화첩이다.",
+      "facts": [
+        "국립중앙박물관이 소장한 김홍도의 풍속화첩이다(소장품번호 본관6504). 보물로 지정되었다.",
+        "백과사전에 따르면 풍속화 25점이 종이에 수묵담채로 그려져 있다. 크기를 백과사전은 대부분 세로 27cm, 가로 22.7cm 안팎으로, 박물관 장면 페이지는 세로 28cm, 가로 24cm 안팎으로 적는다.",
+        "1918년 조선총독부박물관이 75원에 사들였다. 1957년 신선을 그린 두 점을 따로 떼어 족자로 꾸며, 풍속화 25점이 남았다.",
+        "대장간 장면에는 달군 쇠를 모루에 대 주는 사람, 망치로 내리치는 사람들, 연장을 숫돌에 가는 사람, 풀무 줄을 당기는 듯한 어린 견습생이 있다. 담금질에 쓰는 긴 나무 함지박과 공구 상자도 보인다.",
+        "주막 장면은 여행 중인 중년 부부가 간이주막에서 요기하는 광경이다. 주모가 국자로 막걸리를 뜨고 부뚜막에 밥 양푼과 술사발이 있으며, 앞쪽 풍경에는 역원근법을 적용했다.",
+        "빨래터 장면은 냇가에서 빨래하는 아낙네와 바위 뒤에서 몰래 훔쳐보는 선비를 그렸다. 박물관은 해학성과 간략한 필선, 담박한 채색을 특징으로 든다.",
+        "우물가 장면에 대해 박물관은 조선시대 남녀유별의 풍속을 보여 준다고 설명한다.",
+        "벼타작은 신분적 갈등 관계에 있는 사람들을 한 장면에 그렸지만 격렬한 대립감은 없으며, 박물관은 김홍도의 해학과 중용의 눈 때문이라고 본다.",
+        "길쌈 장면에는 베틀에서 길쌈하는 여인, 이를 바라보는 아이와 아이를 업은 할머니, 화면 위쪽에서 실을 뽑는 여인이 있다.",
+        "백과사전은 25점 사이에 필법의 정교함과 숙련도 차이가 있다고 적는다. 수준이 떨어지는 작품은 모작이나 위작이라는 추정, 화첩 전체가 화보를 만들기 위한 밑그림이었다는 주장이 있다."
+      ],
+      "design": [
+        "배경을 대부분 비우고 도구와 몸의 방향만으로 일터를 만든다. 인물들이 일감 둘레에 모여 시선이 가운데로 모인다.",
+        "치켜든 팔, 쪼그린 무릎, 머리에 인 동이처럼 실루엣만으로 직업 동작이 읽힌다.",
+        "먹선에 옅은 갈색과 푸른색만 얹고 흰 옷은 종이색에 가깝게 남긴다."
+      ],
+      "caution": [
+        "모든 장면을 김홍도 진작으로 단정하지 않는다. 모작, 위작이라는 추정도 있다.",
+        "그림 가장자리의 색상표와 회색 띠는 촬영용이므로 잘라 내고, 색 참고에도 넣지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "국립중앙박물관, 대장간",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=533"
+        },
+        {
+          "label": "국립중앙박물관, 주막",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=537"
+        },
+        {
+          "label": "국립중앙박물관, 빨래터",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=539"
+        },
+        {
+          "label": "국립중앙박물관, 우물가",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=540"
+        },
+        {
+          "label": "국립중앙박물관, 벼타작",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=543"
+        },
+        {
+          "label": "국립중앙박물관, 길쌈",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=545"
+        },
+        {
+          "label": "한국민족문화대백과사전, 김홍도 필 풍속도 화첩",
+          "url": "https://encykorea.aks.ac.kr/Article/E0013639"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
