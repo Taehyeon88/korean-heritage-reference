@@ -4797,6 +4797,125 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "hunminjeongeum-haerye",
+      "title": "훈민정음 해례본",
+      "subtitle": "새 글자를 만든 까닭과 쓰는 법을 담아 1446년에 펴낸 목판본 (국보, 간송미술관)",
+      "category": [
+        "pattern",
+        "prop"
+      ],
+      "topic": [
+        "공예·예술",
+        "궁중·의례"
+      ],
+      "era": [
+        "조선 전기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "갈색",
+        "검정"
+      ],
+      "material": [
+        "종이"
+      ],
+      "mood": [
+        "단정함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/d9337571-cddf-4acb-a59e-7782fa9c3ef9?preset=page",
+        "large": "https://devin.aks.ac.kr/image/d9337571-cddf-4acb-a59e-7782fa9c3ef9?preset=orig",
+        "width": 1200,
+        "height": 940,
+        "alt": "누런 종이의 펼친 책. 검은 테 안의 세로줄마다 한자와 굵고 반듯한 한글이 섞여 있고 한글 왼쪽에 점이 찍혀 있다",
+        "focus": "50% 50%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0065805",
+        "caption": "용자례 펼침면: 반듯한 한글 낱말, 왼쪽의 방점, 붓글씨풍 한자와의 대비"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[훈민정음 용자례] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "첫 면: 제목, 세종 어제서문 다섯 줄, ㄱ을 설명하는 예의의 첫 줄. 빠진 장을 나중에 써 넣은 부분에 해당함",
+          "thumb": "https://devin.aks.ac.kr/image/a82837da-9b3a-4fd7-b507-d139cfaaf293?preset=page",
+          "large": "https://devin.aks.ac.kr/image/a82837da-9b3a-4fd7-b507-d139cfaaf293?preset=orig",
+          "width": 776,
+          "height": 1200,
+          "alt": "누런 종이 한 면. 검은 테 안을 세로줄 일곱 칸으로 나눠 訓民正音 제목과 한문 문장을 썼고 마지막 줄 첫머리에 ㄱ이 있다",
+          "focus": "50% 30%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0065805",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[훈민정음] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "새 글자를 풀이한 이 책의 서문에서 정인지는, 지혜로운 사람은 아침나절이 되기 전에, 어리석은 사람도 열흘이면 배울 수 있다고 썼다. 바람소리와 학의 울음, 닭 울음과 개 짖는 소리까지 적을 수 있다고도 했다. 오늘날 간송미술관에 있는 책은 1940년 무렵 안동의 한 옛집에서 앞 두 장이 빠진 채 나타났다. 전형필이 집 열 채 값을 치르고 사들였고, 해방 뒤에야 세상에 알렸다고 전해진다.",
+      "facts": [
+        "글자 훈민정음은 세종이 1443년(세종 25) 겨울에 만들었고, 그 글자를 풀이한 책 훈민정음(해례본)은 1446년 9월 상순에 완성되었다.",
+        "전체 33장 1책의 목판본이다. 1962년 12월 20일 국보로 지정되었고 1997년 유네스코 세계기록유산에 올랐다. 간송미술관이 소장한다.",
+        "세종이 지은 서문과 글자의 쓰임을 밝힌 예의, 정인지와 신숙주 등 집현전 학자들이 풀이한 해례, 정인지의 서문으로 이루어진다. 해례는 제자해, 초성해, 중성해, 종성해, 합자해, 용자례다.",
+        "광곽(본문 둘레의 테)은 가로 16.8cm, 세로 23.3cm다. 예의는 한 면 7행에 행마다 11자, 해례는 8행에 13자이며, 정인지 서문은 한 자 낮추어 행마다 12자다.",
+        "방점은 음절의 높낮이를 나타내려고 글자 왼쪽에 찍는 둥근 점이다. 점이 없으면 평성, 하나면 거성, 둘이면 상성이다.",
+        "글자를 만든 원리는 모양을 본뜨는 상형이며, 기본 모음자는 하늘, 땅, 사람을 본떴다.",
+        "전해지는 책은 처음 2장이 빠져 있어 나중에 붓글씨로 써 넣었다. 이때 어제서문의 끝 글자 '耳'를 '矣'로 적는 등의 잘못이 생겼다.",
+        "백과사전은 현존본이 1940년경 안동의 어느 옛집에서 발견되었다고 적는다. 서울시 미디어허브의 글은 전형필이 집 10채 값인 일만 원을 치렀고 1945년 해방 뒤에 공개했다고 적는다.",
+        "한문 해례본과 한글로 풀이한 언해본은 다른 책이다. 언해본은 예의 부분을 우리말로 옮긴 것으로, 가장 이른 것은 1459년 '월인석보' 첫머리에 실려 있다."
+      ],
+      "design": [
+        "한글은 굵기가 고른 직선과 동그라미, 둥근 점으로 짜이고 획 끝이 네모지다. 붓맛 나는 한자 옆에 두면 기하학적인 모양이 도드라진다.",
+        "굵은 검은 테 안을 가는 세로줄로 나눠 오른쪽 줄부터 위에서 아래로 채운다. 글자 왼쪽의 점은 UI의 작은 표식으로 옮길 수 있다."
+      ],
+      "caution": [
+        "한문으로 설명한 해례본과 한글로 풀이한 언해본의 판면을 섞지 않는다.",
+        "첫 2장은 나중에 써 넣은 것이라 원래 판의 글씨로 삼지 않는다.",
+        "ㅿ처럼 지금 쓰지 않는 글자가 있다. 방점은 장식이 아니라 높낮이 표시다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 훈민정음",
+          "url": "https://encykorea.aks.ac.kr/Article/E0065805"
+        },
+        {
+          "label": "조선왕조실록, 세종 28년 9월 29일, 훈민정음이 이루어지다",
+          "url": "https://sillok.history.go.kr/id/kda_12809029_004"
+        },
+        {
+          "label": "국가유산포털, 훈민정음",
+          "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1111100700000"
+        },
+        {
+          "label": "한국민족문화대백과사전, 방점",
+          "url": "https://encykorea.aks.ac.kr/Article/E0021781"
+        },
+        {
+          "label": "서울시 미디어허브, 훈민정음 해례본과 우리 문화를 지킨 인물들",
+          "url": "https://mediahub.seoul.go.kr/archives/2011354"
+        },
+        {
+          "label": "한국민족문화대백과사전, 훈민정음(국역본)",
+          "url": "https://encykorea.aks.ac.kr/Article/E0065806"
+        },
+        {
+          "label": "한국민족문화대백과사전, 한글",
+          "url": "https://encykorea.aks.ac.kr/Article/E0061508"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
