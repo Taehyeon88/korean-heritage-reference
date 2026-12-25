@@ -362,11 +362,7 @@
         "배경",
         "스토리"
       ],
-      "color": [
-        "빨강",
-        "노랑",
-        "파랑"
-      ],
+      "color": [],
       "material": [
         "종이",
         "직물"
@@ -375,39 +371,58 @@
         "해학",
         "화려함"
       ],
-      "image": {
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Hyewon-Danopungjeong.jpg/500px-Hyewon-Danopungjeong.jpg",
-        "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Hyewon-Danopungjeong.jpg/960px-Hyewon-Danopungjeong.jpg",
-        "width": 960,
-        "height": 764,
-        "alt": "단옷날 냇가에서 그네를 타고 몸을 씻는 여인들을 그린 풍속화",
-        "focus": "50% 50%",
-        "page": "https://commons.wikimedia.org/wiki/File:Hyewon-Danopungjeong.jpg"
-      },
+      "image": null,
       "license": {
-        "name": "퍼블릭 도메인",
+        "name": "원출처에서 확인하지 못함",
         "url": null,
-        "commercial": true,
-        "modify": true,
-        "attribution": false,
+        "commercial": null,
+        "modify": null,
+        "attribution": true,
         "shareAlike": false,
         "credit": "신윤복, 단오풍정, 간송미술관 소장"
       },
-      "summary": "단옷날 풍경을 그린 신윤복의 그림이다. 30폭으로 된 풍속도 화첩에 들어 있다.",
+      "gallery": [
+        {
+          "caption": "왼쪽 아래 냇가, 오른쪽 위 그네, 왼쪽 위 바위 뒤 두 사람으로 나뉜 전체 구도",
+          "page": "https://commons.wikimedia.org/wiki/File:Hyewon-Danopungjeong.jpg"
+        },
+        {
+          "caption": "같은 화첩의 「계변가화」: 냇가에서 빨래하고 긴 머리를 땋는 여인들, 갓을 쓰고 활을 지닌 남자",
+          "page": "https://commons.wikimedia.org/wiki/File:Hyewon-Gyebyeongahwa.jpg"
+        },
+        {
+          "caption": "같은 화첩의 「쌍검대무」: 돌며 춤출 때 크게 부푸는 다홍·남색 치마와 휘날리는 옷자락",
+          "page": "https://commons.wikimedia.org/wiki/File:Hyewon-Ssanggeum.daemu.jpg"
+        },
+        {
+          "caption": "같은 화첩의 「연소답청」: 말 탄 여인들의 부푼 남색 치마와 짧은 저고리, 머리에 꽂은 꽃",
+          "page": "https://commons.wikimedia.org/wiki/File:Hyewon-Yeonsodapcheong.jpg"
+        }
+      ],
+      "summary": "신윤복의 「단오풍정」 속 단옷날, 붉은 치마에 노란 저고리를 입은 여인이 그네를 뛰고 다른 여인들은 냇물에 몸을 씻는다. 바위 뒤에서는 까까머리 젊은 스님들이 숨어 훔쳐본다. 같은 단오 그네에 얽힌 이야기로는 「춘향전」이 전해진다. 이 그림을 두고 생긴 이야기는 아니다. 남원 부사의 아들 이 도령은 그네 타는 춘향을 보고 넋을 잃는다. 한 판본에서는 두 사람이 광한루에서 만난 날이 바로 5월 단오다.",
       "facts": [
+        "신윤복의 풍속도 화첩 30점 가운데 하나다. 화첩은 주로 기생과 한량의 행락이나 양반의 풍류를 다루며, 18세기 말에서 19세기 초 서울의 유흥 분위기를 짙게 비춘다.",
         "화첩은 간송미술관에 있으며 1970년 국보로 지정되었다.",
         "화첩의 그림은 종이에 옅게 채색한 담채화다.",
-        "화첩은 18세기 말의 풍속과 복식을 살펴볼 수 있는 자료로 평가된다."
+        "화첩은 18세기 말의 풍속과 복식을 살펴볼 수 있는 자료로 평가된다.",
+        "서울신문 연재 기사는 그네 타는 여인과 머리를 매만지는 여인의 저고리를 깃, 끝동, 곁마기, 고름을 자주색으로 맞춘 삼회장 차림으로 설명한다.",
+        "단오는 음력 5월 5일이다. 창포 삶은 물에 머리를 감기도 했고, 외출이 자유롭지 않던 부녀자도 이날은 밖에서 그네를 탈 수 있었다."
       ],
       "design": [
-        "차분한 배경 위에 붉은 치마와 노란 저고리만 강하게 써서 주인공이 바로 보인다.",
-        "짧은 저고리와 풍성한 치마의 대비가 분명해 캐릭터 실루엣을 잡을 때 참고하기 좋다."
+        "냇가(왼쪽 아래), 그네(오른쪽 위), 바위 뒤(왼쪽 위)로 무리를 흩고 고목과 개울로 갈랐다.",
+        "옅은 바탕에 노랑 저고리와 다홍 치마를 그네 타는 한 사람에게 몰아 시선을 모은다.",
+        "짧은 저고리, 크게 부푼 치마, 둥글게 얹은 검은 머리가 실루엣을 만든다."
       ],
       "caution": [
-        "단옷날의 특별한 장면이다. 평상복 전체의 기준으로 삼지 않는다.",
-        "몸을 씻는 인물의 노출이 있다. 그림을 그대로 쓸 때는 이용 등급을 확인한다."
+        "단옷날의 특별한 장면이라 조선 여성의 평소 차림 기준으로 삼지 않는다.",
+        "노출이 있어 참고해 그릴 때도 연령 등급을 확인한다.",
+        "여인들을 기생으로 보는 것은 해설에 기댄 해석이다. 그림만으로 신분을 단정하지 않는다."
       ],
       "sources": [
+        {
+          "label": "위키미디어 공용, 단오풍정 그림 파일",
+          "url": "https://commons.wikimedia.org/wiki/File:Hyewon-Danopungjeong.jpg"
+        },
         {
           "label": "한국민족문화대백과사전, 신윤복 필 풍속도 화첩",
           "url": "https://encykorea.aks.ac.kr/Article/E0063625"
@@ -415,9 +430,29 @@
         {
           "label": "위키백과, 신윤복필 풍속도 화첩",
           "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EC%9C%A4%EB%B3%B5%ED%95%84_%ED%92%8D%EC%86%8D%EB%8F%84_%ED%99%94%EC%B2%A9"
+        },
+        {
+          "label": "서울신문, 그림이 있는 조선풍속사 (5) 목욕터 풍경 (2008-02-04)",
+          "url": "https://www.seoul.co.kr/news/2008/02/04/20080204026002"
+        },
+        {
+          "label": "한국민족문화대백과사전, 단오",
+          "url": "https://encykorea.aks.ac.kr/Article/E0013638"
+        },
+        {
+          "label": "서울신문, 그림이 있는 조선풍속사 (46) 그네 뛰는 여인들 (2008-11-24)",
+          "url": "https://m.seoul.co.kr/news/2008/11/24/20081124026001"
+        },
+        {
+          "label": "한국민족문화대백과사전, 열녀춘향수절가",
+          "url": "https://encykorea.aks.ac.kr/Article/E0037039"
+        },
+        {
+          "label": "한국민족문화대백과사전, 춘향전",
+          "url": "https://encykorea.aks.ac.kr/Article/E0058064"
         }
       ],
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "royal-early-breakfast",
@@ -935,12 +970,7 @@
         "UI",
         "소품"
       ],
-      "color": [
-        "빨강",
-        "노랑",
-        "초록",
-        "파랑"
-      ],
+      "color": [],
       "material": [
         "직물"
       ],
@@ -953,22 +983,52 @@
         "url": null,
         "commercial": null,
         "modify": null,
-        "attribution": false,
+        "attribution": true,
         "shareAlike": false,
         "credit": "시카고 미술관"
       },
-      "summary": "비단 조각을 이어 만든 19세기 보자기다. 물건을 싸거나 덮는 데 쓰는 천이다.",
+      "gallery": [
+        {
+          "caption": "이 자료의 보자기(시카고 미술관 1996.372): 세로줄 조각, 바깥의 넓은 띠, 가운데 작은 리본",
+          "page": "https://commons.wikimedia.org/wiki/File:1996.372_-_Wrapping_Cloth,_Pojagi.jpg"
+        },
+        {
+          "caption": "다른 조각보(1950~60년대로 설명됨, 샌프란시스코 아시아 미술관에서 촬영): 띠를 여러 겹 두르고 안쪽일수록 조각이 잘다",
+          "page": "https://www.flickr.com/photos/aon/2208568160/"
+        },
+        {
+          "caption": "다른 조각보(호놀룰루 미술관, 20세기): 흰 바탕에 진분홍 긴 네모, 비치는 이음선, 모서리의 끈",
+          "page": "https://commons.wikimedia.org/wiki/File:Wrapping_cloth_from_Korea,_Honolulu_Museum_of_Art,_13784.1.JPG"
+        },
+        {
+          "caption": "쓰임 장면: 혼례용 나무 오리 한 쌍을 붉은 천으로 감싼 모습(조각보가 아닌 천)",
+          "page": "https://commons.wikimedia.org/wiki/File:Korean_wedding_ducks.JPG"
+        },
+        {
+          "caption": "다른 보자기: 조각을 잇지 않고 무늬로 채운 것. 마주 보는 두 모서리에서 긴 끈이 나온다",
+          "page": "https://commons.wikimedia.org/wiki/File:Bojagi_for_queen.jpg"
+        }
+      ],
+      "summary": "보자기에는 가야의 건국 설화도 얽혀 있다. 나라가 아직 없던 때, 수백 명이 구지봉에 올라 하늘에 제사 지내고 춤추며 노래했다. 그러자 하늘에서 붉은 보자기로 싼 금빛 그릇이 내려왔고, 안에는 해처럼 둥근 황금색 알 여섯 개가 있었다. 열이틀 뒤 알에서 가장 먼저 나온 아이가 수로였다고 전해진다. 이 비단 조각보가 아니라 같은 '보자기'에 얽힌 이야기다. 보자기에 싸 두면 복이 간직된다고도 믿었다.",
       "facts": [
-        "시카고 미술관은 1801~1900년에 만든 것으로 적는다.",
-        "평직 비단 조각을 잇고 끈을 달았다.",
-        "크기는 약 116.2 × 115.7cm다."
+        "시카고 미술관 소장품(번호 1996.372)으로, 1801~1900년에 만든 것으로 적혀 있다.",
+        "평직 비단 조각을 잇고 리본과 끈을 달았다.",
+        "크기는 약 116.2 × 115.7cm다.",
+        "보자기에는 홑겹의 홑보, 안감과 겉감 두 겹의 겹보, 누벼 만든 누비보 등이 있다.",
+        "보자기를 뜻하는 한자 '복(袱)'은 복 '복(福)'과 뜻이 통한다고 믿었다.",
+        "보자기는 물건을 싸거나 덮는 천으로, 이불보·밥상보처럼 일상에 쓰고 함보처럼 혼례에도 썼다.",
+        "조각보는 남은 천을 다시 쓰려는 데서 생겨났다.",
+        "혼수 물목에는 시집가는 딸을 위해 정성으로 마련한 보자기 수십 개가 있었다고 한다."
       ],
       "design": [
-        "네모와 세모 조각을 이은 세로줄이 가운데 면을 채우고 넓은 띠가 바깥을 두른 구성이라, 메뉴 테두리나 화면 분할 무늬로 옮기기 좋다.",
-        "조각마다 색이 다르지만 크기와 방향에 규칙이 있어 복잡해도 한 덩어리로 보인다."
+        "원문의 보자기는 네모와 비스듬한 세모 조각의 세로줄, 넓은 바깥 띠, 가운데 작은 리본이 핵심이다.",
+        "원문의 보자기처럼 자홍, 청록, 노랑, 남색, 흰색을 흩어 놓고 검은 조각은 적게 넣어 눈을 끊는다.",
+        "링크한 다른 조각보처럼 띠를 여러 겹 두르고 안쪽 조각을 잘게 하면 가운데로 모이는 테두리 무늬가 된다."
       ],
       "caution": [
-        "면 분할만 따오면 서양 추상화처럼 보일 수 있다. 바느질 선과 천의 질감을 함께 살린다."
+        "링크한 다른 조각보는 20세기 것으로 설명된 다른 유물이다. 19세기 고증에 그대로 쓰지 않는다.",
+        "보자기가 모두 조각보는 아니며, 조각보도 늘 원색은 아니다.",
+        "면 분할만 따오면 서양 추상화처럼 보일 수 있으니 이음선, 주름, 끈을 함께 그린다."
       ],
       "sources": [
         {
@@ -978,9 +1038,25 @@
         {
           "label": "한국민족문화대백과사전, 보자기",
           "url": "https://encykorea.aks.ac.kr/Article/E0023523"
+        },
+        {
+          "label": "위키미디어 공용, 아시아 미술관 전시 조각보 사진 설명",
+          "url": "https://commons.wikimedia.org/wiki/File:Korea-Joseon-Bojagi-01.jpg"
+        },
+        {
+          "label": "위키미디어 공용, 호놀룰루 미술관 조각보 사진 설명",
+          "url": "https://commons.wikimedia.org/wiki/File:Wrapping_cloth_from_Korea,_Honolulu_Museum_of_Art,_13784.1.JPG"
+        },
+        {
+          "label": "위키미디어 공용, 무늬 보자기 전시 사진",
+          "url": "https://commons.wikimedia.org/wiki/File:Bojagi_for_queen.jpg"
+        },
+        {
+          "label": "한국민족문화대백과사전, 수로왕",
+          "url": "https://encykorea.aks.ac.kr/Article/E0031325"
         }
       ],
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "hanbok-workwear",
