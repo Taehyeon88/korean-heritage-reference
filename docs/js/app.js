@@ -348,7 +348,6 @@ function showDetail(item) {
         h("p", { class: "detail-category" }, item.categoryLabel),
         h("h1", {}, item.title),
         h("p", { class: "detail-subtitle" }, item.subtitle),
-        !item.reviewed && h("p", { class: "unreviewed" }, "아직 사람이 검수하지 않은 자료입니다."),
         h("p", { class: "detail-summary" }, item.summary),
         h("div", { class: "opinion" },
           h("p", { class: "opinion-label" }, "AI가 쓴 의견입니다. 고증 자료가 아닙니다."),

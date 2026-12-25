@@ -162,7 +162,6 @@ dt { color: var(--muted); }
 .rights section > * + * { margin-top: 16px; }
 .rights .badge { display: block; }
 .rights .credit { font-size: 15px; }
-.unreviewed { color: var(--red); font-size: 15px; }
 
 /* 확대 보기 */
 .zoom { width: 100%; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: var(--margin); border: 0; color: inherit; background: var(--surface); text-align: center; }
