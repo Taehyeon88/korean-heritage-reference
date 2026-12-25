@@ -3925,6 +3925,156 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "najeon-lotus-scroll-box",
+      "title": "나전 칠 모란넝쿨 무늬 상자",
+      "subtitle": "큼직한 꽃과 금속선 넝쿨을 놓은 조선의 나전 상자 (국립중앙박물관 덕수3712)",
+      "category": [
+        "prop",
+        "pattern"
+      ],
+      "topic": [
+        "공예·예술"
+      ],
+      "era": [
+        "조선 전기",
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "갈색",
+        "검정",
+        "흰색"
+      ],
+      "material": [
+        "금속"
+      ],
+      "mood": [
+        "화려함"
+      ],
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk003/2017/0511154643860/700/duk003712-00-00.jpg",
+        "large": "https://www.museum.go.kr/relic_image/PS01001001/duk003/2017/0511154643860/duk003712-00-00.jpg",
+        "width": 3000,
+        "height": 2000,
+        "alt": "짙은 갈색 칠 바탕에 무지갯빛 자개 꽃과 잎을 가득 붙인 낮고 네모난 상자",
+        "focus": "50% 55%",
+        "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=1285",
+        "caption": "전체: 낮은 네모 상자의 윗면과 옆면을 덮은 꽃과 넝쿨"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[나전 칠 모란넝쿨 무늬 상자(덕수3712)] 국립중앙박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "뚜껑을 걸쳐 놓은 모습: 무늬 없이 어두운 몸통 위를 덮는 뚜껑",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk003/2017/0511154643860/700/duk003712-00-01.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk003/2017/0511154643860/duk003712-00-01.jpg",
+          "width": 3000,
+          "height": 2000,
+          "alt": "자개로 덮은 뚜껑이 무늬 없는 검은 몸통에 비스듬히 기대어 있다",
+          "focus": "55% 55%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=1285",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[나전 칠 모란넝쿨 무늬 상자(덕수3712)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "옆면: 두 송이 큰 꽃, S자로 도는 꼰 금속선 줄기, 자개의 잔금",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk003/2017/0511154643860/700/duk003712-00-02.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk003/2017/0511154643860/duk003712-00-02.jpg",
+          "width": 3000,
+          "height": 2000,
+          "alt": "정면에서 본 상자 옆면. 뾰족한 꽃잎의 꽃 두 송이가 넝쿨 선으로 이어져 있다",
+          "focus": "50% 55%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=1285",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[나전 칠 모란넝쿨 무늬 상자(덕수3712)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "윗면: 네 송이 꽃을 감는 넝쿨, 사이의 나비 모양, 가장자리를 두른 자개 띠",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk003/2017/0511154643860/700/duk003712-00-06.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk003/2017/0511154643860/duk003712-00-06.jpg",
+          "width": 3000,
+          "height": 2000,
+          "alt": "정사각형 윗면. 네 모서리 가까이에 큰 꽃이 있고 사이에 잎 조각과 나비 모양이 흩어져 있다",
+          "focus": "50% 55%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=1285",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[나전 칠 모란넝쿨 무늬 상자(덕수3712)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "안쪽: 무늬 없는 바닥과 노란 옆널, 어두운 테두리 (붉은 글씨는 '덕3712')",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk003/2017/0511154643860/700/duk003712-00-07.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk003/2017/0511154643860/duk003712-00-07.jpg",
+          "width": 3000,
+          "height": 2000,
+          "alt": "네모난 상자 한 짝의 안쪽. 누렇게 바랜 바닥과 노란 안벽, 어두운 테두리가 보인다",
+          "focus": "50% 55%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=1285",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[나전 칠 모란넝쿨 무늬 상자(덕수3712)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "상상한 장면: 조선의 한 공방에서 장인이 휘어진 자개를 꽃잎과 잎사귀 모양으로 오려 낸다. 칠한 상자에 대고 망치로 톡톡 두드리자, 납작해진 조각에 잔금이 거미줄처럼 번진다. 장인은 버리지 않는다. 그 금이 빛을 잘게 갈라 또 하나의 무늬가 되기 때문이다. 꽃 사이에는 가는 금속선을 휘어 넝쿨 줄기를 잇는다. 뚜껑을 들어 덮자 어두운 몸통이 사라지고 꽃밭만 남는다.",
+      "facts": [
+        "국립중앙박물관의 '나전 칠 모란넝쿨 무늬 상자'(螺鈿漆牡丹唐草文箱子, 소장품번호 덕수3712)는 조선의 상자다. 크기는 높이 12cm, 가로와 세로 각 28cm다.",
+        "박물관의 명칭은 모란넝쿨이지만, 같은 페이지의 설명은 뚜껑 전체에 연꽃넝쿨 무늬를 놓았다고 적는다.",
+        "뚜껑을 위에서 덮어씌우는 형태의 상자다.",
+        "휘어진 자개를 무늬대로 오려 망치로 때려 붙이는 타발법을 써서, 무늬 면에 생긴 균열이 또 다른 무늬 효과를 낸다.",
+        "꽃과 잎에 비해 가늘어 보이는 넝쿨 줄기는 금속선을 써서 고려시대 기법의 흔적을 보여 준다.",
+        "박물관은 고려 나전칠기에 비해 무늬 구성은 다소 느슨해졌지만 큼직한 꽃무늬를 과감하게 놓은 조선 나전칠기의 특징을 보여 준다고 설명한다.",
+        "재질은 골각패갑의 나전으로 분류되어 있다. 나전은 전복이나 조개 껍데기를 얇게 갈아 무늬대로 오려 물건 표면에 박는 장식 기법이다."
+      ],
+      "design": [
+        "어두운 적갈색 바탕에 자개의 분홍·연두 빛을 큰 조각으로 흩어 대비를 낸다. 조각마다 잔금을 넣는다.",
+        "가는 S자 선이 큰 꽃을 감아 돌고 초승달 모양 잎이 빈틈을 채운다. 윗면은 가장자리 띠로 틀을 잡는다."
+      ],
+      "caution": [
+        "명칭은 모란, 설명은 연꽃으로 다르니 꽃 이름을 하나로 단정하지 않는다.",
+        "만든 때는 '조선'까지만 확인된다. 특정 세기의 물건으로 쓰지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "국립중앙박물관, 나전 칠 모란넝쿨 무늬 상자(덕수3712)",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=1285"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
