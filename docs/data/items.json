@@ -2301,6 +2301,211 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "haman-nakhwa-nori",
+      "title": "함안 낙화놀이",
+      "subtitle": "연못 위 줄에 낙화봉을 매달아 불티를 내리는 불놀이",
+      "category": [
+        "effect",
+        "event"
+      ],
+      "topic": [
+        "놀이·공연"
+      ],
+      "era": [
+        "조선 후기",
+        "현대"
+      ],
+      "tradition": "재현",
+      "color": [
+        "노랑",
+        "파랑",
+        "검정",
+        "흰색"
+      ],
+      "material": [
+        "종이",
+        "직물"
+      ],
+      "mood": [
+        "신비로움",
+        "화려함"
+      ],
+      "image": {
+        "thumb": "https://www.haman.go.kr/board/image.do?idx=17201912&name=0304+%EC%A0%9C32%ED%9A%8C+%ED%95%A8%EC%95%88%EB%82%99%ED%99%94%EB%86%80%EC%9D%B4+%EA%B3%B5%EA%B0%9C%ED%96%89%EC%82%AC+%EA%B0%9C%EC%B5%9C2.JPG&gcode=32",
+        "large": "https://www.haman.go.kr/board/image.do?idx=17201912&name=0304+%EC%A0%9C32%ED%9A%8C+%ED%95%A8%EC%95%88%EB%82%99%ED%99%94%EB%86%80%EC%9D%B4+%EA%B3%B5%EA%B0%9C%ED%96%89%EC%82%AC+%EA%B0%9C%EC%B5%9C2.JPG&gcode=32",
+        "width": 1024,
+        "height": 683,
+        "alt": "해 질 녘 연못에서 흰옷을 입은 사람들이 작은 배 위에서 긴 막대 끝의 불을 들고 있고, 앞쪽으로 노란 불티가 줄줄이 떨어진다",
+        "focus": "38% 50%",
+        "page": "https://www.haman.go.kr/00956/00958.web?gcode=32&idx=17201912&amode=view",
+        "caption": "점화 장면: 배 위의 흰옷과 횃불, 줄에 매달린 낙화봉, 눈처럼 떨어지는 불티와 수면 반사"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "함안군청 보도자료(2025), 공공누리 제1유형, https://www.haman.go.kr"
+      },
+      "gallery": [
+        {
+          "caption": "다리 옆에서 본 모습: 난간 너머로 불티가 빛의 커튼처럼 이어지고 남색 하늘과 대비된다",
+          "thumb": "https://www.haman.go.kr/board/image.do?idx=17203586&name=0505+%EA%B3%A0%EC%9A%94%ED%95%9C+%EC%97%B0%EB%AA%BB+%EC%9C%84+%EA%B0%90%EB%8F%99%EC%9D%98+%EB%B6%88%EA%BD%83_%E2%80%98%ED%95%A8%EC%95%88%EB%82%99%ED%99%94%EB%86%80%EC%9D%B4%E2%80%99%EB%B0%A9%EB%AC%B8%EA%B0%9D%EC%9D%98+%EB%A7%88%EC%9D%8C%EC%9D%84+%EC%88%98%EB%86%93%EB%8B%A41.jpg&gcode=32",
+          "large": "https://www.haman.go.kr/board/image.do?idx=17203586&name=0505+%EA%B3%A0%EC%9A%94%ED%95%9C+%EC%97%B0%EB%AA%BB+%EC%9C%84+%EA%B0%90%EB%8F%99%EC%9D%98+%EB%B6%88%EA%BD%83_%E2%80%98%ED%95%A8%EC%95%88%EB%82%99%ED%99%94%EB%86%80%EC%9D%B4%E2%80%99%EB%B0%A9%EB%AC%B8%EA%B0%9D%EC%9D%98+%EB%A7%88%EC%9D%8C%EC%9D%84+%EC%88%98%EB%86%93%EB%8B%A41.jpg&gcode=32",
+          "width": 1024,
+          "height": 682,
+          "alt": "밤의 연못 위로 노란 불티가 촘촘히 쏟아지고 오른쪽에는 돌난간이 있는 다리가 뻗어 있다",
+          "focus": "35% 55%",
+          "page": "https://www.haman.go.kr/00956/00958.web?gcode=32&idx=17203586&amode=view",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "함안군청 보도자료(2025), 공공누리 제1유형, https://www.haman.go.kr"
+          }
+        },
+        {
+          "caption": "불티 세부: 가는 세로 줄기가 빽빽하게 겹쳐 아래로 갈수록 빛 덩어리가 된다",
+          "thumb": "https://www.haman.go.kr/board/image.do?idx=17201912&name=0304+%EC%A0%9C32%ED%9A%8C+%ED%95%A8%EC%95%88%EB%82%99%ED%99%94%EB%86%80%EC%9D%B4+%EA%B3%B5%EA%B0%9C%ED%96%89%EC%82%AC+%EA%B0%9C%EC%B5%9C3.JPG&gcode=32",
+          "large": "https://www.haman.go.kr/board/image.do?idx=17201912&name=0304+%EC%A0%9C32%ED%9A%8C+%ED%95%A8%EC%95%88%EB%82%99%ED%99%94%EB%86%80%EC%9D%B4+%EA%B3%B5%EA%B0%9C%ED%96%89%EC%82%AC+%EA%B0%9C%EC%B5%9C3.JPG&gcode=32",
+          "width": 1024,
+          "height": 683,
+          "alt": "화면 아래를 가득 채운 황금색 불티 줄기와 그 뒤 난간에 늘어선 구경꾼들",
+          "focus": "50% 65%",
+          "page": "https://www.haman.go.kr/00956/00958.web?gcode=32&idx=17201912&amode=view",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "함안군청 보도자료(2025), 공공누리 제1유형, https://www.haman.go.kr"
+          }
+        },
+        {
+          "caption": "연못 전체: 줄지은 낙화봉에서 불티가 비스듬히 날리고 불 밝힌 정자가 수면에 비친다",
+          "thumb": "https://www.haman.go.kr/board/image.do?idx=17174367&name=%EC%A0%9C29%ED%9A%8C%ED%95%A8%EC%95%88%EB%82%99%ED%99%94%EB%86%80%EC%9D%B471.jpg&gcode=2688",
+          "large": "https://www.haman.go.kr/board/image.do?idx=17174367&name=%EC%A0%9C29%ED%9A%8C%ED%95%A8%EC%95%88%EB%82%99%ED%99%94%EB%86%80%EC%9D%B471.jpg&gcode=2688",
+          "width": 1024,
+          "height": 534,
+          "alt": "검은 밤 연못에 주황 불빛이 넓게 깔리고 왼쪽에 분홍빛 조명을 받은 정자가 서 있다",
+          "focus": "30% 55%",
+          "page": "https://www.haman.go.kr/00956/00959.web?amode=view&idx=17174367&gcode=2688",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "함안군청 기획특집(2022), 공공누리 제1유형, https://www.haman.go.kr"
+          }
+        },
+        {
+          "caption": "낮의 점화 장면: 네모난 뗏목에서 흰옷 입은 사람들이 횃불을 들고, 줄에는 낙화봉이 빼곡하다",
+          "thumb": "https://www.haman.go.kr/board/image.do?idx=17203586&name=0505+%EA%B3%A0%EC%9A%94%ED%95%9C+%EC%97%B0%EB%AA%BB+%EC%9C%84+%EA%B0%90%EB%8F%99%EC%9D%98+%EB%B6%88%EA%BD%83_%E2%80%98%ED%95%A8%EC%95%88%EB%82%99%ED%99%94%EB%86%80%EC%9D%B4%E2%80%99%EB%B0%A9%EB%AC%B8%EA%B0%9D%EC%9D%98+%EB%A7%88%EC%9D%8C%EC%9D%84+%EC%88%98%EB%86%93%EB%8B%A44-2.jpg&gcode=32",
+          "large": "https://www.haman.go.kr/board/image.do?idx=17203586&name=0505+%EA%B3%A0%EC%9A%94%ED%95%9C+%EC%97%B0%EB%AA%BB+%EC%9C%84+%EA%B0%90%EB%8F%99%EC%9D%98+%EB%B6%88%EA%BD%83_%E2%80%98%ED%95%A8%EC%95%88%EB%82%99%ED%99%94%EB%86%80%EC%9D%B4%E2%80%99%EB%B0%A9%EB%AC%B8%EA%B0%9D%EC%9D%98+%EB%A7%88%EC%9D%8C%EC%9D%84+%EC%88%98%EB%86%93%EB%8B%A44-2.jpg&gcode=32",
+          "width": 1024,
+          "height": 682,
+          "alt": "큰 나무와 아치 다리가 있는 연못에서 흰옷을 입은 사람들이 갈색 뗏목 두 척에 서서 횃불을 들고 있다",
+          "focus": "40% 60%",
+          "page": "https://www.haman.go.kr/00956/00958.web?gcode=32&idx=17203586&amode=view",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "함안군청 보도자료(2025), 공공누리 제1유형, https://www.haman.go.kr"
+          }
+        },
+        {
+          "caption": "놀이 장소의 정자 무진정(낮): 현판, 붉은 나무 기둥, 들린 처마, 돌 기단",
+          "thumb": "https://www.haman.go.kr/board/image.do?idx=17174367&name=%EB%AC%B4%EC%A7%84%EC%A0%951.JPG&gcode=2688",
+          "large": "https://www.haman.go.kr/board/image.do?idx=17174367&name=%EB%AC%B4%EC%A7%84%EC%A0%951.JPG&gcode=2688",
+          "width": 1024,
+          "height": 652,
+          "alt": "파란 하늘 아래 '無盡亭' 현판을 건 목조 정자가 돌 기단 위에 서 있다",
+          "focus": "50% 45%",
+          "page": "https://www.haman.go.kr/00956/00959.web?amode=view&idx=17174367&gcode=2688",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "함안군청 기획특집(2022), 공공누리 제1유형, https://www.haman.go.kr"
+          }
+        }
+      ],
+      "summary": "함안에는 선조 때 군수로 온 정구가 군민의 안녕을 빌며 낙화놀이를 시작했다는 이야기가 전해진다. 1890년 사월 초파일, 군수 오횡묵은 읍성의 낙화놀이를 보고 글을 남겼다. 꽃이 피어 봄이 머무는 듯 붉고, 별 무더기처럼 밝아 밤이 돌아오지 않는다는 것이었다. 일제강점기에 끊긴 놀이는 뒷날 괴항마을 청년들이 무진정에서 다시 살렸다. 지금도 뗏목을 탄 사람들이 연못 위 낙화봉에 하나하나 불을 붙인다.",
+      "facts": [
+        "매년 사월 초파일에 경남 함안군 함안면 괴산리 무진정 일원에서 여는 불놀이다.",
+        "낙화봉은 괴항마을 사람들이 참나무 숯가루를 한지에 광목심지와 함께 꼬아 만든다.",
+        "완성한 낙화봉은 두께 1~1.5cm, 길이 15~20cm가량이다.",
+        "낙화봉을 연못 위 줄에 매달고 뗏목을 타고 불을 붙인다. 개수는 자료에 따라 2,500개에서 3,000여 개로 다르게 적는다.",
+        "고유제를 지낸 뒤 점화하며, 낙화 감상은 약 2시간 이어진다.",
+        "정구가 시작했다는 것은 구술 전승이다.",
+        "『함안총쇄록』에는 1890년과 1892년 사월 초파일에 함안 읍성 전역에서 낙화놀이를 즐겼다는 기록이 있다.",
+        "디지털함안문화대전 '함안낙화놀이' 항목은 1910년 무렵 중단되었고 1960년 괴항마을 청년회가 재연했으며 1985년부터 정례화되었다고 적는다. 복원 시기를 같은 누리집의 '봄밤, 불꽃의 향연' 글은 1980년대 초로, 서울신문은 1985년으로 적는다.",
+        "2008년 10월 30일 경상남도 무형문화재로 지정되었고, 지금 명칭은 경상남도 무형유산이다.",
+        "디지털함안문화대전은 함안의 낙화봉만 숯 말고 다른 부재료를 넣지 않는다고 설명한다."
+      ],
+      "design": [
+        "노란 점과 세로 줄기의 불티를 남색 밤과 검은 물에 대비시키고, 수면 반사로 빛을 두 배로 늘린다.",
+        "수평 줄에 낙화봉을 촘촘히 매달아 연못을 빛의 커튼으로 채운다.",
+        "마법 효과로 옮기면 넓은 범위에 천천히 내리고 바람에 흩날리는 불비가 된다."
+      ],
+      "caution": [
+        "폭죽처럼 하늘에서 터뜨리지 않는다. 불티는 줄에 매단 낙화봉에서 떨어진다.",
+        "사진의 전등 조명은 오늘날 것이다. 다리는 놓은 시기를 확인하지 못했다.",
+        "1890년 기록의 놀이 장소는 읍성이다. 연못 사진을 그때 장면으로 쓰지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "함안군청 보도자료, 제32회 함안낙화놀이 (2025-05-06)",
+          "url": "https://www.haman.go.kr/00956/00958.web?gcode=32&idx=17203586&amode=view"
+        },
+        {
+          "label": "함안군청 보도자료, 제32회 함안낙화놀이 공개행사 안내 (2025-03-04)",
+          "url": "https://www.haman.go.kr/00956/00958.web?gcode=32&idx=17201912&amode=view"
+        },
+        {
+          "label": "함안군청 기획특집, 함안 무진정 낙화놀이 (2022-10-25)",
+          "url": "https://www.haman.go.kr/00956/00959.web?amode=view&idx=17174367&gcode=2688"
+        },
+        {
+          "label": "디지털함안문화대전, 함안낙화놀이",
+          "url": "https://www.grandculture.net/haman/toc/GC06200515"
+        },
+        {
+          "label": "디지털함안문화대전, 함안 낙화 놀이: 봄밤, 불꽃의 향연",
+          "url": "https://haman.grandculture.net/haman/toc/GC06201355"
+        },
+        {
+          "label": "국가유산청 월간 국가유산사랑, 낙화놀이 (2024-05-31)",
+          "url": "https://www.khs.go.kr/cop/bbs/selectBoardArticle.do?nttId=88550&bbsId=BBSMSTR_1008&mn=NS_01_09_01"
+        },
+        {
+          "label": "국가유산포털, 함안낙화놀이",
+          "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2223800330000"
+        },
+        {
+          "label": "서울신문, 함안 낙화놀이 안내 기사 (2023-05-22)",
+          "url": "https://m.seoul.co.kr/news/2023/05/22/20230522500144"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
