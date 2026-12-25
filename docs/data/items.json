@@ -4360,6 +4360,190 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "gangneung-danoje",
+      "title": "강릉단오제",
+      "subtitle": "대관령서낭을 모시는 강릉의 단오 축제",
+      "category": [
+        "event",
+        "clothing",
+        "character"
+      ],
+      "topic": [
+        "설화·신앙",
+        "놀이·공연"
+      ],
+      "era": [
+        "조선 후기",
+        "현대"
+      ],
+      "tradition": "재현",
+      "color": [
+        "빨강",
+        "흰색",
+        "파랑",
+        "초록",
+        "노랑"
+      ],
+      "material": [],
+      "mood": [
+        "화려함",
+        "신비로움"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/e78508a3-0813-4621-aefa-f9ba047247b6?preset=page",
+        "large": "https://devin.aks.ac.kr/image/e78508a3-0813-4621-aefa-f9ba047247b6?preset=orig",
+        "width": 806,
+        "height": 1200,
+        "alt": "흰 천막 아래 두 사람이 마주 춤추고, 뒤에는 긴 색 띠 장식과 푸른 나뭇가지, 종이꽃처럼 보이는 장식을 올린 상, 둘러앉은 구경꾼이 있다",
+        "focus": "50% 60%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0001082",
+        "caption": "조상굿: 나무 뼈대에 흰 천을 씌운 굿당, 높이 건 색 띠 장식, 춤추는 두 사람과 둘러앉은 사람들"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[강릉단오제 / 조상굿] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "부정굿: 붉은 갓과 비치는 흰 겉옷, 손에 든 바가지, 뒤의 색색 둥근 꽃 장식",
+          "thumb": "https://devin.aks.ac.kr/image/72188b24-d0ab-492a-a286-4ae6013b675e?preset=page",
+          "large": "https://devin.aks.ac.kr/image/72188b24-d0ab-492a-a286-4ae6013b675e?preset=orig",
+          "width": 1153,
+          "height": 1200,
+          "alt": "장식한 붉은 갓과 흰 옷 차림의 사람이 바가지를 들고 여인 그림이 있는 제단 앞에 선 모습",
+          "focus": "55% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0001082",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[강릉단오제 / 부정굿] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "성주굿: 검은 갓, 흰 소매의 붉은 끝동, 붉은 치마 위 남색 겉옷과 연두 띠, 양손의 천",
+          "thumb": "https://devin.aks.ac.kr/image/9837e17c-3c3a-4188-817a-619dcc13114e?preset=page",
+          "large": "https://devin.aks.ac.kr/image/9837e17c-3c3a-4188-817a-619dcc13114e?preset=orig",
+          "width": 779,
+          "height": 1200,
+          "alt": "검은 갓을 쓰고 붉은 치마와 남색 겉옷을 입은 사람이 양팔을 벌리고 춤추는 전신 모습",
+          "focus": "45% 40%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0001082",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[강릉단오제 성주굿] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "그네뛰기: 붉고 노란 띠를 감은 높은 그네 틀과 아래를 가득 메운 구경꾼",
+          "thumb": "https://devin.aks.ac.kr/image/29e91f88-6ca3-45d1-98c0-24791f9e7212?preset=page",
+          "large": "https://devin.aks.ac.kr/image/29e91f88-6ca3-45d1-98c0-24791f9e7212?preset=orig",
+          "width": 1193,
+          "height": 1200,
+          "alt": "흐린 하늘 아래 높은 그네를 타는 초록 저고리 붉은 치마 차림의 사람과 모래밭 둘레의 구경꾼들",
+          "focus": "50% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0001082",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[강릉단오제 / 그네뛰기] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "투호놀이: 붉은 살을 한 움큼 쥔 한복 차림 사람들과 검은 투호 통",
+          "thumb": "https://devin.aks.ac.kr/image/f63f4e32-051b-4aa1-abda-fe34e3576cc2?preset=page",
+          "large": "https://devin.aks.ac.kr/image/f63f4e32-051b-4aa1-abda-fe34e3576cc2?preset=orig",
+          "width": 1200,
+          "height": 796,
+          "alt": "모래밭에서 긴 살을 든 여러 사람이 통 여러 개가 달린 투호 병 앞에 줄지어 선 모습",
+          "focus": "45% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0001082",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[강릉단오제 투호놀이] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "소제: 해 질 녘 자갈밭에서 나뭇가지와 장식을 태우는 큰 불, 그 앞에 엎드려 절하는 사람들",
+          "thumb": "https://devin.aks.ac.kr/image/b700f78d-f23d-4140-818d-38fcda8fcd91?preset=page",
+          "large": "https://devin.aks.ac.kr/image/b700f78d-f23d-4140-818d-38fcda8fcd91?preset=orig",
+          "width": 1200,
+          "height": 784,
+          "alt": "푸르스름한 저녁 하늘 아래 높이 치솟는 불길과 검은 연기, 둘레에서 절하는 사람들",
+          "focus": "62% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0001082",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[강릉단오제 소제] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "전해지기로는 학산의 한 처녀가 해가 떠 있는 샘물을 마신 뒤 아이를 낳았다. 버려진 아이를 학과 산짐승이 돌보았고, 그는 범일 국사가 되었다가 죽어 대관령 서낭신이 되었다. 뒤에 서낭은 정씨 집 딸을 아내로 맞으려 했고, 호랑이가 처녀를 업어 갔다고 한다. 강릉단오제는 대관령에서 이 서낭을 모셔 와 굿과 탈놀이, 그네로 함께 즐기며 안녕과 풍년을 비는 축제다.",
+      "facts": [
+        "한국민족문화대백과사전은 음력 4월 5일부터 5월 7일까지 대관령서낭을 제사하며 산길의 안전, 풍작과 풍어, 집안의 태평을 비는 마을축제로 정의한다. 유네스코는 4주에 걸친 축제로 설명한다.",
+        "4월 15일 대관령에서 서낭과 산신에 제사하고, 신들린 듯 흔들리는 나무를 신목으로 베어 서낭과 함께 모셔 온다. 호랑이가 정씨 딸을 업어 가 서낭의 아내로 삼은 날이 이날이라고 전한다.",
+        "신주 빚기는 음력 3월 20일부터였으나, 백과사전은 1988년 공개행사로 바뀌며 지금은 4월 5일부터 한다고 적는다.",
+        "5월 1일 본제가 시작되면 화개(花蓋)를 모시고 굿당으로 가 굿과 관노가면극을 한다. 굿은 부정굿, 축원굿, 조상굿, 성주굿, 심청굿 등으로 이어진다.",
+        "백과사전의 절차 설명은 5월 6일 소제에서 신간과 화개를 비롯해 단오제를 위해 만든 것을 모두 태우고 서낭을 대관령으로 돌려보내며 끝난다. 1988년 공개행사로 바뀐 뒤 현재는 음력 4월 5일 신주 빚기에서 5월 7일 송신제까지 진행한다고 적는다.",
+        "그네, 씨름, 줄다리기, 윷, 궁도 같은 놀이가 열리고 남대천변에 난장이 선다.",
+        "관노가면극은 장자마리 개시, 양반광대와 소매각시의 사랑, 시시딱딱이의 훼방, 소매각시의 소생으로 이어지는 네 마당이다.",
+        "가면극의 양반광대는 관을 쓰고 청색 도포를 입고 긴 담뱃대와 긴 수염을 갖추며, 소매각시는 노랑 저고리에 분홍 치마를 입는다. 시시딱딱이는 검붉고 험상궂은 탈을 쓴다.",
+        "시작 시기는 알 수 없다. 백과사전은 남효온의 『추강냉화』(1477) 기록을 강릉단오제로 추정하게 하는 것으로, 1603년 허균의 구경 기록을 약 400년 전에도 거행한 근거로 들고, 9세기 이전에 시작되었을 것으로 추측한다.",
+        "1967년 국가무형유산(당시 중요무형문화재)으로 지정되었다. 유네스코 등재는 백과사전이 2005년 11월로, 유네스코 누리집이 2008년 대표목록 등재(2005년 처음 선포)로 적는다."
+      ],
+      "design": [
+        "나무 뼈대와 흰 천의 굿당에 긴 색 띠 장식과 푸른 가지를 높이 세워 시선을 위로 모은다.",
+        "흰 바탕에 붉은 치마, 남색 겉옷, 연두 띠처럼 원색을 겹쳐 춤꾼을 띄운다.",
+        "소제 장면은 해 질 녘의 큰 불과 절하는 무리로 연출한다."
+      ],
+      "caution": [
+        "사진은 촬영 연도를 모르는 현대의 행사다. 확성기, 운동복 등이 함께 찍혀 옛 모습으로 그대로 쓰지 않는다.",
+        "실제로 전승되는 제의이니 신을 괴물이나 적으로 바꿀 때 주의한다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 강릉단오제",
+          "url": "https://encykorea.aks.ac.kr/Article/E0001082"
+        },
+        {
+          "label": "한국민족문화대백과사전, 강릉 관노탈놀이",
+          "url": "https://encykorea.aks.ac.kr/Article/E0001076"
+        },
+        {
+          "label": "UNESCO, Gangneung Danoje festival",
+          "url": "https://ich.unesco.org/en/RL/gangneung-danoje-festival-00114"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
