@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
     {
       "id": "oeri-landscape-demon-tile",
@@ -7,7 +7,7 @@
       "subtitle": "부여 외리 문양전 가운데 하나",
       "category": [
         "character",
-        "prop"
+        "pattern"
       ],
       "topic": [
         "설화·신앙"
@@ -157,7 +157,7 @@
           "url": "https://encykorea.aks.ac.kr/Article/E0025263"
         }
       ],
-      "reviewed": true
+      "reviewed": false
     },
     {
       "id": "geunjeongjeon",
@@ -357,7 +357,6 @@
       "subtitle": "신윤복의 풍속화",
       "category": [
         "clothing",
-        "character",
         "event"
       ],
       "topic": [
@@ -558,7 +557,7 @@
           "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=109850"
         }
       ],
-      "reviewed": true
+      "reviewed": false
     },
     {
       "id": "royal-early-breakfast",
@@ -714,9 +713,7 @@
       "title": "강령탈춤",
       "subtitle": "황해도에서 전해진 탈춤",
       "category": [
-        "event",
-        "character",
-        "clothing"
+        "event"
       ],
       "topic": [
         "놀이·공연"
@@ -891,7 +888,7 @@
           "url": "https://encykorea.aks.ac.kr/Article/E0042860"
         }
       ],
-      "reviewed": true
+      "reviewed": false
     },
     {
       "id": "crane-cloud-maebyeong",
@@ -1735,8 +1732,7 @@
       "title": "일월오봉도",
       "subtitle": "임금의 자리 뒤에 놓던 해·달·다섯 봉우리 병풍",
       "category": [
-        "pattern",
-        "background"
+        "pattern"
       ],
       "topic": [
         "궁중·의례",
@@ -1915,8 +1911,7 @@
       "title": "강서대묘 사신도",
       "subtitle": "고구려 무덤의 네 방위 신수 (화면은 모사도)",
       "category": [
-        "character",
-        "effect"
+        "character"
       ],
       "topic": [
         "설화·신앙"
@@ -2097,8 +2092,7 @@
       "title": "신기전과 화차",
       "subtitle": "세종 때의 로켓 화살과 문종 때의 수레 (사진의 수레는 복원품)",
       "category": [
-        "weapon",
-        "effect"
+        "weapon"
       ],
       "topic": [
         "군사"
@@ -2625,9 +2619,7 @@
       "title": "처용무",
       "subtitle": "다섯 방위의 색을 입고 탈을 쓴 처용의 춤",
       "category": [
-        "event",
-        "character",
-        "clothing"
+        "event"
       ],
       "topic": [
         "궁중·의례",
@@ -3256,8 +3248,7 @@
       "title": "까치호랑이",
       "subtitle": "큰 눈의 호랑이와 소나무 위의 까치",
       "category": [
-        "character",
-        "pattern"
+        "character"
       ],
       "topic": [
         "설화·신앙",
@@ -3732,8 +3723,7 @@
       "title": "금령총 금관",
       "subtitle": "곱은옥 없이 금판만 매단 신라의 작은 금관 (국립중앙박물관 본관9663)",
       "category": [
-        "clothing",
-        "pattern"
+        "clothing"
       ],
       "topic": [
         "공예·예술",
@@ -4081,8 +4071,7 @@
       "title": "사인참사검",
       "subtitle": "별자리와 검결을 금으로 새긴 조선의 칼 (국립중앙박물관 덕수1968)",
       "category": [
-        "weapon",
-        "pattern"
+        "weapon"
       ],
       "topic": [
         "설화·신앙",
@@ -4188,8 +4177,7 @@
       "title": "청자 사자형 뚜껑 향로",
       "subtitle": "사자의 입으로 향 연기가 나오는 고려청자 (국립중앙박물관 개성1, 국보)",
       "category": [
-        "prop",
-        "character"
+        "prop"
       ],
       "topic": [
         "공예·예술"
@@ -4366,9 +4354,7 @@
       "title": "강릉단오제",
       "subtitle": "대관령서낭을 모시는 강릉의 단오 축제",
       "category": [
-        "event",
-        "clothing",
-        "character"
+        "event"
       ],
       "topic": [
         "설화·신앙",
@@ -4616,8 +4602,7 @@
       "title": "기마 인물형 토기",
       "subtitle": "말에 탄 주인과 하인 한 쌍의 신라 토기 (국보, 국립중앙박물관 본관9705)",
       "category": [
-        "character",
-        "clothing"
+        "character"
       ],
       "topic": [
         "설화·신앙",
@@ -4803,8 +4788,7 @@
       "title": "훈민정음 해례본",
       "subtitle": "새 글자를 만든 까닭과 쓰는 법을 담아 1446년에 펴낸 목판본 (국보, 간송미술관)",
       "category": [
-        "pattern",
-        "prop"
+        "pattern"
       ],
       "topic": [
         "공예·예술",
@@ -5100,8 +5084,7 @@
       "title": "단원 풍속도첩",
       "subtitle": "김홍도의 화첩에 담긴 일터와 생활 장면",
       "category": [
-        "character",
-        "clothing"
+        "character"
       ],
       "topic": [
         "일상·생업",
@@ -5409,8 +5392,7 @@
       "title": "갓과 조선의 쓰개",
       "subtitle": "흑립, 초립, 패랭이, 전립, 방갓, 전모",
       "category": [
-        "clothing",
-        "character"
+        "clothing"
       ],
       "topic": [
         "일상·생업"
@@ -5768,9 +5750,7 @@
       "title": "의겸 등이 그린 수월관음도",
       "subtitle": "초록 두광을 두르고 바위에 앉은 1730년의 관음보살 (국립중앙박물관 구9954)",
       "category": [
-        "character",
-        "effect",
-        "clothing"
+        "character"
       ],
       "topic": [
         "설화·신앙",
@@ -6269,7 +6249,6 @@
       "title": "성덕대왕신종",
       "subtitle": "비천이 옷자락을 날리며 공양하는 신라의 큰 종",
       "category": [
-        "effect",
         "pattern"
       ],
       "topic": [
@@ -6454,8 +6433,7 @@
       "title": "연등회",
       "subtitle": "등불을 밝혀 복을 비는 불교 행사, 고려의 국가 행사에서 오늘의 연등행렬까지",
       "category": [
-        "event",
-        "background"
+        "event"
       ],
       "topic": [
         "설화·신앙",
@@ -6836,8 +6814,7 @@
       "title": "제주 칠머리당 영등굿",
       "subtitle": "음력 2월에 영등신을 맞아 풍어를 빌고 떠나보내는 마을굿",
       "category": [
-        "event",
-        "background"
+        "event"
       ],
       "topic": [
         "설화·신앙",
@@ -7096,8 +7073,7 @@
       "title": "무예도보통지",
       "subtitle": "정조 때 펴낸 그림 있는 무예서",
       "category": [
-        "weapon",
-        "character"
+        "weapon"
       ],
       "topic": [
         "군사"
@@ -7290,8 +7266,7 @@
       "title": "비격진천뢰와 대완구",
       "subtitle": "날아가 시간차로 터지는 쇠 포탄과 주발 모양 화포 (사진의 화포는 1845년 것)",
       "category": [
-        "weapon",
-        "effect"
+        "weapon"
       ],
       "topic": [
         "군사"
@@ -7444,8 +7419,7 @@
       "title": "평택농악",
       "subtitle": "무동놀이로 이름난 경기 평택의 농악",
       "category": [
-        "event",
-        "clothing"
+        "event"
       ],
       "topic": [
         "놀이·공연"
@@ -7949,7 +7923,6 @@
       "title": "천상열차분야지도",
       "subtitle": "둥근 하늘에 별자리를 새긴 조선의 돌 천문도",
       "category": [
-        "effect",
         "pattern"
       ],
       "topic": [
@@ -8065,7 +8038,6 @@
       "title": "봉수와 봉돈",
       "subtitle": "낮에는 연기, 밤에는 불로 변방의 소식을 잇던 신호 시설",
       "category": [
-        "effect",
         "background"
       ],
       "topic": [
@@ -8185,7 +8157,8 @@
       "title": "사찰 꽃살문",
       "subtitle": "문살 위에 꽃을 새겨 법당 앞을 장식한 나무 창호",
       "category": [
-        "pattern"
+        "pattern",
+        "background"
       ],
       "topic": [
         "설화·신앙",
