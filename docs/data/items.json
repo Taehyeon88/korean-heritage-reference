@@ -10483,6 +10483,124 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "isam-eonwoldo",
+      "title": "이삼 장군 언월도",
+      "subtitle": "'용광사우두성' 명문이 있는 조선 후기 무신의 긴 칼",
+      "category": [
+        "weapon"
+      ],
+      "topic": [
+        "군사"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "갈색",
+        "검정"
+      ],
+      "material": [
+        "금속"
+      ],
+      "mood": [
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/b05ae9f4-8e02-4990-b6cd-1491464351e1?preset=orig",
+        "large": "https://devin.aks.ac.kr/image/b05ae9f4-8e02-4990-b6cd-1491464351e1?preset=orig",
+        "width": 1200,
+        "height": 431,
+        "alt": "돗자리 위에 놓인 긴 자루의 휜 칼, 그 아래 둥근 쇠머리 철퇴와 자루 없는 칼날, 위쪽의 둥근 부채 모양 물건",
+        "focus": "60% 68%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0044562",
+        "caption": "가운데 긴 것이 언월도: 날 아래의 작은 가지와 휜 끝, 마디진 자루. 아래 둘은 같은 일괄의 철퇴와 검"
+      },
+      "license": {
+        "name": "공공누리 자유이용 (제0유형)",
+        "url": "https://www.kogl.or.kr/info/license.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": false,
+        "shareAlike": false,
+        "credit": "[이삼 장군 유물 / 검·철퇴·언월도] 한국민족문화대백과사전, 논산군청, 공공누리 제0유형"
+      },
+      "gallery": [
+        {
+          "caption": "칼이 아니라 같은 유물 일괄의 영정: 검푸른 관복에 사모를 쓴 이삼",
+          "thumb": "https://devin.aks.ac.kr/image/a5a8bf8a-130c-4fd3-bf98-63bd2e5f5265?preset=page",
+          "large": "https://devin.aks.ac.kr/image/a5a8bf8a-130c-4fd3-bf98-63bd2e5f5265?preset=orig",
+          "width": 559,
+          "height": 1200,
+          "alt": "털가죽을 걸친 의자에 앉은 흰 수염의 관리. 검은 사모와 검푸른 관복 차림이고 가슴에 짐승과 구름을 수놓은 흉배가 있다",
+          "focus": "50% 25%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0044562",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[이삼 장군 유물 / 영정첩] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "논산시 누리집의 같은 유물 소개(이용 조건 표시를 확인하지 못함)",
+          "page": "https://www.nonsan.go.kr/tour/html/sub02/020603.html?mode=V&mng_no=158&skey=&sval=&orderby=&GotoPage=1"
+        },
+        {
+          "caption": "국립진주박물관 전시 설명(일본어): 월도가 조선에 들어온 내력. 이삼의 것이 아닌 다른 자료",
+          "page": "https://jinju.museum.go.kr/jpn/html/sub02/020101.html"
+        }
+      ],
+      "summary": "힘과 담략이 뛰어났던 이삼은 1705년 병조판서 김구의 천거로 무과에 급제했다. 영조 때 훈련대장이 되었고, 이듬해 이인좌의 난이 일어나자 관문을 잘 지킨 공으로 함은군에 봉해졌다. '이삼 장군 유물'에는 그의 영정과 검, 철퇴, 그리고 2m에 가까운 언월도 한 자루가 들어 있다. 긴 자루 끝에 휘어 뻗은 날을 단 이 칼에는 '龍光射 牛頭星(용광사우두성)'이라는 명문이 있다.",
+      "facts": [
+        "'이삼 장군 유물'은 영정, 언월도, 철추(철퇴), 검으로 이루어지며 1976년 충청남도 유형문화재로 지정되었다. 한국민족문화대백과사전은 논산시 상월면 주곡리 고택에 소장되어 있다고 적는다. 한국학중앙연구원의 다른 자료는 전립과 전복 차림의 이삼 초상(여기 실은 관복 초상과 다른 그림)이 현재 논산의 백제군사박물관에 있다고 적는다.",
+        "언월도는 길이 191.5cm, 무게 2.9kg이며 '龍光射 牛頭星(용광사우두성)'이라는 명문이 있다.",
+        "이삼(1677~1735)은 1727년 훈련대장이 되었고, 이듬해 이인좌의 난 때 관문을 지킨 공으로 분무공신 2등에 책록되었다.",
+        "한국민족문화대백과사전은 이삼이 지리의 이용, 기계의 제조, 여러 무술에 두루 능통했다고 적는다. 저서로 『관서절요』가 있다.",
+        "조선왕조실록 위키에 따르면 월도는 날이 반달 모양이어서 붙은 이름이며, 크게 보병월도와 마상월도로 나뉜다.",
+        "국립진주박물관의 전시 설명은 임진왜란 때 명나라 기병이 월도로 일본군을 크게 무찌르는 것을 보고 조선이 이를 들여왔다고 적는다.",
+        "『순조실록』에 따르면 1808년 순조가 월도와 십팔기가 실제 적과 맞설 때 쓸 만한지 물었다. 서영보는 삼련법(손, 담력, 발을 단련하는 법)에는 미치지 못해도 전혀 쓸모없지는 않다고 답했다."
+      ],
+      "design": [
+        "사진의 언월도는 자루가 날보다 훨씬 길다. 날은 끝으로 갈수록 휘고 아랫면에 작은 가지가 하나 돋아 실루엣이 뚜렷하다.",
+        "갈색으로 녹슨 날, 마디가 촘촘한 검은 자루, 날 밑의 붉은 갈색 부분을 색 구성으로 쓸 만하다."
+      ],
+      "caution": [
+        "이삼이 이 언월도를 난이나 전투에서 휘둘렀다는 기록은 확인하지 못했다. 그런 장면은 창작으로 다룬다.",
+        "사진의 녹슨 색은 지금의 상태다. 만들었을 때의 색으로 단정하지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 이삼 장군 유물(영정첩·검·철퇴·언월도)",
+          "url": "https://encykorea.aks.ac.kr/Article/E0044562"
+        },
+        {
+          "label": "한국민족문화대백과사전, 이삼",
+          "url": "https://encykorea.aks.ac.kr/Article/E0044556"
+        },
+        {
+          "label": "한국학중앙연구원 Encyves 위키, 이삼 초상",
+          "url": "https://dh.aks.ac.kr/Encyves/wiki/index.php/%EC%9D%B4%EC%82%BC_%EC%B4%88%EC%83%81"
+        },
+        {
+          "label": "조선왕조실록 위키, 마상월도",
+          "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EB%A7%88%EC%83%81%EC%9B%94%EB%8F%84(%E9%A6%AC%E4%B8%8A%E6%9C%88%E5%88%80)"
+        },
+        {
+          "label": "국립진주박물관, 임진왜란실 전시 설명(일본어)",
+          "url": "https://jinju.museum.go.kr/jpn/html/sub02/020101.html"
+        },
+        {
+          "label": "조선왕조실록, 순조 8년 8월 1일 기사",
+          "url": "https://sillok.history.go.kr/id/kwa_10808001_001"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
