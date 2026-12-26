@@ -9595,6 +9595,155 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "yun-duseo",
+      "title": "윤두서",
+      "subtitle": "조선 후기 선비 화가, 얼굴만 떠 있는 자화상",
+      "category": [
+        "character"
+      ],
+      "topic": [
+        "공예·예술"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "노랑",
+        "검정",
+        "갈색"
+      ],
+      "material": [
+        "종이"
+      ],
+      "mood": [
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/1c40f128-1f60-4303-89d6-b3793448362f?preset=page",
+        "large": "https://devin.aks.ac.kr/image/1c40f128-1f60-4303-89d6-b3793448362f?preset=orig",
+        "width": 642,
+        "height": 1200,
+        "alt": "검은 탕건을 쓴 남자의 얼굴이 정면을 보고 있고 긴 수염이 아래로 갈라져 흐른다. 몸은 보이지 않고 바탕은 누렇다",
+        "focus": "50% 25%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0042298",
+        "caption": "윤두서 자화상: 정면의 눈과 올올이 그린 수염"
+      },
+      "license": {
+        "name": "공공누리 제0유형",
+        "url": "https://www.kogl.or.kr/info/licenseType0.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[윤두서 자화상] 한국민족문화대백과사전, 공공누리 제0유형"
+      },
+      "gallery": [
+        {
+          "caption": "윤두서가 그린 「짚신삼기」: 발가락에 줄을 걸고 짚신을 삼는 사람",
+          "thumb": "https://devin.aks.ac.kr/image/7a261fc7-4a0e-4630-991a-785da400d4fc?preset=page",
+          "large": "https://devin.aks.ac.kr/image/7a261fc7-4a0e-4630-991a-785da400d4fc?preset=orig",
+          "width": 791,
+          "height": 1200,
+          "alt": "나무 아래에 수염 난 남자가 앉아 두 발에 건 줄을 손으로 당기고 있는 수묵 그림",
+          "focus": "45% 60%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0062471",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[해남 윤씨 가전 고화첩 일괄 / 짚신삼기] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "윤두서가 그린 「채애도」: 머릿수건을 쓰고 비탈에서 나물 캐는 두 여인",
+          "thumb": "https://devin.aks.ac.kr/image/8b8cee3a-dc4e-4c07-9322-003e87a3f612?preset=page",
+          "large": "https://devin.aks.ac.kr/image/8b8cee3a-dc4e-4c07-9322-003e87a3f612?preset=orig",
+          "width": 991,
+          "height": 1200,
+          "alt": "비탈에서 한 여인은 허리를 굽혀 바구니를 들고 다른 여인은 뒤를 돌아본다. 뒤에 산과 새 한 마리가 있다",
+          "focus": "50% 55%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0062471",
+          "license": {
+            "name": "공공누리 제0유형",
+            "url": "https://www.kogl.or.kr/info/licenseType0.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[해남윤씨가전고화첩 / 채애도 / 윤두서] 한국민족문화대백과사전, 공공누리 제0유형"
+          }
+        },
+        {
+          "caption": "윤두서가 그린 「나귀에서 떨어지는 진단선생」: 인물의 표정과 옷자락의 움직임",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/duk000/2020/0114160801379/700/duk002022-000-80000.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/duk000/2020/0114160801379/700/duk002022-000-80000.jpg",
+          "width": 435,
+          "height": 700,
+          "alt": "나무가 선 들판에서 흰 나귀를 탄 사람이 거꾸로 떨어지고 아이가 달려온다. 왼쪽 위에 글이 있다",
+          "focus": "60% 75%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=1091",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "나귀에서 떨어지는 진단선생(덕수2022), 국립중앙박물관, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "친구 이하곤은 윤두서가 스스로 그린 작은 초상에 글을 붙여, 여섯 자도 안 되는 몸에 사해를 넘어설 뜻이 있다고 적었다. 해남에 남은 국보 자화상이 바로 그 그림으로 추정된다. 화면에는 몸이 보이지 않고 검은 탕건 아래 정면을 쏘아보는 눈과 사방으로 뻗친 수염만 떠 있다. 그런데 적외선 카메라로 비추면 감춰진 도포의 윤곽과 옷깃이 드러난다. 화가는 처음에 몸까지 그렸던 것으로 보인다.",
+      "facts": [
+        "윤두서(1668~1715)는 고산 윤선도의 증손이다. 1696년 이영창 사건에 얽혀 고초를 겪은 뒤 학문과 예술에 힘썼고, 1713년 한양을 떠나 해남으로 돌아갔다.",
+        "자화상은 종이에 옅은 색으로 그린 세로 38.5cm, 가로 20.5cm의 그림으로 1987년 국보가 되었다. 국가유산포털은 제작 시기를 1710년(숙종 36)으로 적는다.",
+        "국립중앙박물관의 X선 조사와 안료 분석에서 원래는 귀까지 그렸던 것으로 나타났다. 백과사전은 처음에는 반신상이었을 것으로 추정하며, 초본인지 완성작인지는 분명하지 않다고 적는다.",
+        "우리역사넷은 적외선 카메라로 찍으면 종이 뒷면에 그린 도포의 윤곽과 옷깃, 동정까지 확인된다고 설명한다. 상반신을 생략한 의도는 알 수 없다고 덧붙인다.",
+        "옛 기록: 이하곤의 문집 『두타초』에는 \"윤효언이 스스로 그린 작은 초상화에 찬한다\"는 글이 실려 있다. 백과사전은 이 자화상에 대한 글로 추정한다.",
+        "아들 윤덕희가 아버지의 그림을 모아 화첩으로 꾸몄고, 이 화첩들이 『해남윤씨 가전 고화첩』이다. 「짚신삼기」와 「나물캐기」(채애도)는 18~19세기에 유행한 풍속화를 앞서 연 작품으로 평가된다.",
+        "국립중앙박물관에 따르면 「나귀에서 떨어지는 진단선생」은 송나라가 섰다는 소식에 진단이 크게 웃다가 나귀에서 떨어진 이야기를 그렸고, 위에 숙종의 시가 있다."
+      ],
+      "design": [
+        "화면 위에서 잘린 검은 탕건, 치켜 올라간 눈썹, 정면을 보는 눈, 갈라져 흐르는 가늘고 긴 수염이 특징이다.",
+        "몸과 귀가 보이지 않아 누런 여백 위에 얼굴만 떠오른다. 선보다 붓질을 겹쳐 얼굴의 음영을 냈다."
+      ],
+      "caution": [
+        "몸과 귀가 없는 지금 모습이 화가의 뜻이었는지는 단정할 수 없다.",
+        "옷 색과 모양은 보이지 않는다. 캐릭터에 몸을 붙이면 창작이다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 윤두서 자화상",
+          "url": "https://encykorea.aks.ac.kr/Article/E0042298"
+        },
+        {
+          "label": "한국민족문화대백과사전, 윤두서",
+          "url": "https://encykorea.aks.ac.kr/Article/E0042297"
+        },
+        {
+          "label": "국가유산포털, 윤두서 자화상(국보)",
+          "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaKdcd=11&ccbaAsno=02400000&ccbaCtcd=36"
+        },
+        {
+          "label": "우리역사넷(국사편찬위원회), 윤두서 자화상",
+          "url": "https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_r300766&code=kc_age_30"
+        },
+        {
+          "label": "한국민족문화대백과사전, 해남 윤씨 가전 고화첩 일괄",
+          "url": "https://encykorea.aks.ac.kr/Article/E0062471"
+        },
+        {
+          "label": "국립중앙박물관, 나귀에서 떨어지는 진단선생(덕수2022)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=1091"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
