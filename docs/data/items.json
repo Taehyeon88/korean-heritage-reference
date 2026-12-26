@@ -9928,6 +9928,178 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "samyeong-daesa",
+      "title": "사명대사 유정",
+      "subtitle": "의승군을 이끌고 왜와 담판한 승려, 삼척 영은사 진영(1788년 추정)",
+      "category": [
+        "character"
+      ],
+      "topic": [
+        "군사",
+        "설화·신앙"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "파랑",
+        "빨강",
+        "초록"
+      ],
+      "material": [],
+      "mood": [
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/650f09e4-9f8f-442a-a585-260f2555b84a?preset=page",
+        "large": "https://devin.aks.ac.kr/image/650f09e4-9f8f-442a-a585-260f2555b84a?preset=orig",
+        "width": 885,
+        "height": 1200,
+        "alt": "민머리에 긴 수염이 난 승려가 푸른 장삼과 붉은 가사를 입고 높은 의자에 앉아 긴 지팡이와 염주를 쥐고 있다. 왼쪽 위에 붉은 바탕의 세로 글씨가 있다",
+        "focus": "50% 25%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0075550",
+        "caption": "삼척 영은사 사명당대선사 진영: 긴 수염, 붉은 가사, 긴 지팡이"
+      },
+      "license": {
+        "name": "공공누리 제0유형",
+        "url": "https://www.kogl.or.kr/info/licenseType0.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[삼척 영은사 사명당대선사 진영] 한국민족문화대백과사전, 월정사 성보박물관, 공공누리 제0유형"
+      },
+      "gallery": [
+        {
+          "caption": "다른 본의 사명대사 영정(소장처는 원문에 없음): 불자를 들고 발받침에 발을 올린 자세",
+          "thumb": "https://devin.aks.ac.kr/image/23795694-cfc6-4d12-8dc8-d18ee0885ffd?preset=page",
+          "large": "https://devin.aks.ac.kr/image/23795694-cfc6-4d12-8dc8-d18ee0885ffd?preset=orig",
+          "width": 981,
+          "height": 1200,
+          "alt": "수염이 긴 승려가 검푸른 장삼과 붉은 가사를 입고 의자에 앉아 흰 털이 달린 불자를 들고 있다",
+          "focus": "50% 25%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0041805",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[사명대사 영정] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "밀양 표충사 소장 유품의 염주(누가 쓰던 것인지는 원문에 없음): 굵은 나뭇결 구슬",
+          "thumb": "https://devin.aks.ac.kr/image/3d546f53-caf3-4a68-b4f0-c71a94fc9f51?preset=page",
+          "large": "https://devin.aks.ac.kr/image/3d546f53-caf3-4a68-b4f0-c71a94fc9f51?preset=orig",
+          "width": 1200,
+          "height": 929,
+          "alt": "검붉은 큰 구슬 아홉 개가 둥글게 꿰여 흰 바탕에 놓여 있다",
+          "focus": "50% 50%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0020432",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[밀양 표충사 소장 유품 / 염주] 한국민족문화대백과사전, 밀양시청, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "밀양 표충비각: 사명대사의 행장을 새긴 비를 모신 건물",
+          "thumb": "https://devin.aks.ac.kr/image/43dc7953-fdd3-4d5c-b14d-b995a510f136?preset=page",
+          "large": "https://devin.aks.ac.kr/image/43dc7953-fdd3-4d5c-b14d-b995a510f136?preset=orig",
+          "width": 1200,
+          "height": 800,
+          "alt": "'表忠碑閣' 현판이 걸린 기와지붕 건물 앞에 색색의 연등이 줄지어 달려 있다",
+          "focus": "50% 45%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0060274",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[밀양 표충비 비각 정면] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "밀양 표충비 비문: 검은 돌에 세로로 빽빽하게 새긴 글",
+          "thumb": "https://devin.aks.ac.kr/image/b5334797-9748-4159-9ff3-641767834f72?preset=page",
+          "large": "https://devin.aks.ac.kr/image/b5334797-9748-4159-9ff3-641767834f72?preset=orig",
+          "width": 800,
+          "height": 1200,
+          "alt": "검은 비석 면에 한자가 세로줄로 새겨져 있고 흰 금 같은 줄무늬가 비스듬히 지나간다",
+          "focus": "50% 40%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0060274",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[밀양 표충비 비문] 한국민족문화대백과사전, 한국학중앙연구원, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "1594년 승장 유정은 왜군 진영에 들어가 가토 기요마사와 마주 앉았다. 두 사람의 만남을 두고는, 조선에 보배가 있느냐는 가토의 물음에 유정이 \"당신의 머리가 우리나라의 보배\"라고 답했다는 일화가 전해진다. 임진왜란이 터지자 승병을 일으켜 싸운 이 승려는 전쟁이 끝난 뒤 바다를 건너 도쿠가와 이에야스를 만났다. 영은사의 이 진영은 그가 떠난 지 170여 년 뒤 긴 수염의 모습으로 그려진 것으로 추정된다.",
+      "facts": [
+        "유정(1544~1610)은 밀양에서 태어나 직지사에서 출가했고 청허 휴정의 제자가 되었다. 1610년 해인사에서 입적했다.",
+        "임진왜란이 나자 1592년 강원도에서 의승군을 일으켜 평양성 전투 등에 참전했고, 도총섭으로 전투와 산성 쌓기, 군량 마련을 지휘했다.",
+        "1604년 선조의 명으로 일본에 가 도쿠가와 이에야스와 만나 포로 송환과 국교 문제를 논의하고 이듬해 4월 돌아왔다.",
+        "『선조실록』 1594년 5월 6일 기사에는 유정이 왜적의 군영에 들어가 가토 기요마사를 만났고, 다음 날 천자와의 혼인, 조선 땅의 일본 귀속, 왕자를 보내는 일 등 다섯 가지 강화 조건을 받아 본 일이 실려 있다.",
+        "영은사 진영은 비단에 채색한 세로 약 95.5cm, 가로 65cm의 의좌상이다. 제작 기록이 없어 형식과 화풍으로 1788년 신겸이 그린 것으로 추정한다. 2001년 강원도 유형문화유산이 되었고 월정사 성보박물관에 있다.",
+        "대구 동화사에는 늦어도 1796년에는 그려진 것으로 추정되는 보물 진영이 따로 있다. 백과사전은 전해 오는 10여 점의 사명당 진영 가운데 필치가 가장 뛰어나다고 평한다.",
+        "밀양 표충비는 1738년에 세워졌다고 백과사전이 적으며(사진 설명은 비문 제작을 1742년으로 적음), 나라에 큰 어려움이 있으면 비가 땀을 흘린다는 속설이 전한다.",
+        "설화에서는 일본의 왕이 사명당을 무쇠방에 가두고 달구자, 그가 '얼음 빙(氷)' 자를 써 붙여 방을 얼렸다고 전해진다."
+      ],
+      "design": [
+        "민머리와 가슴 아래까지 내려오는 회흑색 수염이 실루엣의 핵심이다.",
+        "푸른 장삼 위에 붉은 가사를 한쪽 어깨에 걸치고 크림색 끈을 매듭지었다. 긴 지팡이와 염주, 녹색 바탕, 높은 의자가 세로축을 만든다."
+      ],
+      "caution": [
+        "세상을 떠난 뒤 그린 그림이라 실제 얼굴로 단정하지 않는다.",
+        "본마다 든 물건과 자세가 다르니 섞을 때는 창작임을 알고 쓴다. 무쇠방과 도술 이야기는 설화다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 삼척 영은사 사명당대선사 진영",
+          "url": "https://encykorea.aks.ac.kr/Article/E0075550"
+        },
+        {
+          "label": "한국민족문화대백과사전, 유정",
+          "url": "https://encykorea.aks.ac.kr/Article/E0041805"
+        },
+        {
+          "label": "조선왕조실록, 선조 27년(1594) 5월 6일 '유정이 왜적의 군영에 들어가 있었던 일'",
+          "url": "https://sillok.history.go.kr/id/kna_12705006_005"
+        },
+        {
+          "label": "한국민족문화대백과사전, 사명당 대장 진영(동화사)",
+          "url": "https://encykorea.aks.ac.kr/Article/E0067539"
+        },
+        {
+          "label": "한국민족문화대백과사전, 사명당 설화",
+          "url": "https://encykorea.aks.ac.kr/Article/E0025576"
+        },
+        {
+          "label": "한국민족문화대백과사전, 밀양 표충비",
+          "url": "https://encykorea.aks.ac.kr/Article/E0060274"
+        },
+        {
+          "label": "한국민족문화대백과사전, 밀양 표충사 유품",
+          "url": "https://encykorea.aks.ac.kr/Article/E0020432"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
