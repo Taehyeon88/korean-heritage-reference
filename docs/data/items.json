@@ -9229,6 +9229,197 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "yeongjo",
+      "title": "영조",
+      "subtitle": "조선 제21대 왕, 21세 연잉군 초상과 51세 모습의 어진",
+      "category": [
+        "character"
+      ],
+      "topic": [
+        "궁중·의례",
+        "공예·예술"
+      ],
+      "era": [
+        "조선 후기",
+        "근대"
+      ],
+      "tradition": "고증",
+      "color": [
+        "초록",
+        "빨강",
+        "노랑",
+        "검정"
+      ],
+      "material": [
+        "직물"
+      ],
+      "mood": [
+        "위엄",
+        "단정함"
+      ],
+      "image": {
+        "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021365YL&fileSn=19504&thumb=Y",
+        "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021365YL&fileSn=19504&thumb=Y",
+        "width": 1118,
+        "height": 2150,
+        "alt": "사모를 쓰고 금색 흉배가 달린 초록 관복을 입은 젊은 남자가 호랑이 가죽을 걸친 의자에 앉은 전신 초상, 오른쪽이 불에 타 없어졌다",
+        "focus": "45% 25%",
+        "page": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=367761",
+        "caption": "연잉군 초상(1714): 왕이 되기 전 21세의 전신상. 오른쪽의 들쭉날쭉한 경계는 화재 흔적이다"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "연잉군 초상(창덕6362), 국립고궁박물관 소장, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "영조어진(1900년 이모, 51세 모습): 익선관과 붉은 곤룡포, 가슴과 어깨의 금빛 용무늬",
+          "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021366XP&fileSn=19517&thumb=Y",
+          "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021366XP&fileSn=19517&thumb=Y",
+          "width": 1210,
+          "height": 2170,
+          "alt": "높은 검은 관을 쓰고 금색 용무늬가 있는 붉은 옷을 입은 회색 수염의 왕 반신상, 오른쪽 위에 붉은 표제가 있다",
+          "focus": "50% 40%",
+          "page": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=367762",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "영조어진(창덕6363), 국립고궁박물관 소장, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "연잉군의 얼굴과 사모: 갸름한 얼굴, 끝이 올라간 눈, 성긴 수염, 무늬가 비치는 사모 뿔",
+          "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021365YL&fileSn=19506&thumb=Y",
+          "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021365YL&fileSn=19506&thumb=Y",
+          "width": 1677,
+          "height": 2239,
+          "alt": "검은 사모를 쓴 젊은 남자의 얼굴과 흰 깃, 초록 관복의 윗부분",
+          "focus": "45% 45%",
+          "page": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=367761",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "연잉군 초상(창덕6362), 국립고궁박물관 소장, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "백택 흉배와 허리띠: 금색으로 칠하고 어두운 선으로 비늘을 그린 짐승, 구름, 물결이 초록 관복 위에서 도드라진다",
+          "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021365YL&fileSn=19508&thumb=Y",
+          "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021365YL&fileSn=19508&thumb=Y",
+          "width": 2239,
+          "height": 1677,
+          "alt": "초록 비단 관복의 가슴에 금색 상상 동물과 구름을 그린 흉배와 파란 바탕의 붉은 허리띠",
+          "focus": "45% 50%",
+          "page": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=367761",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "연잉군 초상(창덕6362), 국립고궁박물관 소장, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "소매와 옷자락: 두 손을 감춘 둥근 소매, 옷감의 구름무늬, 의자 팔걸이 끝의 소용돌이",
+          "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021365YL&fileSn=19510&thumb=Y",
+          "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021365YL&fileSn=19510&thumb=Y",
+          "width": 1677,
+          "height": 2239,
+          "alt": "구름무늬가 있는 초록 관복의 넓은 소매와 아래로 늘어진 옷자락, 왼쪽의 둥근 나무 팔걸이 장식",
+          "focus": "45% 40%",
+          "page": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=367761",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "연잉군 초상(창덕6362), 국립고궁박물관 소장, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "어진의 표제와 뒷면 채색(배채): 뒤에서 칠한 색 덩어리만 보면 옷과 관의 큰 색 배치가 드러난다",
+          "thumb": "https://www.gogung.go.kr/upload/crosseditor/images/000022/20200818171153715_43MW6SCB.jpg",
+          "large": "https://www.gogung.go.kr/upload/crosseditor/images/000022/20200818171153715_43MW6SCB.jpg",
+          "width": 824,
+          "height": 788,
+          "alt": "왼쪽은 붉은 바탕의 표제, 오른쪽은 얼굴 묘사 없이 붉은색, 금색, 살색만 칠해진 어진 뒷면",
+          "focus": "70% 50%",
+          "page": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=367762",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "영조어진(창덕6363), 국립고궁박물관 소장, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "1750년, 영조는 홍화문에 나가 백성을 불러 모았다. 백성에게 지운 군역인 양역의 폐단보다 고질적인 것이 없어 직접 묻겠다는 것이었다. 실록에는 집집마다 베를 걷을지, 땅에 매길지 바라는 바를 듣겠다는 그의 말이 남아 있다. 어머니의 신분이 낮았던 왕자 연잉군은 그렇게 백성 앞에 선 임금이 되었다. 초록 관복의 스물한 살 초상은 한쪽이 불에 탔어도 얼굴이 온전하고, 붉은 곤룡포의 어진은 쉰한 살의 그를 전한다.",
+      "facts": [
+        "『영조실록』 1750년(영조 26) 5월 19일 기사는 영조가 홍화문에 나가 사서인에게 양역의 대책으로 호포와 결포 가운데 무엇을 원하는지 물었다고 전한다. 같은 기사에서 사관은 호조 판서 박문수가 백성에게 호포로 대답하라고 미리 시켰다고 비판한다.",
+        "영조(1694~1776)는 조선 제21대 왕으로 1724년부터 1776년까지 재위했다. 1699년 연잉군에 봉해졌고, 어머니는 숙빈 최씨다.",
+        "연잉군 초상(국립고궁박물관 창덕6362)은 1714년(숙종 40) 21세 때의 모습이다. 한국민족문화대백과사전은 화원 진재해가 그렸다고 적는다.",
+        "연잉군 초상은 녹색 단령에 백택 흉배를 달고 호랑이 가죽을 깐 의자에 앉은 전신상이다. 화재로 화면 오른쪽이 일부 없어졌으나 얼굴은 남았다.",
+        "영조어진(창덕6363)은 1744년에 그린 51세 어진을 1900년(광무 4) 채용신과 조석진 등이 옮겨 그린 이모본이다. 화면 위 표제에도 옮겨 그린 해가 적혀 있다.",
+        "백과사전은 1744년 원본이 장경주와 김두량 등의 그림으로, 육상궁에 모셨다가 6·25 전쟁 때 불탔다고 적는다."
+      ],
+      "design": [
+        "청년: 갸름한 얼굴, 끝이 올라간 눈, 높은 사모와 좌우로 넓은 뿔, 초록 관복의 금색 흉배.",
+        "장년: 익선관, 회색 긴 수염, 붉은 곤룡포의 가슴과 어깨에 둥글게 모은 금룡.",
+        "두 손을 소매에 감춰 모은 자세가 몸을 큰 삼각형으로 만든다."
+      ],
+      "caution": [
+        "어진은 생전 원본이 아니라 1900년 이모본이다. 인물의 생존 시기와 그림 제작 시기가 다르다.",
+        "연잉군 초상의 톱니 모양 경계는 화재 흔적이다. 배경 무늬로 옮기지 말고, 왕이 되기 전 모습에 곤룡포를 입히지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "국립고궁박물관, 연잉군 초상(창덕6362)",
+          "url": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=367761"
+        },
+        {
+          "label": "국립고궁박물관, 영조어진(창덕6363)",
+          "url": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=367762"
+        },
+        {
+          "label": "한국민족문화대백과사전, 연잉군 초상",
+          "url": "https://encykorea.aks.ac.kr/Article/E0067503"
+        },
+        {
+          "label": "한국민족문화대백과사전, 영조 어진",
+          "url": "https://encykorea.aks.ac.kr/Article/E0052152"
+        },
+        {
+          "label": "한국민족문화대백과사전, 영조",
+          "url": "https://encykorea.aks.ac.kr/Article/E0037669"
+        },
+        {
+          "label": "조선왕조실록, 영조 26년 5월 19일 홍화문에서 양역을 묻다",
+          "url": "https://sillok.history.go.kr/id/kua_12605019_001"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
