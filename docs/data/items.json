@@ -10266,6 +10266,94 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "joseon-samjichang-bongwan91",
+      "title": "삼지창",
+      "subtitle": "세 갈래 날을 단 조선의 긴 창 두 자루",
+      "category": [
+        "weapon"
+      ],
+      "topic": [
+        "군사"
+      ],
+      "era": [
+        "조선 전기",
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "갈색",
+        "검정"
+      ],
+      "material": [
+        "금속"
+      ],
+      "mood": [
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon000/2016/1124093013018/700/bon000091-000-0001.jpg",
+        "large": "https://www.museum.go.kr/relic_image/PS01001001/bon000/2016/1124093013018/bon000091-000-0001.jpg",
+        "width": 3000,
+        "height": 2250,
+        "alt": "회색 바닥에 비스듬히 놓인 세 갈래 창 두 자루. 왼쪽은 날 셋이 나란하고, 오른쪽은 양옆 날 끝이 바깥으로 휘었다",
+        "focus": "40% 65%",
+        "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8260",
+        "caption": "두 가지 날 모양: 둥근 U자에서 곧게 뻗은 세 날(왼쪽)과 옆으로 벌어져 끝이 바깥으로 휜 곁날(오른쪽)"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "삼지창(본관91), 국립중앙박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "공유마당의 당파 자료: 국립민속박물관이 『무예도보통지』를 보고 재현한 것. 이 삼지창과는 다른 물건",
+          "page": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=12638841&menuNo=200018"
+        },
+        {
+          "caption": "규장각 콘텐츠: 당파를 소개한 『무예도보통지』 해설",
+          "page": "https://kyudb.snu.ac.kr/contents/content_detail.do?ridx=8&code=A07"
+        }
+      ],
+      "summary": "상상한 장면: 이른 아침의 훈련장. 병사가 세 갈래 날이 달린 긴 창을 들고 자세를 바꿔 가며 찌르기를 되풀이한다. 연습이 끝나자 그는 날 사이에 화전을 걸고 불씨를 댄다. 찌르던 창이 잠깐 불화살의 받침이 된다. 이런 삼지창의 하나를 조선에서는 당파라 불렀고, 정조 때의 『무예도보통지』가 그 기예를 정리했다. 다만 박물관에 누운 이 두 자루는 '삼지창'이라고만 기록되어 있다.",
+      "facts": [
+        "국립중앙박물관 소장품 본관91이다. 이름은 삼지창(三枝槍), 시대는 조선, 재질은 동합금으로 적혀 있고 길이는 205.0cm와 166.0cm 두 가지가 적혀 있다.",
+        "한국민족문화대백과사전은 당파를 끝이 세 갈래인 창의 일종이며 조선시대 무예 24기 가운데 하나라고 설명한다.",
+        "같은 백과사전에 따르면 당파는 길이 7척 6촌, 무게 5근이며, 가운데 날을 두 옆 날보다 1촌 긴 2촌으로 했다.",
+        "백과사전은 명나라의 척계광이 왜구의 긴 칼을 무력화하려고 당파를 고안해 썼다고 적는다.",
+        "규장각 콘텐츠에 따르면 당파는 필요할 때 창날 사이에 화전을 걸어 쏠 수 있었다.",
+        "백과사전은 삼지창 형태의 창이 작살에서 유래했다는 설을 소개하고, 고구려·백제·신라·가야 영토였던 곳의 출토품으로 보아 삼국시대에도 무기로 썼다고 설명한다.",
+        "백과사전에 따르면 조선시대 당파 유물에는 세 날의 뿌리 부분에 주석 용머리(龍首) 장식을 붙이는 형태가 있다."
+      ],
+      "design": [
+        "한 자루는 U자로 이어진 곧은 세 날, 다른 자루는 직각으로 벌어졌다가 끝이 바깥으로 휜 곁날이다. 같은 삼지창도 실루엣을 둘로 나눠 쓸 수 있다.",
+        "장식 없이 어두운 갈색 날과 검은 자루, 날목의 통 모양 이음쇠가 소박한 병사용 무기의 인상을 준다."
+      ],
+      "caution": [
+        "박물관 기록에는 '당파'라는 이름이 없다. 두 자루를 당파라고 단정하지 않는다.",
+        "길이 205cm와 166cm 가운데 어느 것이 어느 자루의 값인지는 기록에 나뉘어 있지 않다."
+      ],
+      "sources": [
+        {
+          "label": "국립중앙박물관, 삼지창(본관91)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=8260"
+        },
+        {
+          "label": "한국민족문화대백과사전, 당파",
+          "url": "https://encykorea.aks.ac.kr/Article/E0069902"
+        },
+        {
+          "label": "규장각 역사문화콘텐츠, 무예도보통지",
+          "url": "https://kyudb.snu.ac.kr/contents/content_detail.do?ridx=8&code=A07"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
