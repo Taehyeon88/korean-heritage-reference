@@ -9032,6 +9032,203 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "song-siyeol",
+      "title": "송시열",
+      "subtitle": "사약을 받고 죽은 노학자, 복건 차림의 국보 초상(덕수2828)",
+      "category": [
+        "character"
+      ],
+      "topic": [
+        "공예·예술"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "흰색",
+        "검정",
+        "갈색"
+      ],
+      "material": [
+        "직물"
+      ],
+      "mood": [
+        "위엄",
+        "단정함"
+      ],
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk000/2019/0925171243688/700/duk002828-000-80000.jpg",
+        "large": "https://www.museum.go.kr/relic_image/PS01001001/duk000/2019/0925171243688/700/duk002828-000-80000.jpg",
+        "width": 512,
+        "height": 700,
+        "alt": "검은 복건을 쓰고 검은 깃을 두른 흰 옷을 입은 흰 수염의 노인 반신상, 그림 위쪽에 글이 적혀 있다",
+        "focus": "50% 35%",
+        "page": "https://www.museum.go.kr/site/main/relic/treasure/view?relicId=1210",
+        "caption": "전체: 검은 복건과 깃, 흰 옷의 대비. 몸은 가는 선 몇 개로 간략하게, 얼굴과 수염은 촘촘하게 그렸다"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "송시열 초상(덕수2828), 국립중앙박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "얼굴 세부: 짙은 회색 눈썹과 주름, 가닥가닥 그은 흰 수염, 윤곽을 잡은 갈색 선",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk002/2017/0511150532094/700/duk002828-00-08.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk002/2017/0511150532094/700/duk002828-00-08.jpg",
+          "width": 549,
+          "height": 700,
+          "alt": "복건을 쓴 노인의 얼굴과 긴 흰 수염을 가까이에서 본 모습",
+          "focus": "50% 45%",
+          "page": "https://www.museum.go.kr/site/main/relic/treasure/view?relicId=1210",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "송시열 초상(덕수2828), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "다른 본(덕수2793)의 전신 입상: 심의에 검은 띠를 매고 두 손을 모은 자세. 발목 아래는 그리지 않았다",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk000/2019/0925171812424/700/duk002793-000-80000.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk000/2019/0925171812424/700/duk002793-000-80000.jpg",
+          "width": 294,
+          "height": 700,
+          "alt": "복건과 옅은 황갈색 심의 차림으로 두 손을 모으고 선 수염 짙은 노인의 전신 그림",
+          "focus": "50% 25%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=1207",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "송시열 초상(덕수2793), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "반신의 옷차림: 넓은 검은 깃이 가슴에서 엇갈리고, 옷주름은 음영 없이 선으로만 그었다",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk002/2017/0511150532094/700/duk002828-00-01.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk002/2017/0511150532094/700/duk002828-00-01.jpg",
+          "width": 466,
+          "height": 700,
+          "alt": "복건과 검은 깃의 흰 옷을 입은 노인의 상반신",
+          "focus": "50% 45%",
+          "page": "https://www.museum.go.kr/site/main/relic/treasure/view?relicId=1210",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "송시열 초상(덕수2828), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "족자 표구까지 본 모습: 갈색 무늬 비단 위아래 여백과 그림의 비율",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk002/2017/0511150532094/700/duk002828-00-04.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk002/2017/0511150532094/700/duk002828-00-04.jpg",
+          "width": 466,
+          "height": 700,
+          "alt": "갈색 비단으로 표구한 족자 가운데에 걸린 송시열 초상과 옆의 색 견본 자",
+          "focus": "50% 55%",
+          "page": "https://www.museum.go.kr/site/main/relic/treasure/view?relicId=1210",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "송시열 초상(덕수2828), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "화면 위의 '어제(御製)' 글: 임금의 글을 인물 머리 위에 줄지어 적었다",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk002/2017/0511150532094/700/duk002828-00-03.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk002/2017/0511150532094/700/duk002828-00-03.jpg",
+          "width": 700,
+          "height": 466,
+          "alt": "비단 위에 세로로 쓴 한자 글과 아래쪽에 보이는 검은 복건의 윗부분",
+          "focus": "50% 40%",
+          "page": "https://www.museum.go.kr/site/main/relic/treasure/view?relicId=1210",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "송시열 초상(덕수2828), 국립중앙박물관, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "원자를 정하는 일에 반대했다가 제주로 유배된 송시열은 1689년 다시 붙잡혀 바다를 건너왔다. 왕비가 폐위되고 이를 말리던 신하들이 죽었다는 소식에 그는 음식을 끊었다고 실록은 전한다. 정읍에서 사약의 명이 내리자 아들이 형벌을 꺼리는 날이니 미루자고 했다. 그는 병이 심해 잠시도 기다릴 수 없다며 듣지 않고 조용히 죽음에 나아갔다. 여든셋이었다. 복건을 쓴 이 초상이 그 노학자의 얼굴을 전한다.",
+      "facts": [
+        "『숙종실록』 1689년(숙종 15) 6월 3일 졸기는 송시열이 제주에서 붙잡혀 돌아오다 정읍현에서 사사의 명을 받았고, 이때 나이가 83세였다고 적는다.",
+        "송시열(1607~1689)은 김장생에게 배운 조선 후기의 문신이자 학자다. 호는 우암이다.",
+        "이 초상(국립중앙박물관 덕수2828)은 비단에 채색한 국보로 1987년에 지정되었다. 크기는 박물관이 세로 89.7cm, 가로 67.6cm로, 한국민족문화대백과사전이 가로 67.3cm로 적는다.",
+        "제작 시기는 견해가 갈린다. 화면 오른쪽 자경문을 쓴 1651년(45세)으로 보기도 하고 국가유산포털도 1651년으로 적는다. 백과사전은 노년 모습이어서 그때로 보기 어렵고, 생시 진본을 바탕으로 정조 초년에 옮겨 그린 이모본으로 추정한다. 박물관 큐레이터 글은 19세기 이모로 보는 추정도 소개한다.",
+        "위쪽의 '어제' 글을 백과사전은 1778년 정조가 지은 찬문이라 하고, 국립중앙박물관은 1718년 숙종이 정몽주 초상에 대해 지은 글을 옮겨 적은 것으로 본다.",
+        "음영을 거의 쓰지 않고 갈색 선으로 얼굴 윤곽과 주름을 그렸다.",
+        "국립중앙박물관은 다른 본인 전신 입상(덕수2793)을 18세기 후반 이후 정형화된 용모를 본떠 그린 초상으로 여긴다."
+      ],
+      "design": [
+        "높이 솟은 검은 복건과 뒤로 늘어진 띠, 흰 옷의 넓은 검은 깃이 실루엣을 정한다.",
+        "짙은 회색 눈썹, 주름진 뺨, 가슴까지 내려오는 흰 수염. 몸은 음영 없는 선 몇 개로 큰 삼각형을 이룬다.",
+        "서 있는 모습은 넓은 소매를 모아 쥐고, 검은 띠가 아래로 길게 떨어진다(덕수2793)."
+      ],
+      "caution": [
+        "화면은 노년의 얼굴이다. 1651년 글을 보고 45세 모습으로 쓰지 않는다. 그림은 생전 원본이 아닌 이모본으로 추정된다.",
+        "본마다 수염 색이 다르다. 이 본은 희고, 덕수2793 입상은 검은 빛이 많이 섞였다."
+      ],
+      "sources": [
+        {
+          "label": "국립중앙박물관, 송시열 초상(덕수2828)",
+          "url": "https://www.museum.go.kr/site/main/relic/treasure/view?relicId=1210"
+        },
+        {
+          "label": "국립중앙박물관, 송시열 초상 해설(덕수2828)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=1210"
+        },
+        {
+          "label": "국립중앙박물관, <송시열 초상>과 초상화 제작의 유행",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0501000000.do?schM=view&relicRecommendId=519882"
+        },
+        {
+          "label": "국립중앙박물관, 송시열 초상(덕수2793)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=1207"
+        },
+        {
+          "label": "한국민족문화대백과사전, 송시열 초상",
+          "url": "https://encykorea.aks.ac.kr/Article/E0030899"
+        },
+        {
+          "label": "한국민족문화대백과사전, 송시열",
+          "url": "https://encykorea.aks.ac.kr/Article/E0030898"
+        },
+        {
+          "label": "조선왕조실록, 숙종 15년 6월 3일 송시열의 졸기",
+          "url": "https://sillok.history.go.kr/id/ksa_11506003_002"
+        },
+        {
+          "label": "국가유산포털, 송시열 초상",
+          "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1111102390000"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
