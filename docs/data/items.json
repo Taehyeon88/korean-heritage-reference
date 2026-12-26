@@ -8887,6 +8887,151 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "jeong-mongju",
+      "title": "정몽주",
+      "subtitle": "고려를 지키려다 길에서 죽은 문신, 임고서원에 전해 온 1629년 옮겨 그린 초상",
+      "category": [
+        "character"
+      ],
+      "topic": [
+        "궁중·의례"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "파랑",
+        "검정",
+        "노랑"
+      ],
+      "material": [
+        "직물"
+      ],
+      "mood": [
+        "위엄",
+        "단정함"
+      ],
+      "image": {
+        "thumb": "https://devin.aks.ac.kr/image/d804b2d5-cae1-4d58-95c9-1b6d0d67d172?preset=page",
+        "large": "https://devin.aks.ac.kr/image/d804b2d5-cae1-4d58-95c9-1b6d0d67d172?preset=orig",
+        "width": 662,
+        "height": 1200,
+        "alt": "검은 사모를 쓰고 푸른 단령에 금빛 띠를 두른 인물이 의자에 앉아 두 손을 모으고 발받침에 발을 올린 전신 초상, 곳곳에 갈라진 흔적이 있다",
+        "focus": "50% 20%",
+        "page": "https://encykorea.aks.ac.kr/Article/E0047029",
+        "caption": "임고서원에 전해 온 1629년 본: 검은 사모, 푸른 단령, 금빛 띠, 의자에 앉은 전신"
+      },
+      "license": {
+        "name": "공공누리 제0유형",
+        "url": "https://www.kogl.or.kr/info/license.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": false,
+        "shareAlike": false,
+        "credit": "정몽주 초상(1629), 임고서원, 한국민족문화대백과사전"
+      },
+      "gallery": [
+        {
+          "caption": "국립중앙박물관의 이한철 모사 반신상(다른 본): 얼굴 주름, 수염, 사모 뿔의 무늬",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon000/2019/0925132958668/700/bon005035-000-80000.jpg",
+          "large": "https://www.museum.go.kr/relic_image//PS01001001/bon000/2019/0925132958668/700/bon005035-000-80000.jpg",
+          "width": 403,
+          "height": 700,
+          "alt": "검은 사모에 회색 단령, 금빛 띠를 두른 노인의 반신 초상. 위쪽에 큰 한자 글씨가 있다",
+          "focus": "50% 70%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=493",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "정몽주 초상(본관5035), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "같은 반신상의 족자 전체: 긴 족자 아래쪽에 그림을 붙인 꾸밈",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon005/2017/0511093333311/700/bon005035-00-00.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/bon005/2017/0511093333311/bon005035-00-00.jpg",
+          "width": 2000,
+          "height": 3000,
+          "alt": "회색 벽에 걸린 긴 족자, 아래쪽에 반신 초상이 있고 옆에 색상 기준표가 있다",
+          "focus": "50% 55%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=493",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "정몽주 초상(본관5035), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "경기도박물관의 1555년경 본: 전해지는 초상 가운데 더 이른 본(이용 조건 표시가 없어 원문 링크)",
+          "page": "https://musenet.ggcf.kr/boards/notice/articles/2721"
+        }
+      ],
+      "summary": "고려가 기울던 때, 정몽주는 이성계의 세력을 꺾으려 했다. 1392년 이를 안 이방원은 때를 놓칠 수 없다며 조영규 등을 보냈고, 정몽주는 돌아가는 길에 맞아 숨졌다. 개성 선죽교에서였다고 전해진다. 머리는 저잣거리에 매달리고 죄를 적은 방이 붙었지만, 뒷날 조선은 그를 영의정으로 높였다. 서원과 고을 선비들은 낡아 가는 그의 초상을 거듭 옮겨 그려 모습을 이어 왔다.",
+      "facts": [
+        "『고려사』 정몽주 열전은 이방원이 조영규 등 4, 5명을 보내 돌아가는 길에서 쳐 죽이게 했고, 그때 나이가 56세였다고 적는다. 머리를 저자에 매달고 방을 붙였다고도 전한다.",
+        "위 열전 대목은 죽은 곳을 '길'이라고만 적는다. 경향신문 기사는 선죽교에서 죽었다는 이야기가 당대 기록에는 없고 조선 중기 이후에 나타난다고 정리한다.",
+        "대표 그림은 영천 임고서원에 전해 온 본으로, 1629년(인조 7)에 다시 그린 이모본이며 1991년 보물로 지정되었다. '숭정기사모본(崇禎己巳摹本)'이라는 글씨가 있다. 화가는 백과사전 '정몽주 초상' 항목이 화사 김육이라고 전하고, 1735년 모사본 항목은 진사 김식으로 적는다. 소장처는 백과사전 본문이 임고서원, 경기도박물관 글이 국립경주박물관으로 적는다.",
+        "1390년 공신이 되며 처음 그렸다는 원본은 남아 있지 않다. 원본을 옮긴 1555년 본이 임진왜란 뒤 크게 상해 1629년에 다시 그렸다.",
+        "한국민족문화대백과사전은 이 초상의 차림을 오사모, 청포단령, 1품의 금띠인 삽화금대로 설명하고 고려 말 공신 초상의 형식을 따랐다고 본다.",
+        "경기도박물관에는 1555년경에 옮겨 그린 전신상이 있으며 2011년 보물로 지정되었다.",
+        "국립중앙박물관의 반신상(본관5035)은 화가 이한철이 개성 숭양서원의 초상을 옮겨 그린 것이고, 1880년의 제사가 있다."
+      ],
+      "design": [
+        "의자에 앉아 넓은 소매 속에 두 손을 모은 전신은 큰 종 모양 덩어리다. 발은 발받침에 올렸다.",
+        "둥근 검은 사모와 좌우 뿔, 바랜 푸른 단령, 배 앞의 가로 금띠, 옆으로 비친 붉은 자락이 색의 핵심이다.",
+        "반신상에서는 넓은 얼굴, 눈가와 뺨의 주름, 가는 콧수염을 옮길 수 있다."
+      ],
+      "caution": [
+        "모두 사후에 옮겨 그린 본이다. 14세기의 실제 얼굴로 단정하지 않는다.",
+        "본마다 구도와 옷 색이 달라 보인다. 임고서원에 전해 온 본과 국립중앙박물관 반신상을 한 인물 설정에 섞을 때는 어느 본인지 정한다.",
+        "선죽교 장면은 후대 전승으로 다룬다."
+      ],
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전, 정몽주 초상",
+          "url": "https://encykorea.aks.ac.kr/Article/E0047029"
+        },
+        {
+          "label": "한국민족문화대백과사전, 영천 임고서원 영조을묘모본 정몽주 초상 및 함",
+          "url": "https://encykorea.aks.ac.kr/Article/E0076278"
+        },
+        {
+          "label": "국사편찬위원회 고려시대사료DB, 『고려사』 정몽주 열전",
+          "url": "https://db.history.go.kr/goryeo/itemLevelKrList.do?parentId=kr_117r_0010_0010&types=r"
+        },
+        {
+          "label": "한국민족문화대백과사전, 정몽주",
+          "url": "https://encykorea.aks.ac.kr/Article/E0050190"
+        },
+        {
+          "label": "국립중앙박물관, 정몽주 초상(본관5035)",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=493"
+        },
+        {
+          "label": "경기도박물관, 2011년 소장유물 보물 지정",
+          "url": "https://musenet.ggcf.kr/boards/notice/articles/2721"
+        },
+        {
+          "label": "국가유산포털, 정몽주 초상(2011)",
+          "url": "http://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1123111100200"
+        },
+        {
+          "label": "경향신문, 정몽주 피살 장소 관련 기사",
+          "url": "https://www.khan.co.kr/article/201603031402581"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
