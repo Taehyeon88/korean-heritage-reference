@@ -8638,6 +8638,151 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "ichadon",
+      "title": "이차돈",
+      "subtitle": "불교를 위해 목숨을 바친 신라 법흥왕의 신하, 국립경주박물관 순교비의 새김",
+      "category": [
+        "character"
+      ],
+      "topic": [
+        "설화·신앙"
+      ],
+      "era": [
+        "통일신라"
+      ],
+      "tradition": "고증",
+      "color": [
+        "회색",
+        "검정"
+      ],
+      "material": [],
+      "mood": [
+        "신비로움",
+        "소박함"
+      ],
+      "image": {
+        "thumb": "https://gyeongju.museum.go.kr/_prog/download/?site_dvs_cd=kor&func_gbn_cd=relic_data&mng_no=388&atch=atch_img2",
+        "large": "https://gyeongju.museum.go.kr/_prog/download/?site_dvs_cd=kor&func_gbn_cd=relic_data&mng_no=388&atch=atch_img2",
+        "width": 400,
+        "height": 403,
+        "alt": "여섯 모 돌기둥 한 면의 돋을새김. 머리 없는 몸 위로 세로줄이 솟고, 왼쪽 아래에 머리로 보이는 덩어리, 맨 아래에 물결이 있다",
+        "focus": "50% 45%",
+        "page": "https://gyeongju.museum.go.kr/kor/html/sub04/0406.html?mode=V&mng_no=388&GotoPage=5",
+        "caption": "순교 장면: 솟는 피의 세로줄, 팔을 모은 몸, 떨어진 머리, 아래의 물결"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "이차돈순교비, 국립경주박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "전체: 네모난 받침 위에 선 여섯 모 돌기둥, 순교 장면은 한 면의 아래쪽에 있다",
+          "thumb": "https://gyeongju.museum.go.kr/_prog/download/?site_dvs_cd=kor&func_gbn_cd=relic_data&mng_no=388&atch=atch_img1",
+          "large": "https://gyeongju.museum.go.kr/_prog/download/?site_dvs_cd=kor&func_gbn_cd=relic_data&mng_no=388&atch=atch_img1",
+          "width": 400,
+          "height": 508,
+          "alt": "흰 배경 앞의 회색 여섯 모 돌기둥과 두꺼운 받침돌",
+          "focus": "50% 45%",
+          "page": "https://gyeongju.museum.go.kr/kor/html/sub04/0406.html?mode=V&mng_no=388&GotoPage=5",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "이차돈순교비, 국립경주박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "글을 새긴 면: 바둑판처럼 칸을 긋고 글자를 채웠다",
+          "thumb": "https://gyeongju.museum.go.kr/_prog/download/?site_dvs_cd=kor&func_gbn_cd=relic_data&mng_no=388&atch=atch_img3",
+          "large": "https://gyeongju.museum.go.kr/_prog/download/?site_dvs_cd=kor&func_gbn_cd=relic_data&mng_no=388&atch=atch_img3",
+          "width": 400,
+          "height": 424,
+          "alt": "검은 배경 앞의 돌기둥 두 면, 네모 칸이 빽빽하게 그어져 있다",
+          "focus": "50% 45%",
+          "page": "https://gyeongju.museum.go.kr/kor/html/sub04/0406.html?mode=V&mng_no=388&GotoPage=5",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "이차돈순교비, 국립경주박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "더 큰 사진: 새김의 윤곽과 돌의 거친 알갱이, 두 단으로 된 받침",
+          "thumb": "https://devin.aks.ac.kr/image/c987fdd6-f73f-4543-b296-a1f7ebafc5ff?preset=page",
+          "large": "https://devin.aks.ac.kr/image/c987fdd6-f73f-4543-b296-a1f7ebafc5ff?preset=orig",
+          "width": 837,
+          "height": 1200,
+          "alt": "회색 배경 앞의 이차돈 순교비를 비스듬히 본 모습, 아래쪽에 백과사전 표시가 있다",
+          "focus": "50% 60%",
+          "page": "https://encykorea.aks.ac.kr/Article/E0046158",
+          "license": {
+            "name": "공공누리 제0유형",
+            "url": "https://www.kogl.or.kr/info/license.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": false,
+            "shareAlike": false,
+            "credit": "이차돈 순교비, 국립경주박물관, 한국민족문화대백과사전"
+          }
+        }
+      ],
+      "summary": "신라 법흥왕은 불교를 일으키려 했지만 신하들이 막아섰다. 왕을 가까이서 모시던 이차돈은 자기 목을 베어 다툼을 끝내라고 청했다. 형장에 선 그는 부처에게 신통력이 있다면 죽은 뒤 이상한 일이 일어날 것이라고 말했다. 목이 베이자 젖처럼 흰 피가 솟고, 하늘이 어두워지며 땅이 흔들리고 꽃비가 내렸다고 전해진다. 뒷날 사람들은 그 순간을 여섯 모 돌기둥에 새겨 그를 기렸다.",
+      "facts": [
+        "『삼국사기』 신라본기는 법흥왕 15년(528) 조에서, 이차돈의 목을 베자 우윳빛 흰 피가 솟았고 이를 본 사람들이 다시는 불교를 헐뜯지 않았다고 전한다.",
+        "순교한 해는 『삼국사기』가 528년, 『삼국유사』가 527년, 『해동고승전』이 529년으로 서로 다르다.",
+        "한국민족문화대백과사전에 따르면 이차돈은 성이 박씨이고 법흥왕의 가까운 신하인 사인이었다. 죽은 나이는 22세 또는 26세로 전한다.",
+        "순교비는 여섯 면 가운데 한 면에 순교 장면을 새기고 다섯 면에 글을 새겼다. 글은 닳아서 읽기 어렵다.",
+        "세운 해를 국립경주박물관은 818년(헌덕왕 10), 순교 290년 뒤로 적는다. 백과사전 '이차돈 순교비' 항목은 『삼국유사』를 근거로 817년으로 추정한다.",
+        "높이는 백과사전 '이차돈 순교비' 항목이 106cm, '백률사 석당기' 항목이 104cm로 다르게 적는다.",
+        "원래 경주 소금강산 백률사 터에 있었고 지금은 국립경주박물관에 있다."
+      ],
+      "design": [
+        "머리 없는 몸은 팔을 앞으로 모은 둥근 덩어리이고, 목에서 곧은 세로줄이 몸길이의 절반을 넘게 솟는다.",
+        "왼쪽 아래의 작은 머리, 발밑의 물결 띠, 둘레의 작은 꽃으로 사건을 한 면에 담았다.",
+        "색 없이 회색 돌의 낮은 돋을새김이라 윤곽과 옷 주름선만으로 읽힌다."
+      ],
+      "caution": [
+        "약 290년 뒤 통일신라 때 새긴 모습이다. 옷을 6세기 신라 복식으로 바로 옮기지 않는다.",
+        "이 새김에서는 얼굴 생김을 읽기 어렵다. 살아 있는 이차돈의 얼굴을 그리면 창작이 된다.",
+        "참수 장면이므로 표현 수위를 따로 정한다."
+      ],
+      "sources": [
+        {
+          "label": "국립경주박물관, 이차돈순교비",
+          "url": "https://gyeongju.museum.go.kr/kor/html/sub04/0406.html?mode=V&mng_no=388&GotoPage=5"
+        },
+        {
+          "label": "한국민족문화대백과사전, 이차돈 순교비",
+          "url": "https://encykorea.aks.ac.kr/Article/E0046158"
+        },
+        {
+          "label": "한국민족문화대백과사전, 이차돈",
+          "url": "https://encykorea.aks.ac.kr/Article/E0046157"
+        },
+        {
+          "label": "한국민족문화대백과사전, 백률사 석당기",
+          "url": "https://encykorea.aks.ac.kr/Article/E0077882"
+        },
+        {
+          "label": "국사편찬위원회 한국고대사료DB, 『삼국사기』 신라본기 법흥왕 15년",
+          "url": "https://db.history.go.kr/id/sg_004r_0030_0110"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
