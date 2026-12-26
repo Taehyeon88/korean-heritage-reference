@@ -9420,6 +9420,181 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "heungseon-daewongun",
+      "title": "흥선대원군 이하응",
+      "subtitle": "고종의 아버지, 금관조복을 입은 보물 초상(덕수1938)",
+      "category": [
+        "character"
+      ],
+      "topic": [
+        "궁중·의례",
+        "공예·예술"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "빨강",
+        "파랑",
+        "노랑",
+        "검정"
+      ],
+      "material": [
+        "직물"
+      ],
+      "mood": [
+        "위엄",
+        "화려함"
+      ],
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk000/2019/0925164535633/700/duk001938-000-80000.jpg",
+        "large": "https://www.museum.go.kr/relic_image/PS01001001/duk000/2019/0925164535633/700/duk001938-000-80000.jpg",
+        "width": 360,
+        "height": 700,
+        "alt": "금색 관을 쓰고 붉은 예복을 입은 수염 난 남자가 무늬 깔개 위 의자에 앉은 전신 초상",
+        "focus": "50% 25%",
+        "page": "https://www.museum.go.kr/site/main/relic/treasure/view?relicId=1086",
+        "caption": "금관조복본 전체: 금관, 붉은 겉옷, 파란 띠, 표범 무늬 의자 덮개와 무늬 깔개가 한 화면에 있다"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "이하응 초상 일괄(금관조복본, 덕수1938), 국립중앙박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "얼굴과 금관: 세로줄이 있는 검은 윗부분, 금색 장식 띠, 옆으로 꽂은 비녀",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk001/2017/0511135421796/700/duk001938-00-03.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk001/2017/0511135421796/700/duk001938-00-03.jpg",
+          "width": 547,
+          "height": 700,
+          "alt": "금관을 쓴 남자의 얼굴과 검은 콧수염, 회백색 턱수염, 붉은 옷의 깃",
+          "focus": "50% 40%",
+          "page": "https://www.museum.go.kr/site/main/relic/treasure/view?relicId=1086",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "이하응 초상 일괄(금관조복본, 덕수1938), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "상반신: 가슴을 가로지르는 파란 띠와 장식판, 두 줄의 파란 술, 넓은 소매를 모은 자세",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk001/2017/0511135421796/700/duk001938-00-02.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk001/2017/0511135421796/700/duk001938-00-02.jpg",
+          "width": 541,
+          "height": 700,
+          "alt": "금관과 붉은 예복 차림의 상반신, 파란 띠와 표범 무늬 덮개가 보인다",
+          "focus": "50% 40%",
+          "page": "https://www.museum.go.kr/site/main/relic/treasure/view?relicId=1086",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "이하응 초상 일괄(금관조복본, 덕수1938), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "족자와 늘어뜨린 금빛 매듭 장식까지 본 모습",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/duk001/2017/0511135421796/700/duk001938-00-05.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/duk001/2017/0511135421796/700/duk001938-00-05.jpg",
+          "width": 397,
+          "height": 700,
+          "alt": "위아래를 파란 비단으로 두른 족자에 초상이 걸리고 양옆에 노란 술 장식이 길게 늘어져 있다",
+          "focus": "50% 40%",
+          "page": "https://www.museum.go.kr/site/main/relic/treasure/view?relicId=1086",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "이하응 초상 일괄(금관조복본, 덕수1938), 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "다른 본(서울역사박물관 흑건청포본, 1880): 점 장식이 있는 검은 건, 푸른 도포, 꽃 양탄자",
+          "thumb": "https://museum.seoul.go.kr/_repo/image/2016/05/cba14a81-e8ac-41f6-9fa4-1f419cf78fc9-1464151896348.jpg",
+          "large": "https://museum.seoul.go.kr/_repo/image/2016/05/cba14a81-e8ac-41f6-9fa4-1f419cf78fc9-1464151896348.jpg",
+          "width": 1500,
+          "height": 1999,
+          "alt": "높은 검은 건을 쓰고 검은 선을 두른 푸른 도포를 입은 노인이 꽃무늬 양탄자 위에 앉은 초상, 오른쪽 위에 글씨가 있다",
+          "focus": "50% 30%",
+          "page": "https://museum.seoul.go.kr/www/relic/RelicView.do?mcsjgbnc=PS01003026001&mcseqno1=016628&mcseqno2=00000&cdLanguage=KOR",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "이하응초상(흑건청포본), 서울역사박물관 소장, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "서원이 선현을 받든다면서 도적의 소굴이 되었다고 본 흥선대원군 이하응은 철폐령을 거두라는 간언에 크게 노했다. 백성에게 해가 되는 일은 공자가 다시 태어나도 용서하지 않겠다고 했다고 『동국사략』은 전한다. 한때 시정의 무리와 어울려 파락호처럼 지내던 그는 아들이 왕위에 오르자 나라의 실권을 쥐었다. 난초를 잘 그린 이 사람은 금관 쓴 붉은 조복과 푸른 도포 등 여러 차림의 초상을 남겼다.",
+      "facts": [
+        "『고종실록』 1871년(고종 8) 3월 20일 기사는 예조가 대원군에게 품의한 뒤, 47개 서원만 남기고 나머지는 제사를 그치고 현판을 떼도록 아뢰었다고 전한다.",
+        "이하응(1820~1898)은 고종의 아버지다.",
+        "이 초상(국립중앙박물관 덕수1938)은 보물 이하응 초상 일괄의 금관조복본이다. 크기는 세로 132.1cm, 가로 67.6cm다. 금관조복은 조하나 의식 때 입는 가장 성대한 예복이다.",
+        "화면에는 작가 기록이 없다. 국립중앙박물관은 서울역사박물관본의 글을 근거로 이한철과 유숙의 합작으로 추정하고, 두 금관조복본은 같은 초본을 바탕으로 비슷한 때 그린 것으로 추정한다. 큐레이터 글의 도판 설명은 이 초상을 1869년경으로 적는다.",
+        "서울역사박물관의 흑단령포본, 금관조복본, 와룡관학창의본은 1863년 초본을 바탕으로 1869년에 옮겨 그렸다. 흑건청포본과 복건심의본은 환갑인 1880년에 그렸다.",
+        "흑건청포본은 이한철과 이창옥이 1880년에 완성했다. 화면의 글은 이하응이 직접 썼고, 바닥에는 서양식 무늬 양탄자를 깔았다."
+      ],
+      "design": [
+        "높은 금관과 옆으로 뻗은 비녀, 크게 퍼진 붉은 소매가 앉은 몸을 넓은 덩어리로 만든다.",
+        "가는 얼굴, 짙은 콧수염, 성긴 회백색 턱수염.",
+        "흑건청포본은 위가 넓은 검은 건, 검은 선을 두른 푸른 도포, 가슴에 묶은 끈과 긴 술이 특징이다."
+      ],
+      "caution": [
+        "금관조복은 의식용 예복이다. 평소 차림으로 그리지 않는다.",
+        "본마다 옷과 그린 때가 다르다. 덕수1938은 1863년 초본을 옮긴 서울역사박물관 금관조복본과 같은 초본에서 나온 것으로 추정되고, 흑건청포본은 1880년 환갑 때 모습이다."
+      ],
+      "sources": [
+        {
+          "label": "국립중앙박물관, 이하응 초상 일괄(금관조복본)",
+          "url": "https://www.museum.go.kr/site/main/relic/treasure/view?relicId=1086"
+        },
+        {
+          "label": "국립중앙박물관, 흥선대원군 이하응 초상(큐레이터 추천)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0501000000.do?schM=view&relicRecommendId=164286"
+        },
+        {
+          "label": "서울역사박물관, 이하응초상(흑건청포본)",
+          "url": "https://museum.seoul.go.kr/www/relic/RelicView.do?mcsjgbnc=PS01003026001&mcseqno1=016628&mcseqno2=00000&cdLanguage=KOR"
+        },
+        {
+          "label": "한국민족문화대백과사전, 이하응 초상 일괄",
+          "url": "https://encykorea.aks.ac.kr/Article/E0067569"
+        },
+        {
+          "label": "한국민족문화대백과사전, 이하응",
+          "url": "https://encykorea.aks.ac.kr/Article/E0046384"
+        },
+        {
+          "label": "우리역사넷, 서원을 철폐하고 그곳 유생들을 내쫓다(『동국사략』)",
+          "url": "https://contents.history.go.kr/front/ta/print.do?levelId=ta_p82r_0020_0020_0030_0200"
+        },
+        {
+          "label": "조선왕조실록, 고종 8년 3월 20일 47개 서원만 남기다",
+          "url": "https://sillok.history.go.kr/id/kza_10803020_004"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
