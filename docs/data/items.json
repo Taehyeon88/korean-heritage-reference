@@ -11016,6 +11016,197 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "jijachongtong-1557",
+      "title": "지자총통",
+      "subtitle": "1557년 김해에서 부어 만든 청동 화포 (국립중앙박물관 본관12704)",
+      "category": [
+        "weapon"
+      ],
+      "topic": [
+        "군사"
+      ],
+      "era": [
+        "조선 전기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "검정",
+        "갈색"
+      ],
+      "material": [
+        "금속"
+      ],
+      "mood": [
+        "위엄"
+      ],
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon000/2019/0925142054408/700/bon012704-000-90000.jpg",
+        "large": "https://www.museum.go.kr/relic_image/PS01001001/bon000/2019/0925142054408/bon012704-000-90000.jpg",
+        "width": 3000,
+        "height": 2251,
+        "alt": "회색 바탕에 비스듬히 놓은 검은 원통형 화포. 둥근 테가 여러 줄 돋고 윗면에 짧은 돌기 네 개가 있으며 뒤쪽에 새긴 글자가 보인다",
+        "focus": "50% 60%",
+        "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4401",
+        "caption": "전체: 둥근 포구, 마디처럼 두른 테, 윗면의 돌기, 뒤쪽의 새긴 글자"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[청동 「지」자 포(본관12704)] 국립중앙박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "반대쪽 전체: 뒤는 둥글게 막히고 앞은 입구가 뚫린 긴 통",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon000/2019/0925142104673/700/bon012704-000-90003.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/bon000/2019/0925142104673/bon012704-000-90003.jpg",
+          "width": 3000,
+          "height": 2251,
+          "alt": "포구가 오른쪽을 향한 검은 화포. 테가 일정한 간격으로 돋고 뒤쪽 가까이에는 두 줄이 붙어 있으며 윗면에 돌기 네 개가 있다",
+          "focus": "50% 60%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4401",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[청동 「지」자 포(본관12704)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "뒤쪽의 새긴 글자와 두 줄로 겹친 경계 테",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon000/2019/0925142057636/700/bon012704-000-90001.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/bon000/2019/0925142057636/bon012704-000-90001.jpg",
+          "width": 3000,
+          "height": 2251,
+          "alt": "화포 뒷부분 근접 사진. 가는 획으로 새긴 한자가 테 사이에 여러 줄 있고 붉은 갈색 얼룩이 비친다",
+          "focus": "40% 50%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4401",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[청동 「지」자 포(본관12704)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "위에서 본 뒷부분: 작은 구멍 두 개와 길게 솟은 선",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon000/2019/0925142101034/700/bon012704-000-90002.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/bon000/2019/0925142101034/bon012704-000-90002.jpg",
+          "width": 3000,
+          "height": 2251,
+          "alt": "둥근 뒤끝 쪽 근접 사진. 가운데를 따라 울퉁불퉁한 선이 솟아 있고 그 양옆에 둥근 구멍이 하나씩 있으며 왼쪽에 돌기가 있다",
+          "focus": "52% 45%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4401",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[청동 「지」자 포(본관12704)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "포구 쪽: 간격을 둔 굵은 테와 부러진 듯한 돌기",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon000/2019/0925142108015/700/bon012704-000-90004.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/bon000/2019/0925142108015/bon012704-000-90004.jpg",
+          "width": 3000,
+          "height": 2251,
+          "alt": "화포 앞부분 근접 사진. 둥글게 돋은 테가 간격을 두고 있고 윗면에 끝이 거친 돌기 두 개가 있다",
+          "focus": "55% 50%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4401",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[청동 「지」자 포(본관12704)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "뒤쪽 다른 면: 한 줄로 길게 새긴 글자와 거친 표면",
+          "thumb": "https://www.museum.go.kr/relic_image//PS01001001/bon000/2019/0925142111473/700/bon012704-000-90005.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/bon000/2019/0925142111473/bon012704-000-90005.jpg",
+          "width": 3000,
+          "height": 2251,
+          "alt": "둥근 뒤끝이 왼쪽에 있는 근접 사진. 가로로 길게 새긴 글자가 있고 위쪽에 작은 구멍 하나, 오른쪽 위에 돌기가 있다",
+          "focus": "45% 45%",
+          "page": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4401",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[청동 「지」자 포(본관12704)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "1555년 5월, 사간원이 임금에게 아뢰었다. 총통을 만들어야 하는데 나라에 쌓아 둔 쇠가 없어 백성에게 사들이게 하니 원망이 크다며, 동대문과 남대문 성 위에 버려 둔 큰 종으로 총통을 만들자는 것이었다. 명종은 이미 쇠를 사들이게 했으니 종을 부술 것 없다며 허락하지 않았다. 그로부터 두 해 뒤인 1557년 3월, 김해의 도회소에서 화포장 김연이 이 지자총통을 부어 만들었다. 이 포에 든 재료가 어디서 왔는지는 알 수 없다.",
+      "facts": [
+        "국립중앙박물관의 청동 「지」자 포(소장품번호 본관12704)는 조선의 동합금 화포다. 박물관은 출토지를 경상남도 남해군으로, 다른 명칭을 '보물 지자총통(1986)'으로 적는다. 같은 유물을 다룬 디지털진주문화대전은 출토지를 강화 무기고로 적는다.",
+        "새긴 명문에 따르면 1557년(명종 12) 3월 김해 도회소에서 화포장 김연이 주조했다.",
+        "지자총통은 천·지·현·황 총통 가운데 천자총통 다음가는 중화기다. 박물관은 조선 초기 태종 때 만들기 시작했으며, 화약이 많이 들고 사거리가 짧아 여러 차례 개량했다고 적는다.",
+        "박물관 설명에 따르면 이 포는 포구 쪽이 약간 가늘고 포미 쪽이 두텁다. 죽절(대나무 마디 모양 테)은 9조이며 그중 5조가 통신에 있고, 통신과 약실의 경계에는 두 줄의 선이 있다.",
+        "이 포의 손잡이는 없어졌으며 설치했던 흔적이 남아 있다.",
+        "우리역사넷은 『화포식언』을 들어 지자총통이 화약 20냥을 쓰고 새알 크기의 철환 200개를 장전했으며, 장군전(무게 29근 8냥)을 쏘면 800보를 날아갔다고 적는다. 이는 지자총통 일반에 대한 설명이다.",
+        "백과사전은 이 포(보물 제862호)의 전체 길이를 89.5cm, 총구 안지름을 10.5cm, 바깥지름을 15.5cm로 적고 국립진주박물관 소장이라고 한다. 국가유산 디지털 서비스는 바깥지름을 15cm로 적는다."
+      ],
+      "design": [
+        "대나무 마디 같은 테를 간격 있게 두르고, 약실 경계만 두 줄로 붙여 앞뒤를 나눈다.",
+        "뒤끝은 둥글게 막고 윗면에 끝이 거친 짧은 돌기를 한 줄로 세운다.",
+        "검은 바탕에 붉은 갈색이 비치는 거친 표면 위에 바늘처럼 가는 획의 글자를 새긴다."
+      ],
+      "caution": [
+        "손잡이는 남아 있지 않다. 이 사진만으로 손잡이 모양이나 포를 얹는 받침을 정하지 않는다.",
+        "1557년에 만든 지자총통은 이것만이 아니다. 손잡이가 남은 동아대 소장품의 모양과 크기를 이 포에 옮겨 쓰지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "국립중앙박물관, 청동 「지」자 포(본관12704)",
+          "url": "https://www.museum.go.kr/site/main/relic/search/view?relicId=4401"
+        },
+        {
+          "label": "조선왕조실록, 명종 10년 5월 22일 '총통 주조에 버려진 종을 사용할 것을 간원이 아뢰었으나 윤허하지 않다'",
+          "url": "https://sillok.history.go.kr/id/kma_11005022_003"
+        },
+        {
+          "label": "우리역사넷, 총통 (지자총통 서술)",
+          "url": "https://contents.history.go.kr/front/nh/print.do?levelId=nh_027_0030_0030_0040_0010_0010"
+        },
+        {
+          "label": "한국민족문화대백과사전, 지자총통(이 포, 보물 제862호)",
+          "url": "https://encykorea.aks.ac.kr/Article/E0054338"
+        },
+        {
+          "label": "디지털진주문화대전, 지자총통(1986-1)",
+          "url": "http://www.grandculture.net/jinju/toc/GC00430014"
+        },
+        {
+          "label": "국가유산 디지털 서비스, 보물 지자총통",
+          "url": "https://digital.khs.go.kr/heri/heriDetail.do?ctptUid=13903520029033000076&ctptNo=1121108620000"
+        },
+        {
+          "label": "한국민족문화대백과사전, 지자총통(동아대 소장)",
+          "url": "https://encykorea.aks.ac.kr/Article/E0054339"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
