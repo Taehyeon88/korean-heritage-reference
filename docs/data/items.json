@@ -10738,6 +10738,144 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "songguk-ri-lute-shaped-dagger",
+      "title": "부여 송국리 비파형동검",
+      "subtitle": "청동기 시대 돌널무덤에서 나온 비파 모양 청동검 (국립중앙박물관 신수3094)",
+      "category": [
+        "weapon"
+      ],
+      "topic": [
+        "군사",
+        "공예·예술"
+      ],
+      "era": [],
+      "tradition": "고증",
+      "color": [
+        "초록"
+      ],
+      "material": [
+        "금속"
+      ],
+      "mood": [
+        "위엄",
+        "신비로움"
+      ],
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image/PS01001001/ssu000/2019/0925103407266/700/ssu003094-000-90000.jpg",
+        "large": "https://www.museum.go.kr/relic_image/PS01001001/ssu000/2019/0925103407266/ssu003094-000-90000.jpg",
+        "width": 2253,
+        "height": 3000,
+        "alt": "세워 놓은 짙은 초록빛 청동 검몸. 아래가 둥글게 넓고 중간이 잘록하며 좌우에 뾰족한 돌기가 있고, 가운데 등대가 아래 슴베까지 이어진다",
+        "focus": "50% 50%",
+        "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=2040",
+        "caption": "전체: 비파 모양 윤곽, 좌우 돌기, 가운데 등대와 홈이 파인 슴베"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[요령식 동검(신수3094)] 국립중앙박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "다른 면: 등대를 따라 흐르는 광택과 얼룩진 표면",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/ssu000/2019/0925103410961/700/ssu003094-000-90001.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/ssu000/2019/0925103410961/ssu003094-000-90001.jpg",
+          "width": 2253,
+          "height": 3000,
+          "alt": "같은 청동 검몸의 다른 면. 짙은 초록 바탕에 옅은 녹색 얼룩이 있다",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=2040",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[요령식 동검(신수3094)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "같은 1호 돌널무덤 출토품: 왼쪽 끝이 동검, 오른쪽 끝은 간돌검, 사이에 화살촉과 옥",
+          "thumb": "https://www.museum.go.kr/files/zin/curator_216_1.jpg",
+          "large": "https://www.museum.go.kr/files/zin/curator_216_1.jpg",
+          "width": 1000,
+          "height": 777,
+          "alt": "검은 천 위에 초록빛 동검, 흰 간돌화살촉 열한 점, 초록빛 대롱옥과 곱은옥, 밝은 색 간돌검을 늘어놓은 모습",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0501000000.do?schM=view&relicRecommendId=519863",
+          "license": {
+            "name": "공공누리 제3유형",
+            "url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "commercial": true,
+            "modify": false,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[부여 송국리 돌널무덤 출토품] 국립중앙박물관, 공공누리 제3유형"
+          }
+        },
+        {
+          "caption": "동검이 나온 1호 돌널무덤: 판돌을 세워 짠 긴 상자 모양",
+          "thumb": "https://www.museum.go.kr/files/zin/curator_216_2.jpg",
+          "large": "https://www.museum.go.kr/files/zin/curator_216_2.jpg",
+          "width": 529,
+          "height": 777,
+          "alt": "붉은 흙 속에 판돌을 세워 만든 긴 네모 돌널과 바닥돌, 뒤에 세운 붉고 흰 측량 막대",
+          "focus": "50% 60%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0501000000.do?schM=view&relicRecommendId=519863",
+          "license": {
+            "name": "공공누리 제3유형",
+            "url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "commercial": true,
+            "modify": false,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[부여 송국리 돌널무덤 출토품] 국립중앙박물관, 공공누리 제3유형"
+          }
+        }
+      ],
+      "summary": "1974년 4월, 주민의 제보를 받고 부여 초촌면에 간 국립박물관 조사팀은 돌널무덤이 이미 도굴됐을 가능성이 크다고 생각했다. 판석 위에 큰 돌이 얹혀 있었다는 설명 때문이었다. 그런데 덮개돌을 들고 흙을 걷자 동쪽 벽에서 화살촉이 드러났고, 이어 비파를 닮은 청동검과 옥이 나왔다. 반대편 서쪽 벽에서는 돌칼과 청동 끌이 나왔다. 모두 33점의 놀라운 수확이었다.",
+      "facts": [
+        "국립중앙박물관의 '요령식 동검'(소장품번호 신수3094)은 부여 송국리 돌널무덤에서 나온 청동기 시대의 청동검이다. 길이 33.4cm, 전체 너비 6.6cm다.",
+        "중국 악기 비파를 닮아 '비파형 동검'이라고도 한다.",
+        "요령식 동검은 검몸과 자루를 따로 만들어 조합한다. 검몸과 자루를 함께 만드는 중국식 동검과 다르다.",
+        "박물관은 이 검처럼 슴베 한쪽에 홈이 파인 형식은 요령지방에는 없고 한반도 중서부와 남부에만 나타나, 중부 이남에서 만든 특수 형식이라고 볼 수 있다고 설명한다.",
+        "큐레이터 해설은 전형적인 형태의 요령식 동검이 청동기시대 무덤 안에서 나온 것은 당시 처음이었다고 설명한다.",
+        "조사 연도는 자료마다 다르게 소개된다. 큐레이터 해설과 백과사전은 1974년 돌널무덤 조사를 말하고, 우리역사넷은 1975년 국립중앙박물관의 발굴조사로 알려졌다고 적는다."
+      ],
+      "design": [
+        "아래가 둥글게 부풀고 허리가 잘록해진 뒤, 가운데보다 위에서 좌우 돌기가 튀어나온다.",
+        "둥근 등대 하나가 칼끝 가까이에서 아래 슴베까지 곧게 이어진다."
+      ],
+      "caution": [
+        "검몸과 자루는 따로 만드는 형식이다. 한 덩어리의 청동 손잡이를 붙여 그리지 않는다.",
+        "사진의 초록색은 출토품의 지금 색이다. 만들 당시의 색으로 옮기지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "국립중앙박물관, 요령식 동검(신수3094)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=2040"
+        },
+        {
+          "label": "국립중앙박물관 큐레이터 추천 소장품, 부여 송국리 돌널무덤 출토품",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0501000000.do?schM=view&relicRecommendId=519863"
+        },
+        {
+          "label": "한국민족문화대백과사전, 부여 송국리 선사 취락지",
+          "url": "https://encykorea.aks.ac.kr/Article/E0024420"
+        },
+        {
+          "label": "우리역사넷, 부여 송국리 유적",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?levelId=eh_r0012_0010&code=eh_age_10"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
