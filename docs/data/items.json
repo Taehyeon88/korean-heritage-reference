@@ -10601,6 +10601,143 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "silver-inlaid-gwimyeon-mace",
+      "title": "은입사 귀면문 철퇴",
+      "subtitle": "도깨비 얼굴을 은으로 새겨 넣은 의장용 쇠몽둥이 한 쌍",
+      "category": [
+        "weapon"
+      ],
+      "topic": [
+        "궁중·의례",
+        "공예·예술"
+      ],
+      "era": [
+        "조선 후기"
+      ],
+      "tradition": "고증",
+      "color": [
+        "회색",
+        "검정"
+      ],
+      "material": [
+        "금속"
+      ],
+      "mood": [
+        "위엄",
+        "화려함"
+      ],
+      "image": {
+        "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021339RE&fileSn=19232&thumb=Y",
+        "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021339RE&fileSn=19232&thumb=Y",
+        "width": 1440,
+        "height": 960,
+        "alt": "흰 바닥에 나란히 놓인 쇠몽둥이 두 자루. 둥근 머리와 자루 양쪽에 은빛 무늬가 빽빽하고 자루 가운데는 검다",
+        "focus": "45% 55%",
+        "page": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?psgudSn=369231&menuNo=800065",
+        "caption": "한 쌍의 전체 비례: 둥근 머리의 도깨비 얼굴, 은무늬 띠와 검은 민자루의 교차"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "은입사귀면문철퇴(창덕12947), 국립고궁박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "손잡이 끝 쪽에서 본 한 쌍: 머리 밑을 두른 꽃잎 무늬와 자루의 비스듬한 무늬 띠",
+          "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021339RE&fileSn=19235&thumb=Y",
+          "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021339RE&fileSn=19235&thumb=Y",
+          "width": 1440,
+          "height": 960,
+          "alt": "손잡이 끝을 앞으로 두고 비스듬히 놓인 은무늬 쇠몽둥이 두 자루",
+          "focus": "45% 50%",
+          "page": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?psgudSn=369231&menuNo=800065",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "은입사귀면문철퇴(창덕12947), 국립고궁박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "한 자루 옆모습: 긴 자루에 작고 둥근 머리, 가운데를 비워 둔 무늬 배치",
+          "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021339RE&fileSn=19239&thumb=Y",
+          "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021339RE&fileSn=19239&thumb=Y",
+          "width": 1440,
+          "height": 960,
+          "alt": "가로로 놓인 쇠몽둥이 한 자루. 왼쪽이 손잡이 끝이고 오른쪽에 둥근 머리가 있다",
+          "focus": "55% 50%",
+          "page": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?psgudSn=369231&menuNo=800065",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "은입사귀면문철퇴(창덕12947), 국립고궁박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "어두운 붉은 천 위에 머리를 앞에 두고 본 모습: 소용돌이 눈의 도깨비 얼굴과 네모 번개무늬 바탕",
+          "thumb": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021339RE&fileSn=19241&thumb=Y",
+          "large": "https://www.gogung.go.kr/cmmn/file/imageSrc.do?atchFileId=00021339RE&fileSn=19241",
+          "width": 2347,
+          "height": 1440,
+          "alt": "검붉은 바탕에 엇갈려 놓인 쇠몽둥이 두 자루. 앞쪽은 손잡이 끝까지 보이고, 둥근 머리에 은빛 도깨비 얼굴이 빛난다",
+          "focus": "65% 75%",
+          "page": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?psgudSn=369231&menuNo=800065",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "은입사귀면문철퇴(창덕12947), 국립고궁박물관, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "상상한 장면: 등잔불 아래에서 장인이 쇠의 겉면을 잘게 쪼고 은을 두드려 넣는다. 둥근 머리에 도깨비 얼굴이 차츰 떠오른다. 재앙을 무찌르라는 벽사의 뜻을 담은 얼굴이다. 자루에는 꽃무늬가 은빛 띠처럼 돌아간다. 장인은 앞서 마친 한 자루를 곁에 놓고 두 얼굴을 번갈아 견주어 본다. 사람을 내려칠 수 있는 쇠몽둥이지만, 이 한 쌍은 싸움터가 아니라 의식의 자리에 쓰려고 만드는 것이다.",
+      "facts": [
+        "국가유산청 설명에 따르면 19세기경 의장용으로 만든 쇠 철퇴이며, 1쌍(2점)이 2005년 8월 12일 보물로 지정되었다. 국립고궁박물관에 있다.",
+        "국립고궁박물관은 유물번호 창덕12947, 길이 73.3cm, 너비 9.3cm로 적는다. 한국민족문화대백과사전은 길이를 75cm로 적는다.",
+        "겉면을 쪼아 은을 박는 입사 기법으로 꾸몄다. 국가유산청 설명에 따르면 연봉(연꽃 봉오리) 모양의 머리 좌우에 도깨비 문양이 있고, 번개무늬(뇌문)와 꽃잎무늬(화판문)도 새겼다.",
+        "국립고궁박물관은 도깨비에 재앙을 무찌르는 벽사의 의미가 있다고 설명한다.",
+        "국립고궁박물관은 정교한 제작 기술과 화려한 문양으로 보아 실전용이 아닌 의장용 병기였던 것으로 보인다고 적는다.",
+        "국립고궁박물관은 본래 철퇴가 짧은 자루 끝에 무거운 쇳덩이를 달아 그 무게로 적을 치는 무기라고 설명한다."
+      ],
+      "design": [
+        "긴 곧은 자루에 작고 둥근 머리를 단 단순한 윤곽에, 은무늬를 머리와 자루 양 끝에 모으고 가운데는 검게 비웠다.",
+        "머리에는 소용돌이가 있는 도깨비 얼굴, 네모 번개무늬, 꽃잎 띠를 층으로 쌓았다. 검은 쇠와 은색의 두 색만으로 화려하다."
+      ],
+      "caution": [
+        "의장용으로 만든 것이다. 이 철퇴로 싸우는 장면은 창작으로 다룬다.",
+        "머리에 가시나 돌기가 없다. 돌기 달린 다른 철퇴의 모양과 섞지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "국립고궁박물관, 은입사귀면문철퇴",
+          "url": "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?psgudSn=369231&menuNo=800065"
+        },
+        {
+          "label": "국가유산청 국가유산 디지털 서비스, 은입사 귀면문 철퇴",
+          "url": "https://digital.khs.go.kr/heri/heriDetail.do?ctptUid=13903520028889000069&ctptNo=1121114440000"
+        },
+        {
+          "label": "한국민족문화대백과사전, 은입사 귀면문 철퇴",
+          "url": "https://encykorea.aks.ac.kr/Article/E0069126"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
