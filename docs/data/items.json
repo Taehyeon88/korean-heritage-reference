@@ -10354,6 +10354,135 @@
         }
       ],
       "reviewed": false
+    },
+    {
+      "id": "gimhae-mugye-stone-dagger",
+      "title": "김해 무계리 간돌검",
+      "subtitle": "청동기~초기 철기 시대 고인돌에서 나온 돌칼 (국립중앙박물관 신수2662)",
+      "category": [
+        "weapon"
+      ],
+      "topic": [
+        "군사",
+        "공예·예술"
+      ],
+      "era": [],
+      "tradition": "고증",
+      "color": [
+        "갈색",
+        "회색"
+      ],
+      "material": [],
+      "mood": [
+        "단정함",
+        "신비로움"
+      ],
+      "image": {
+        "thumb": "https://www.museum.go.kr/relic_image/PS01001001/ssu000/2019/0925102005129/700/ssu002662-000-90001.jpg",
+        "large": "https://www.museum.go.kr/relic_image/PS01001001/ssu000/2019/0925102005129/ssu002662-000-90001.jpg",
+        "width": 2253,
+        "height": 3000,
+        "alt": "옅은 회색 바탕에 세워 놓은 황갈색 돌칼. 뾰족하고 긴 칼몸 아래로 자루의 위아래 끝이 좌우로 길게 뻗고 가운데는 잘록하다",
+        "focus": "50% 60%",
+        "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&relicId=2032",
+        "caption": "전체: 좌우로 길게 뻗은 자루의 위아래와 칼몸 가운데의 능선"
+      },
+      "license": {
+        "name": "공공누리 제1유형",
+        "url": "https://www.kogl.or.kr/info/licenseType1.do",
+        "commercial": true,
+        "modify": true,
+        "attribution": true,
+        "shareAlike": false,
+        "credit": "[간돌검(신수2662)] 국립중앙박물관, 공공누리 제1유형"
+      },
+      "gallery": [
+        {
+          "caption": "다른 면: 돌의 검은 결이 칼끝과 자루 곡선을 따라 흐른다",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/ssu000/2019/0925103212377/700/ssu002662-000-90000.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/ssu000/2019/0925103212377/ssu002662-000-90000.jpg",
+          "width": 2253,
+          "height": 3000,
+          "alt": "검은 줄무늬가 뚜렷한 옅은 황회색 돌칼. 자루 위아래가 좌우로 길게 뻗어 있다",
+          "focus": "50% 70%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&relicId=2032",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[간돌검(신수2662)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "다른 유물, 부여 출토 간돌검(신수11862): 잘록한 자루와 점이 흩어진 밝은 돌",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/ssu000/2019/0925113338806/700/ssu011862-000-90000.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/ssu000/2019/0925113338806/ssu011862-000-90000.jpg",
+          "width": 2254,
+          "height": 3000,
+          "alt": "짙은 점이 흩어진 옅은 황색 돌칼. 곧은 칼몸, 얇은 턱, 허리가 잘록한 자루",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=2217",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[간돌칼(신수11862)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        },
+        {
+          "caption": "다른 유물, 연기 대평리에서 수집한 간돌검(신수11860): 검은 돌과 마름모 단면의 칼몸",
+          "thumb": "https://www.museum.go.kr/relic_image/PS01001001/ssu000/2019/0925113332094/700/ssu011860-000-90000.jpg",
+          "large": "https://www.museum.go.kr/relic_image/PS01001001/ssu000/2019/0925113332094/ssu011860-000-90000.jpg",
+          "width": 2254,
+          "height": 3000,
+          "alt": "검은 돌칼. 가운데 능선이 있는 칼몸과 끝이 벌어진 둥근 자루, 날 한쪽에 작게 패인 자국",
+          "focus": "50% 50%",
+          "page": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=125892",
+          "license": {
+            "name": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "commercial": true,
+            "modify": true,
+            "attribution": true,
+            "shareAlike": false,
+            "credit": "[간돌칼(신수11860)] 국립중앙박물관, 공공누리 제1유형"
+          }
+        }
+      ],
+      "summary": "1962년, 김해 무계리의 한 농부가 냇돌로 벽을 쌓고 판석 세 장을 덮은 돌덧널을 우연히 발견했다. 안에서는 깨진 붉은간토기와 화살촉, 대롱옥, 그리고 돌칼 한 자루가 나왔다. 자루 끝과 칼코가 옆으로 길게 뻗은 낯선 모습이었다. 국립중앙박물관은 이 칼이 실제 칼로 쓰였다기보다 의례용 도구의 성격이 강했던 것으로 추측한다. 칼몸과 자루에는 돌의 검은 결이 대칭 무늬를 이룬다.",
+      "facts": [
+        "국립중앙박물관의 '간돌검'(소장품번호 신수2662)은 경남 김해시 장유면 무계리 고인돌에서 나온 점판암 돌칼이다. 자루는 한 단으로 되어 있다.",
+        "전체 길이는 출처 안에서도 다르다. 박물관의 크기 항목과 백과사전은 46cm, 박물관 설명문은 52cm라고 적는다.",
+        "박물관은 시대를 '초기철기'로 적는다. 백과사전은 무계리 고인돌을 청동기시대 후기의 남방식(바둑판식) 고인돌로 설명한다.",
+        "백과사전에 따르면 1962년 농부가 돌덧널을 발견했다. 덮개돌은 없어졌지만 원래 남방식 고인돌의 아래 구조였던 것으로 추정된다.",
+        "백과사전에 따르면 돌덧널 안 동쪽 끝에서 깨진 붉은간토기 1개체분, 돌화살촉 8개, 돌검 1점, 청동촉 3점, 대롱옥 3점이 나왔다.",
+        "박물관은 검몸과 자루가 돌의 검은 결을 살려 대칭적인 무늬 효과를 내도록 만들어졌다고 설명한다."
+      ],
+      "design": [
+        "자루의 위아래가 좌우로 길게 뻗고 가운데가 잘록해 '工'자처럼 읽힌다.",
+        "황갈색 돌에 가는 검은 결이 자루 곡선을 따라 휘고, 칼몸 가운데 능선 하나가 좌우를 나눈다."
+      ],
+      "caution": [
+        "길게 뻗은 자루는 이 칼의 특이한 형태다. 모든 간돌검에 적용하지 않는다.",
+        "돌로 만든 칼이다. 청동색이나 금속 광택을 입히지 않는다."
+      ],
+      "sources": [
+        {
+          "label": "국립중앙박물관, 간돌검(신수2662)",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&relicId=2032"
+        },
+        {
+          "label": "한국민족문화대백과사전, 무계리 지석묘",
+          "url": "https://encykorea.aks.ac.kr/Article/E0018924"
+        }
+      ],
+      "reviewed": false
     }
   ]
 }
